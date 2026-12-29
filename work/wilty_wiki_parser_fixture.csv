@@ -1,0 +1,4 @@
+﻿episode_code,sequence,row_type,speaker_explicit,text,wiki_outcome_raw,evidence,source_url,source_file
+04x01,1,named_statement,Sanjeev Bhaskar,"""I once had to ask Michael Winner to calm down.""",True,explicit_name_colon,"https://wilty.fandom.com/wiki/Series_4,_Episode_1",wilty_wiki_parser_fixture.html
+04x01,2,named_statement,Martin Clunes,"""I have actually been fired by Alan Sugar.""",Lie,explicit_name_colon,"https://wilty.fandom.com/wiki/Series_4,_Episode_1",wilty_wiki_parser_fixture.html
+04x01,3,named_statement,Fern Britton,Both are part of the same Morris dancing troupe.,Lie,explicit_name_colon,"https://wilty.fandom.com/wiki/Series_4,_Episode_1",wilty_wiki_parser_fixture.html

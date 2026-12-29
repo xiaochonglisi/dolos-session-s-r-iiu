@@ -1,0 +1,28 @@
+{
+  "stage": "independent_semantic_boundary_refinement_v4",
+  "created_at": "2026-12-21T19:35:21+08:00",
+  "generation_used_old_session_annotations": false,
+  "sessions": 610,
+  "refinement_status": {
+    "unchanged_no_new_evidence": 413,
+    "refined_end": 188,
+    "refined_start": 8,
+    "refined_both": 1
+  },
+  "new_start_methods": {
+    "lexical_start_cue": 410,
+    "fixed_pre_context": 155,
+    "semantic_start_cue_before_opening_claim": 9,
+    "fixed_pre_context_unaligned": 36
+  },
+  "new_end_methods": {
+    "lexical_end_cue": 302,
+    "semantic_decision_or_reveal_cue": 130,
+    "fixed_post_context": 83,
+    "next_different_claim_start": 59,
+    "fixed_post_context_unaligned": 36
+  },
+  "remaining_fixed_start": 191,
+  "remaining_fixed_end": 119,
+  "note": "Only explicit start/reveal cues or the start of a different directly matched claim can replace an existing fixed boundary."
+}

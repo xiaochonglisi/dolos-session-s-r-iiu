@@ -1,0 +1,9 @@
+{
+  "ass_files_parsed": 47,
+  "dialogue_events": 24549,
+  "style_rows": 188,
+  "episodes_with_nonempty_actor": 0,
+  "events_with_inline_colour_overrides": 3944,
+  "output_dialogue": "C:\\Users\\HRH\\Documents\\Codex\\2026-12-17\\dolos-session-session-s-r-iiu\\work\\resources\\subsaga\\parsed\\subsaga_dialogue_full.csv",
+  "output_styles": "C:\\Users\\HRH\\Documents\\Codex\\2026-12-17\\dolos-session-session-s-r-iiu\\work\\resources\\subsaga\\parsed\\subsaga_ass_styles.csv"
+}

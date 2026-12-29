@@ -1,0 +1,26 @@
+{
+  "stage": "independent_session_text_enrichment_v2",
+  "created_at": "2026-12-21T19:23:22+08:00",
+  "generation_used_old_session_annotations": false,
+  "sessions": 691,
+  "sessions_with_clip_text": 623,
+  "wiki_claim_match_confidence": {
+    "high": 189,
+    "unmatched": 357,
+    "medium": 85,
+    "low": 60
+  },
+  "clip_text_roles": {
+    "opening_claim": 298,
+    "answer_to_prior_question": 1151,
+    "target_statement_unpaired": 27,
+    "clip_text_missing": 202
+  },
+  "qa_relation_confidence": {
+    "high": 1167,
+    "medium": 249,
+    "low": 60,
+    "unresolved": 202
+  },
+  "note": "Nearest-question relations remain candidates; role corrections are only promoted where clip-local text exists. Wiki outcome labels are not used."
+}

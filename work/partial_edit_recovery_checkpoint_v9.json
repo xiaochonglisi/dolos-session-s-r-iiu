@@ -1,0 +1,11 @@
+{
+  "stage": "recover_partial_edit_clips_v9",
+  "created_at": "2026-12-22T12:13:14+08:00",
+  "partial_edit_groups": 11,
+  "clip_rows_considered": 29,
+  "recovery_status": {
+    "recovered_high_cross_version": 8,
+    "review_candidate_only": 3
+  },
+  "truth_lie_labels_used": false
+}

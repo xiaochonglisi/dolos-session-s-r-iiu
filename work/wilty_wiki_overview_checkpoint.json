@@ -1,0 +1,16 @@
+{
+  "updated_at_utc": "2026-12-20T15:34:28.385974+00:00",
+  "expected_pages": 65,
+  "successful_pages": 65,
+  "coverage_percent": 100.0,
+  "failed_or_missing_pages": [],
+  "round_items": 630,
+  "named_items": 597,
+  "guest_rows": 279,
+  "selected_raw_api_files": 65,
+  "raw_api_files_on_disk": 66,
+  "mapping_corrections": {
+    "08x08": "08x09"
+  },
+  "true_lie_policy": "retained only as raw source metadata; not used for dialogue recovery"
+}

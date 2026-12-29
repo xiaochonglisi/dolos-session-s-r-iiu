@@ -1,0 +1,22 @@
+{
+  "stage": "existing_clip_transcript_inventory",
+  "created_at": "2026-12-21T17:13:28+08:00",
+  "anchor_rows": 1678,
+  "available_nonempty_clip_transcripts": 1476,
+  "missing_or_empty_anchor_rows": 202,
+  "missing_by_video": {
+    "LPs5nlYYQck": 2,
+    "X9LG_kwG9uQ": 43,
+    "HpM8HbO6KVQ": 12,
+    "7aahLFGgU4s": 14,
+    "TnL8Ulfl9aM": 18,
+    "vbsNrE6Oocs": 1,
+    "4iznh63xL44": 1,
+    "JOqMqNlhLOI": 16,
+    "HPlXvaGFJ3I": 21,
+    "YOw1CSQ1Kro": 25,
+    "r_EYquoGsK0": 49
+  },
+  "generation_used_old_session_annotations": false,
+  "note": "The located clip transcripts are raw clip-local ASR. They cover the same 67 source videos as the episode ASR and do not add text for the eight copyright-unavailable videos."
+}

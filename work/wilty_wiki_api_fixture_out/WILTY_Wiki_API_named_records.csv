@@ -1,0 +1,5 @@
+﻿episode_code,source_type,sequence,row_type,speaker_raw,speaker_explicit,speaker_confidence,text,wiki_outcome_raw,page_title,api_url
+04x01,overview,1,named_statement,Sanjeev Bhaskar,Sanjeev Bhaskar,high,I once had to ask Michael Winner to calm down.,True,"Series_4,_Episode_1",fixture://overview
+03x01,transcript,1,transcript_speaker_turn,Rob,Rob,high,Good evening.,,"Series_3,_Episode_1_Transcript",fixture://transcript
+03x01,transcript,2,transcript_speaker_turn,Carol?,Carol,low,"Oh, me, okay.",,"Series_3,_Episode_1_Transcript",fixture://transcript
+03x01,transcript,3,transcript_speaker_turn,??,UNKNOWN,low,Who?,,"Series_3,_Episode_1_Transcript",fixture://transcript

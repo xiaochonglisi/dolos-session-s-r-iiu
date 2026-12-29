@@ -1,0 +1,13 @@
+{
+  "stage": "resolve_low_semantic_sessions_v7",
+  "created_at": "2026-12-21T20:08:14+08:00",
+  "generation_used_old_session_annotations": false,
+  "target_low_sessions": 258,
+  "resolution_status": {
+    "unmatched": 34,
+    "resolved_medium": 26,
+    "resolved_high": 113,
+    "ambiguous_candidate": 85
+  },
+  "note": "Only same-person Wiki matches can promote a session. Same-team-only matches remain audit candidates."
+}

@@ -1,0 +1,53 @@
+{
+  "clip_rows": 1678,
+  "unique_anchor_ids": 1678,
+  "unique_clip_ids": 1677,
+  "functional_segments": 4750,
+  "dialogue_acts": 4968,
+  "dependence_links": 2896,
+  "review_queue": 808,
+  "confidence_counts": {
+    "high": 870,
+    "medium": 650,
+    "low": 158
+  },
+  "stimulus_status_counts": {
+    "no_applicable_external_stimulus": 236,
+    "identified": 838,
+    "ambiguous_multiple_candidates": 434,
+    "unknown_unrecoverable": 170
+  },
+  "primary_response_function_counts": {
+    "Inform": 607,
+    "Answer": 2773,
+    "Confirm": 45,
+    "SetQuestion": 7,
+    "Correction": 6,
+    "Disconfirm": 36,
+    "CheckQuestion": 1,
+    "Question": 1,
+    "Agreement": 1,
+    "AddressRequest": 1
+  },
+  "review_reason_counts": {
+    "mixed_speaker_subtitle_split_by_rule": 171,
+    "multiple_close_stimulus_candidates": 434,
+    "v10_clip_text_role_reinterpreted_from_timed_turns": 127,
+    "expected_stimulus_not_recovered": 56,
+    "low_response_function_confidence": 35,
+    "response_uses_unsegmented_clip_text_fallback": 34,
+    "multidimensional_candidate_requires_review": 58,
+    "response_text_not_recovered": 104,
+    "clip_not_mapped_to_v10_claim_session": 99
+  },
+  "source_files": [
+    "C:\\Users\\HRH\\Documents\\Codex\\2026-12-17\\dolos-session-session-s-r-iiu\\outputs\\DOLOS_clip_to_claim_session_v10_team_qa_enriched.csv",
+    "C:\\Users\\HRH\\Documents\\Codex\\2026-12-17\\dolos-session-session-s-r-iiu\\outputs\\DOLOS_claim_session_turns_v10_team_qa_enriched.csv"
+  ],
+  "old_iiu_sr_used_as_labels": false,
+  "truth_lie_used": false,
+  "automatic_baseline_not_gold": true,
+  "annotation_method_file": "C:\\Users\\HRH\\Documents\\Codex\\2026-12-17\\dolos-session-session-s-r-iiu\\outputs\\DOLOS_ISO24617_ANNOTATION_METHOD_v1.md",
+  "annotation_profile_file": "C:\\Users\\HRH\\Documents\\Codex\\2026-12-17\\dolos-session-session-s-r-iiu\\outputs\\DOLOS_ISO24617_2_PROFILE_v1_1.md",
+  "generator_script": "C:\\Users\\HRH\\Documents\\Codex\\2026-12-17\\dolos-session-session-s-r-iiu\\scripts\\build_iso24617_clip_annotations_v1.py"
+}

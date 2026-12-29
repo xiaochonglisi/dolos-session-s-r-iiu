@@ -1,0 +1,1712 @@
+{
+  "row_count": 1678,
+  "show_counts": {
+    "Would I Lie To You": 1629,
+    "Would I Lie to You": 49
+  },
+  "label_counts": {
+    "truth": 636,
+    "deception": 783,
+    "Truth": 114,
+    "Deception": 76,
+    "lie": 42,
+    "truth ": 27
+  },
+  "participant_count": 206,
+  "unique_youtube_ids": 75,
+  "unique_ep_tokens": 75,
+  "ep_token_range": [
+    1,
+    76
+  ],
+  "episode_groups": [
+    {
+      "ep_token": 1,
+      "youtube_id": "d4QYhPWCC4M",
+      "youtube_url": "https://www.youtube.com/watch?v=d4QYhPWCC4M&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=1",
+      "sample_count": 17,
+      "participants": [
+        "David Mitchell",
+        "Dom Joly",
+        "Duncan Bannatyne",
+        "Frankie Boyle",
+        "Lee Mack",
+        "Natalie Cassidy"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "truth": 8,
+        "deception": 9
+      },
+      "first_filename": "LS_WILTY_EP1_truth1",
+      "last_filename": "LS_WILTY_EP1_truth8"
+    },
+    {
+      "ep_token": 2,
+      "youtube_id": "ql3yoGIBlOw",
+      "youtube_url": "https://www.youtube.com/watch?v=ql3yoGIBlOw&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=2",
+      "sample_count": 19,
+      "participants": [
+        "Dominic Wood",
+        "Fay Ripley",
+        "John Barrowman",
+        "Lee Mack",
+        "Patrick McGuinness"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "truth": 8,
+        "deception": 11
+      },
+      "first_filename": "LS_WILTY_EP2_truth1",
+      "last_filename": "LS_WILTY_EP2_lie11"
+    },
+    {
+      "ep_token": 3,
+      "youtube_id": "x1aSCd2T13o",
+      "youtube_url": "https://www.youtube.com/watch?v=x1aSCd2T13o&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=3",
+      "sample_count": 21,
+      "participants": [
+        "Dara Ó Briain",
+        "David Mitchell",
+        "Eamonn Holmes",
+        "Jimmy Carr",
+        "Ulrika Jonsson"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "truth": 7,
+        "deception": 14
+      },
+      "first_filename": "LS_WILTY_EP3_truth1",
+      "last_filename": "LS_WILTY_EP3_lie14"
+    },
+    {
+      "ep_token": 4,
+      "youtube_id": "tEYiXt-gw-g",
+      "youtube_url": "https://www.youtube.com/watch?v=tEYiXt-gw-g&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=4",
+      "sample_count": 27,
+      "participants": [
+        "David Mitchell",
+        "Jason Manford",
+        "Lee Mack",
+        "Leslie Ash",
+        "Myleene Klass ",
+        "Neil Morrissey"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "deception": 16,
+        "truth": 11
+      },
+      "first_filename": "LS_WILTY_EP4_lie1",
+      "last_filename": "LS_WILTY_EP4_lie16"
+    },
+    {
+      "ep_token": 5,
+      "youtube_id": "n4O2BqU4Gug",
+      "youtube_url": "https://www.youtube.com/watch?v=n4O2BqU4Gug&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=5",
+      "sample_count": 22,
+      "participants": [
+        "David Mitchell",
+        "Lee Mack",
+        "Len Goodman",
+        "Russell Howard",
+        "Vic Reeves",
+        "Wendy Richard"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "truth": 14,
+        "deception": 8
+      },
+      "first_filename": "LS_WILTY_EP5_truth1",
+      "last_filename": "LS_WILTY_EP5_lie8"
+    },
+    {
+      "ep_token": 6,
+      "youtube_id": "Svljl0kN2HE",
+      "youtube_url": "https://www.youtube.com/watch?v=Svljl0kN2HE&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=6",
+      "sample_count": 18,
+      "participants": [
+        "Claudia Winkleman",
+        "Dave Spikey",
+        "Harry Enfield",
+        "Lee Mack",
+        "Tara Palmer-Tomkinson "
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "truth": 11,
+        "deception": 7
+      },
+      "first_filename": "LS_WILTY_EP6_truth1",
+      "last_filename": "LS_WILTY_EP6_truth11"
+    },
+    {
+      "ep_token": 7,
+      "youtube_id": "E8DlNckBUFQ",
+      "youtube_url": "https://www.youtube.com/watch?v=E8DlNckBUFQ&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=7",
+      "sample_count": 26,
+      "participants": [
+        "David Mitchell",
+        "Gabby Logan",
+        "Krishnan Guru-Murthy",
+        "Lee Mack",
+        "Rob Brydon",
+        "Robert Webb"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "truth": 12,
+        "deception": 14
+      },
+      "first_filename": "LS_WILTY_EP7_truth1",
+      "last_filename": "LS_WILTY_EP7_truth13"
+    },
+    {
+      "ep_token": 8,
+      "youtube_id": "TnL8Ulfl9aM",
+      "youtube_url": "https://www.youtube.com/watch?v=TnL8Ulfl9aM&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=8",
+      "sample_count": 18,
+      "participants": [
+        "Ben Shephard",
+        "David Mitchell",
+        "Frankie Boyle",
+        "Lee Mack",
+        "Rich Hall",
+        "Trisha Goddard"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "deception": 14,
+        "truth": 4
+      },
+      "first_filename": "LS_WILTY_EP8_lie1",
+      "last_filename": "LS_WILTY_EP8_lie14"
+    },
+    {
+      "ep_token": 9,
+      "youtube_id": "UjeLRqCA53Q",
+      "youtube_url": "https://www.youtube.com/watch?v=UjeLRqCA53Q&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=9",
+      "sample_count": 31,
+      "participants": [
+        "David Baddiel",
+        "David Mitchell",
+        "Jimmy Carr",
+        "Lee Mack",
+        "Maureen Lipman",
+        "Richard Wilson"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "deception": 21,
+        "truth": 10
+      },
+      "first_filename": "LS_WILTY_EP9_lie1",
+      "last_filename": "LS_WILTY_EP9_lie21"
+    },
+    {
+      "ep_token": 10,
+      "youtube_id": "gslBhWkBAlk",
+      "youtube_url": "https://www.youtube.com/watch?v=gslBhWkBAlk&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=10",
+      "sample_count": 24,
+      "participants": [
+        "Dara Ó Briain",
+        "David Mitchell",
+        "Davina McCall",
+        "Jason Manford",
+        "Michael Aspel"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "truth": 9,
+        "deception": 15
+      },
+      "first_filename": "LS_WILTY_EP10_truth1",
+      "last_filename": "LS_WILTY_EP10_lie15"
+    },
+    {
+      "ep_token": 11,
+      "youtube_id": "4vSoZTZ2Oqs",
+      "youtube_url": "https://www.youtube.com/watch?v=4vSoZTZ2Oqs&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=11",
+      "sample_count": 25,
+      "participants": [
+        "David Mitchell",
+        "Eamonn Holmes",
+        "Hugh Dennis",
+        "Lee Mack",
+        "Olivia Colman",
+        "Peter Serafinowicz"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "deception": 16,
+        "truth": 9
+      },
+      "first_filename": "LS_WILTY_EP11_lie1",
+      "last_filename": "LS_WILTY_EP11_lie16"
+    },
+    {
+      "ep_token": 12,
+      "youtube_id": "VnYU4zQaE1c",
+      "youtube_url": "https://www.youtube.com/watch?v=VnYU4zQaE1c&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=12",
+      "sample_count": 23,
+      "participants": [
+        "Anton Du Beke",
+        "Danny Baker",
+        "Lee Mack",
+        "Michael Buerk",
+        "Russell Howard"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "deception": 17,
+        "truth": 6
+      },
+      "first_filename": "LS_WILTY_EP12_lie1",
+      "last_filename": "LS_WILTY_EP12_lie17"
+    },
+    {
+      "ep_token": 13,
+      "youtube_id": "aHcPRcWMB1c",
+      "youtube_url": "https://www.youtube.com/watch?v=aHcPRcWMB1c&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=13",
+      "sample_count": 24,
+      "participants": [
+        "David Mitchell",
+        "Lee Mack",
+        "Rhys Thomas",
+        "Shane Richie",
+        "Tara Palmer-Tomkinson ",
+        "Vic Reeves"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "truth": 11,
+        "deception": 13
+      },
+      "first_filename": "LS_WILTY_EP13_truth1",
+      "last_filename": "LS_WILTY_EP13_truth11"
+    },
+    {
+      "ep_token": 14,
+      "youtube_id": "Y4RQe_4yeSo",
+      "youtube_url": "https://www.youtube.com/watch?v=Y4RQe_4yeSo&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=14",
+      "sample_count": 21,
+      "participants": [
+        "David Mitchell",
+        "Graeme Garden",
+        "Lauren Laverne ",
+        "Lee Mack",
+        "Phil Daniels"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "deception": 11,
+        "truth": 10
+      },
+      "first_filename": "LS_WILTY_EP14_lie1",
+      "last_filename": "LS_WILTY_EP14_lie11"
+    },
+    {
+      "ep_token": 15,
+      "youtube_id": "UCPIBQDI0QM",
+      "youtube_url": "https://www.youtube.com/watch?v=UCPIBQDI0QM&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=15&ab_channel=bhministry",
+      "sample_count": 24,
+      "participants": [
+        "Carol Voderman",
+        "David Mitchell",
+        "Jo Brand",
+        "Larry Lamb",
+        "Lee Mack",
+        "Russel Howard"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "truth": 12,
+        "deception": 12
+      },
+      "first_filename": "AN_WILTY_EP15_truth1",
+      "last_filename": "AN_WILTY_EP15_truth24"
+    },
+    {
+      "ep_token": 16,
+      "youtube_id": "hhSNKJ_lcNU",
+      "youtube_url": "https://www.youtube.com/watch?v=hhSNKJ_lcNU&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=16&ab_channel=bhministry",
+      "sample_count": 26,
+      "participants": [
+        "David Mitchell",
+        "Fern Britton",
+        "Ken Livingstone",
+        "Lee Mack",
+        "Reginald D. Hunter",
+        "Stephen Mangan"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "deception": 12,
+        "truth": 14
+      },
+      "first_filename": "AN_WILTY_EP16_lie1",
+      "last_filename": "AN_WILTY_EP16_truth26"
+    },
+    {
+      "ep_token": 17,
+      "youtube_id": "QbthTZVmNYk",
+      "youtube_url": "https://www.youtube.com/watch?v=QbthTZVmNYk&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=17&ab_channel=bhministry",
+      "sample_count": 19,
+      "participants": [
+        "David Mitchell",
+        "Jimmy Carr",
+        "Lee Mack",
+        "Marcus Brigstocke",
+        "Terry Christian"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "deception": 10,
+        "truth": 9
+      },
+      "first_filename": "AN_WILTY_EP17_lie1",
+      "last_filename": "AN_WILTY_EP17_lie19"
+    },
+    {
+      "ep_token": 18,
+      "youtube_id": "DJRLZV4Ec44",
+      "youtube_url": "https://www.youtube.com/watch?v=DJRLZV4Ec44&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=18&ab_channel=bhministry",
+      "sample_count": 23,
+      "participants": [
+        "Claudia Winkleman",
+        "Clive Anderson",
+        "David Mitchell",
+        "Jason Manford",
+        "Lee Mack",
+        "Miranda Hart"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "truth": 8,
+        "deception": 15
+      },
+      "first_filename": "AN_WILTY_EP18_truth1",
+      "last_filename": "AN_WILTY_EP18_truth23"
+    },
+    {
+      "ep_token": 19,
+      "youtube_id": "ZrnEJ5g4CLU",
+      "youtube_url": "https://www.youtube.com/watch?v=ZrnEJ5g4CLU&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=19&ab_channel=bhministry",
+      "sample_count": 21,
+      "participants": [
+        "Christine Bleakley",
+        "David Mitchell",
+        "Frankie Boyle",
+        "Jack Whitehall",
+        "Kelvin MacKenzie",
+        "Lee Mack"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "deception": 15,
+        "truth": 6
+      },
+      "first_filename": "AN_WILTY_EP19_lie1",
+      "last_filename": "AN_WILTY_EP19_truth21"
+    },
+    {
+      "ep_token": 20,
+      "youtube_id": "VSSCH5LcafA",
+      "youtube_url": "https://www.youtube.com/watch?v=VSSCH5LcafA&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=20&ab_channel=bhministry",
+      "sample_count": 16,
+      "participants": [
+        "Davina McCall",
+        "Janet Street-Porter",
+        "Lee Mack",
+        "Omid Djalili"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "truth": 5,
+        "deception": 11
+      },
+      "first_filename": "AN_WILTY_EP20_truth1",
+      "last_filename": "AN_WILTY_EP20_lie16"
+    },
+    {
+      "ep_token": 21,
+      "youtube_id": "K9h744kQGTM",
+      "youtube_url": "https://www.youtube.com/watch?v=K9h744kQGTM&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=21&ab_channel=bhministry",
+      "sample_count": 24,
+      "participants": [
+        "Danny Wallace",
+        "David Mitchell",
+        "Gabby Logan",
+        "Lee Mack",
+        "Ronni Ancona",
+        "Sir Chris Hoy"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "deception": 18,
+        "truth": 6
+      },
+      "first_filename": "AN_WILTY_EP21_lie1",
+      "last_filename": "AN_WILTY_EP21_lie24"
+    },
+    {
+      "ep_token": 22,
+      "youtube_id": "4guAsXvaYfE",
+      "youtube_url": "https://www.youtube.com/watch?v=4guAsXvaYfE&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=22&ab_channel=bhministry",
+      "sample_count": 30,
+      "participants": [
+        "Charlie Brooker",
+        "David Mitchell",
+        "Lee Mack",
+        "Michael Ball",
+        "Reece Shearsmith",
+        "Trinny Woodall"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "truth": 11,
+        "deception": 19
+      },
+      "first_filename": "AN_WILTY_EP22_truth1",
+      "last_filename": "AN_WILTY_EP22_lie30"
+    },
+    {
+      "ep_token": 23,
+      "youtube_id": "7AYOdlw5Gg4",
+      "youtube_url": "https://www.youtube.com/watch?v=7AYOdlw5Gg4&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=23&ab_channel=PKWonder",
+      "sample_count": 9,
+      "participants": [
+        "Fern Britton",
+        "Sanjeev Bhaskar OBE"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "truth": 9
+      },
+      "first_filename": "AN_WILTY_EP23_truth1",
+      "last_filename": "AN_WILTY_EP23_truth9"
+    },
+    {
+      "ep_token": 24,
+      "youtube_id": "Nj66dXc93U0",
+      "youtube_url": "https://www.youtube.com/watch?v=Nj66dXc93U0&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=24&ab_channel=PKWonder",
+      "sample_count": 17,
+      "participants": [
+        "David Mitchell",
+        "Fern Britton",
+        "Martin Clunes",
+        "Richard E Grant"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "deception": 14,
+        "truth": 3
+      },
+      "first_filename": "AN_WILTY_EP24_lie1",
+      "last_filename": "AN_WILTY_EP24_lie17"
+    },
+    {
+      "ep_token": 25,
+      "youtube_id": "Af5tAj0w2Ig",
+      "youtube_url": "https://www.youtube.com/watch?v=Af5tAj0w2Ig&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=25&ab_channel=PKWonder",
+      "sample_count": 11,
+      "participants": [
+        "David Mitchell",
+        "Lee Mack"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "deception": 8,
+        "truth": 3
+      },
+      "first_filename": "AN_WILTY_EP25_lie1",
+      "last_filename": "AN_WILTY_EP25_lie11"
+    },
+    {
+      "ep_token": 26,
+      "youtube_id": "ZtLI7s4GvnI",
+      "youtube_url": "https://www.youtube.com/watch?v=ZtLI7s4GvnI&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=26&ab_channel=DanielTaylor",
+      "sample_count": 18,
+      "participants": [
+        "David Mitchell",
+        "Jack Dee",
+        "Jason Manford",
+        "Ruth Jones"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "deception": 6,
+        "truth": 12
+      },
+      "first_filename": "AN_WILTY_EP26_lie1",
+      "last_filename": "AN_WILTY_EP26_lie18"
+    },
+    {
+      "ep_token": 27,
+      "youtube_id": "8at1JnjYn58",
+      "youtube_url": "https://www.youtube.com/watch?v=8at1JnjYn58&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=27&ab_channel=DanielTaylor",
+      "sample_count": 16,
+      "participants": [
+        "David Mitchell",
+        "Lee Mack",
+        "Peter Serafinowicz",
+        "Rob Brydon",
+        "Ruth Jones"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "deception": 6,
+        "truth": 10
+      },
+      "first_filename": "AN_WILTY_EP27_lie1",
+      "last_filename": "AN_WILTY_EP27_truth16"
+    },
+    {
+      "ep_token": 28,
+      "youtube_id": "nkCdzNDP8CY",
+      "youtube_url": "https://www.youtube.com/watch?v=nkCdzNDP8CY&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=28&ab_channel=theartfulridder",
+      "sample_count": 17,
+      "participants": [
+        "Keeley Hawes",
+        "Kevin Bridges",
+        "Stephen Mangan"
+      ],
+      "prefixes": [
+        "AN"
+      ],
+      "labels": {
+        "deception": 6,
+        "truth": 11
+      },
+      "first_filename": "AN_WILTY_EP28_lie1",
+      "last_filename": "AN_WILTY_EP28_truth17"
+    },
+    {
+      "ep_token": 29,
+      "youtube_id": "mkcL-pW0MYk",
+      "youtube_url": "https://www.youtube.com/watch?v=mkcL-pW0MYk&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=29",
+      "sample_count": 17,
+      "participants": [
+        "Brian Cox",
+        "David",
+        "Kevin Bridges",
+        "Lee"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "deception": 10,
+        "truth": 7
+      },
+      "first_filename": "SB_WILTY_EP29_lie1",
+      "last_filename": "SB_WILTY_EP29_lie10"
+    },
+    {
+      "ep_token": 30,
+      "youtube_id": "X9LG_kwG9uQ",
+      "youtube_url": "https://www.youtube.com/watch?v=X9LG_kwG9uQ&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=30",
+      "sample_count": 43,
+      "participants": [
+        "Ben Fogle",
+        "Craig Revel Horwood",
+        "David",
+        "Hugh Dennis",
+        "Kate Silverton",
+        "Lee",
+        "Rob Brydon"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "deception": 27,
+        "truth": 16
+      },
+      "first_filename": "SB_WILTY_EP30_lie1",
+      "last_filename": "SB_WILTY_EP30_lie27"
+    },
+    {
+      "ep_token": 31,
+      "youtube_id": "8oe8NUESnpA",
+      "youtube_url": "https://www.youtube.com/watch?v=8oe8NUESnpA&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=31",
+      "sample_count": 15,
+      "participants": [
+        "David",
+        "Julian Clary",
+        "Ronnie Corbert",
+        "Sarah Millican"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "deception": 7,
+        "truth": 8
+      },
+      "first_filename": "SB_WILTY_EP31_lie1",
+      "last_filename": "SB_WILTY_EP31_lie7"
+    },
+    {
+      "ep_token": 32,
+      "youtube_id": "Ipb8dXlJqO4",
+      "youtube_url": "https://www.youtube.com/watch?v=Ipb8dXlJqO4&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=32",
+      "sample_count": 20,
+      "participants": [
+        "David",
+        "Ronnie Corbert",
+        "Sarah Millican"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "deception": 17,
+        "truth": 3
+      },
+      "first_filename": "SB_WILTY_EP32_lie1",
+      "last_filename": "SB_WILTY_EP32_lie17"
+    },
+    {
+      "ep_token": 33,
+      "youtube_id": "fWWJWsjclaQ",
+      "youtube_url": "https://www.youtube.com/watch?v=fWWJWsjclaQ&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=33",
+      "sample_count": 11,
+      "participants": [
+        "Hugh Fearnley-Whittingstall",
+        "Miranda Hart",
+        "Rhod Gilbert"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "deception": 5,
+        "truth": 6
+      },
+      "first_filename": "SB_WILTY_EP33_lie1",
+      "last_filename": "SB_WILTY_EP33_truth6"
+    },
+    {
+      "ep_token": 34,
+      "youtube_id": "YoegsEq9se0",
+      "youtube_url": "https://www.youtube.com/watch?v=YoegsEq9se0&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=34",
+      "sample_count": 17,
+      "participants": [
+        "David",
+        "Hugh Fearnley-Whittingstall",
+        "Lee",
+        "Rufus Hound"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "deception": 12,
+        "truth": 5
+      },
+      "first_filename": "SB_WILTY_EP34_lie1",
+      "last_filename": "SB_WILTY_EP34_truth5"
+    },
+    {
+      "ep_token": 35,
+      "youtube_id": "hS8BsP3sRf4",
+      "youtube_url": "https://www.youtube.com/watch?v=hS8BsP3sRf4&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=35",
+      "sample_count": 19,
+      "participants": [
+        "Bernard Cribbins",
+        "Deborah Meaden",
+        "Mark Watson",
+        "Patrick Kielty"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "truth": 11,
+        "deception": 8
+      },
+      "first_filename": "SB_WILTY_EP35_truth1",
+      "last_filename": "SB_WILTY_EP35_lie8"
+    },
+    {
+      "ep_token": 36,
+      "youtube_id": "OfRZO8-H-Sg",
+      "youtube_url": "https://www.youtube.com/watch?v=OfRZO8-H-Sg&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=36",
+      "sample_count": 15,
+      "participants": [
+        "David",
+        "Deborah Meaden",
+        "Lee",
+        "Mark Watson"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "deception": 9,
+        "truth": 6
+      },
+      "first_filename": "SB_WILTY_EP36_lie1",
+      "last_filename": "SB_WILTY_EP36_truth6"
+    },
+    {
+      "ep_token": 37,
+      "youtube_id": "loPuU_k3FT0",
+      "youtube_url": "https://www.youtube.com/watch?v=loPuU_k3FT0&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=37",
+      "sample_count": 22,
+      "participants": [
+        "Chris Addison",
+        "Joanna Page",
+        "John Bishop",
+        "Lee",
+        "Patsy Palmer"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "deception": 8,
+        "truth": 14
+      },
+      "first_filename": "SB_WILTY_EP37_lie1",
+      "last_filename": "SB_WILTY_EP37_lie8"
+    },
+    {
+      "ep_token": 38,
+      "youtube_id": "NY3AyfzPJ1s",
+      "youtube_url": "https://www.youtube.com/watch?v=NY3AyfzPJ1s&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=38",
+      "sample_count": 9,
+      "participants": [
+        "Chris Addison",
+        "David",
+        "Lee",
+        "Patsy Palmer"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "deception": 6,
+        "truth": 3
+      },
+      "first_filename": "SB_WILTY_EP38_lie1",
+      "last_filename": "SB_WILTY_EP38_lie6"
+    },
+    {
+      "ep_token": 39,
+      "youtube_id": "HpM8HbO6KVQ",
+      "youtube_url": "https://www.youtube.com/watch?v=HpM8HbO6KVQ&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=39",
+      "sample_count": 12,
+      "participants": [
+        "Brian Cox",
+        "Martin Clunes"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "deception": 7,
+        "truth": 5
+      },
+      "first_filename": "SB_WILTY_EP39_lie1",
+      "last_filename": "SB_WILTY_EP39_truth5"
+    },
+    {
+      "ep_token": 40,
+      "youtube_id": "7aahLFGgU4s",
+      "youtube_url": "https://www.youtube.com/watch?v=7aahLFGgU4s&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=40",
+      "sample_count": 14,
+      "participants": [
+        "Jack Dee",
+        "John Bishop",
+        "Lee",
+        "Rob Brydon"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "deception": 11,
+        "truth": 3
+      },
+      "first_filename": "SB_WILTY_EP40_lie1",
+      "last_filename": "SB_WILTY_EP40_lie11"
+    },
+    {
+      "ep_token": 41,
+      "youtube_id": "paKvWxTNl_w",
+      "youtube_url": "https://www.youtube.com/watch?v=paKvWxTNl_w&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=41",
+      "sample_count": 20,
+      "participants": [
+        "David",
+        "Jack Whitehall",
+        "Lee",
+        "Miranda Hart",
+        "Nick Hewer",
+        "Rob Brydon"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "deception": 15,
+        "truth": 5
+      },
+      "first_filename": "SB_WILTY_EP41_lie1",
+      "last_filename": "SB_WILTY_EP41_lie15"
+    },
+    {
+      "ep_token": 42,
+      "youtube_id": "WY76L0DtaIU",
+      "youtube_url": "https://www.youtube.com/watch?v=WY76L0DtaIU&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=42",
+      "sample_count": 37,
+      "participants": [
+        "David",
+        "Katy Wix",
+        "Kevin Bridges",
+        "Lee",
+        "Robert Webb",
+        "Sir Terry Wogan"
+      ],
+      "prefixes": [
+        "SB"
+      ],
+      "labels": {
+        "truth": 18,
+        "deception": 19
+      },
+      "first_filename": "SB_WILTY_EP42_truth1",
+      "last_filename": "SB_WILTY_EP42_lie19"
+    },
+    {
+      "ep_token": 43,
+      "youtube_id": "xXnyKLgp3eg",
+      "youtube_url": "https://www.youtube.com/watch?v=xXnyKLgp3eg&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=43",
+      "sample_count": 3,
+      "participants": [
+        "Katherine"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "truth": 3
+      },
+      "first_filename": "YW_WILTY_EP43_truth1 ",
+      "last_filename": "YW_WILTY_EP43_truth3"
+    },
+    {
+      "ep_token": 43,
+      "youtube_id": "xXnyKLgp3eg",
+      "youtube_url": "https://www.youtube.com/watch?v=xXnyKLgp3eg&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=44",
+      "sample_count": 20,
+      "participants": [
+        "David Mitchell",
+        "David O'Doherty",
+        "David O'Doherty ",
+        "Katherine",
+        "Lee",
+        "Louis"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "deception": 15,
+        "truth": 5
+      },
+      "first_filename": "YW_WILTY_EP43_lie1",
+      "last_filename": "YW_WILTY_EP43_lie15"
+    },
+    {
+      "ep_token": 44,
+      "youtube_id": "E0g49dh14S8",
+      "youtube_url": "https://www.youtube.com/watch?v=E0g49dh14S8&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=45",
+      "sample_count": 30,
+      "participants": [
+        "Charlie",
+        "David",
+        "Greg",
+        "Lee",
+        "Nigel",
+        "Nina"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "deception": 14,
+        "truth": 16
+      },
+      "first_filename": "YW_WILTY_EP44_lie1",
+      "last_filename": "YW_WILTY_EP44_truth15"
+    },
+    {
+      "ep_token": 45,
+      "youtube_id": "L2dK_5Zg5Rg",
+      "youtube_url": "https://www.youtube.com/watch?v=L2dK_5Zg5Rg&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=45",
+      "sample_count": 26,
+      "participants": [
+        "Bill",
+        "Frank",
+        "John",
+        "Lee",
+        "Sarah"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "truth": 7,
+        "deception": 19
+      },
+      "first_filename": "YW_WILTY_EP45_truth1",
+      "last_filename": "YW_WILTY_EP45_lie19"
+    },
+    {
+      "ep_token": 46,
+      "youtube_id": "LPs5nlYYQck",
+      "youtube_url": "https://www.youtube.com/watch?v=LPs5nlYYQck&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=46",
+      "sample_count": 20,
+      "participants": [
+        "Chris",
+        "David",
+        "Lee",
+        "McKinsey",
+        "Rod",
+        "Victoria"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "deception": 8,
+        "truth": 12
+      },
+      "first_filename": "YW_WILTY_EP46_lie1",
+      "last_filename": "YW_WILTY_EP46_truth12"
+    },
+    {
+      "ep_token": 47,
+      "youtube_id": "NHiEffV3Ixw",
+      "youtube_url": "https://www.youtube.com/watch?v=NHiEffV3Ixw&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=47",
+      "sample_count": 27,
+      "participants": [
+        "Barry",
+        "Dara",
+        "David",
+        "Lee",
+        "Lorraine",
+        "Sue"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "deception": 20,
+        "truth": 7
+      },
+      "first_filename": "YW_WILTY_EP47_lie1",
+      "last_filename": "YW_WILTY_EP47_truth7"
+    },
+    {
+      "ep_token": 48,
+      "youtube_id": "goi-_qyD7UU",
+      "youtube_url": "https://www.youtube.com/watch?v=goi-_qyD7UU&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=48",
+      "sample_count": 20,
+      "participants": [
+        "Alex",
+        "Chris",
+        "David",
+        "Lee",
+        "Mel",
+        "Xander"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "truth": 9,
+        "deception": 11
+      },
+      "first_filename": "YW_WILTY_EP48_truth1",
+      "last_filename": "YW_WILTY_EP48_lie11"
+    },
+    {
+      "ep_token": 49,
+      "youtube_id": "txoRmRLHD-E",
+      "youtube_url": "https://www.youtube.com/watch?v=txoRmRLHD-E&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=49",
+      "sample_count": 22,
+      "participants": [
+        "David",
+        "Kate",
+        "Lee",
+        "Miles",
+        "Richard"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "truth": 14,
+        "deception": 8
+      },
+      "first_filename": "YW_WILTY_EP49_truth1",
+      "last_filename": "YW_WILTY_EP49_truth14"
+    },
+    {
+      "ep_token": 50,
+      "youtube_id": "FvHR_5rI8NY",
+      "youtube_url": "https://www.youtube.com/watch?v=FvHR_5rI8NY&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=50",
+      "sample_count": 30,
+      "participants": [
+        "Claire",
+        "Dale",
+        "Lee",
+        "Miranda",
+        "Richard"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "deception": 15,
+        "truth": 15
+      },
+      "first_filename": "YW_WILTY_EP50_lie1",
+      "last_filename": "YW_WILTY_EP50_truth15"
+    },
+    {
+      "ep_token": 51,
+      "youtube_id": "XOOe7-3jptw",
+      "youtube_url": "https://www.youtube.com/watch?v=XOOe7-3jptw&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=51",
+      "sample_count": 15,
+      "participants": [
+        "David",
+        "Des",
+        "Rod",
+        "Sally"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "truth": 6,
+        "deception": 9
+      },
+      "first_filename": "YW_WILTY_EP51_truth1",
+      "last_filename": "YW_WILTY_EP51_truth6"
+    },
+    {
+      "ep_token": 52,
+      "youtube_id": "9vYm2nB7qX8",
+      "youtube_url": "https://www.youtube.com/watch?v=9vYm2nB7qX8&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=52",
+      "sample_count": 20,
+      "participants": [
+        "Andy",
+        "Christian",
+        "Diane",
+        "Gabby",
+        "Lee"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "truth": 12,
+        "deception": 8
+      },
+      "first_filename": "YW_WILTY_EP52_truth1",
+      "last_filename": "YW_WILTY_EP52_truth12"
+    },
+    {
+      "ep_token": 53,
+      "youtube_id": "bOPYvXBO7bE",
+      "youtube_url": "https://www.youtube.com/watch?v=bOPYvXBO7bE&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=53",
+      "sample_count": 27,
+      "participants": [
+        "Bob",
+        "David",
+        "Greg",
+        "Patsy",
+        "Richard"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "truth": 14,
+        "deception": 13
+      },
+      "first_filename": "YW_WILTY_EP53_truth1",
+      "last_filename": "YW_WILTY_EP53_truth14"
+    },
+    {
+      "ep_token": 54,
+      "youtube_id": "8DnDiHE1cqo",
+      "youtube_url": "https://www.youtube.com/watch?v=8DnDiHE1cqo&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=54",
+      "sample_count": 16,
+      "participants": [
+        "Bradley",
+        "Josie",
+        "Lee",
+        "Sarah"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "truth": 8,
+        "deception": 8
+      },
+      "first_filename": "YW_WILTY_EP54_truth1",
+      "last_filename": "YW_WILTY_EP54_lie8"
+    },
+    {
+      "ep_token": 55,
+      "youtube_id": "m5YR12v8bMA",
+      "youtube_url": "https://www.youtube.com/watch?v=m5YR12v8bMA&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=55",
+      "sample_count": 24,
+      "participants": [
+        "David",
+        "Emily",
+        "Jack",
+        "Jim"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "deception": 16,
+        "truth": 8
+      },
+      "first_filename": "YW_WILTY_EP55_lie1",
+      "last_filename": "YW_WILTY_EP55_lie16"
+    },
+    {
+      "ep_token": 56,
+      "youtube_id": "vgwUFePSlXI",
+      "youtube_url": "https://www.youtube.com/watch?v=vgwUFePSlXI&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=56",
+      "sample_count": 25,
+      "participants": [
+        "Bob",
+        "Claire",
+        "David",
+        "Jim",
+        "Lee",
+        "Richard",
+        "Xander"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "deception": 19,
+        "truth": 6
+      },
+      "first_filename": "YW_WILTY_EP56_lie1",
+      "last_filename": "YW_WILTY_EP56_lie19"
+    },
+    {
+      "ep_token": 57,
+      "youtube_id": "SG1B36dxeJ0",
+      "youtube_url": "https://www.youtube.com/watch?v=SG1B36dxeJ0&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=57",
+      "sample_count": 32,
+      "participants": [
+        "Dara Ó Briain",
+        "David Mitchell",
+        "Denise van Outen",
+        "Rhod Gilbert",
+        "Vernon Kay"
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "truth": 22,
+        "deception": 10
+      },
+      "first_filename": "BRI_WILTY_EP57_truth_1",
+      "last_filename": "BRI_WILTY_EP57_truth_32"
+    },
+    {
+      "ep_token": 58,
+      "youtube_id": "7fWdlSdE9Fo",
+      "youtube_url": "https://www.youtube.com/watch?v=7fWdlSdE9Fo&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=58",
+      "sample_count": 34,
+      "participants": [
+        "Charles Dance",
+        "David Mitchell",
+        "Gok Wan",
+        "Isy Suttie",
+        "Lee Mack",
+        "Stephen Mangan"
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "deception": 22,
+        "truth": 12
+      },
+      "first_filename": "BRI_WILTY_EP58_lie_1",
+      "last_filename": "BRI_WILTY_EP58_lie_34"
+    },
+    {
+      "ep_token": 59,
+      "youtube_id": "K_dUfIegnis",
+      "youtube_url": "https://www.youtube.com/watch?v=K_dUfIegnis&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=59 ",
+      "sample_count": 26,
+      "participants": [
+        "Jason Manford",
+        "Joan Bakewell ",
+        "Lee Mack",
+        "Paul Hollywood",
+        "Warwick Davis"
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "truth": 13,
+        "deception": 13
+      },
+      "first_filename": "BRI_WILTY_EP59_truth_1",
+      "last_filename": "BRI_WILTY_EP59_deception_26"
+    },
+    {
+      "ep_token": 60,
+      "youtube_id": "4er8rBrelyw",
+      "youtube_url": "https://www.youtube.com/watch?v=4er8rBrelyw&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=60",
+      "sample_count": 24,
+      "participants": [
+        "David Mitchell",
+        "Dermot O'Leary",
+        "Josh Widdicombe",
+        "Lee Mack",
+        "Mel Giedroyc"
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "truth": 10,
+        "deception": 14
+      },
+      "first_filename": "BRI_WILTY_EP60_truth_1",
+      "last_filename": "BRI_WILTY_EP60_lie_24"
+    },
+    {
+      "ep_token": 61,
+      "youtube_id": "vbsNrE6Oocs",
+      "youtube_url": "https://www.youtube.com/watch?v=vbsNrE6Oocs&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=61",
+      "sample_count": 37,
+      "participants": [
+        "Carol Kirkwood",
+        "David Mitchell",
+        "David O'Doherty",
+        "Lee Mack",
+        "Richard Osman ",
+        "Susan Calman"
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "deception": 20,
+        "truth": 12,
+        "Truth": 3,
+        "Deception": 2
+      },
+      "first_filename": "BRI_WILTY_EP61_lie_1",
+      "last_filename": "BRI_WILTY_EP61_lie_37"
+    },
+    {
+      "ep_token": 62,
+      "youtube_id": "jflRZk9V_qY",
+      "youtube_url": "https://www.youtube.com/watch?v=jflRZk9V_qY&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=62",
+      "sample_count": 31,
+      "participants": [
+        "Bob Mortimer",
+        "David Harewood",
+        "Jon Richardson",
+        "Lee Mack",
+        "Sarah Millican "
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "Truth": 19,
+        "Deception": 12
+      },
+      "first_filename": "BRI_WILTY_EP62_truth_1",
+      "last_filename": "BRI_WILTY_EP62_truth_31"
+    },
+    {
+      "ep_token": 63,
+      "youtube_id": "4iznh63xL44",
+      "youtube_url": "https://www.youtube.com/watch?v=4iznh63xL44&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=63",
+      "sample_count": 31,
+      "participants": [
+        "David Mitchell",
+        "Greg Rutherford",
+        "Henning Wehn",
+        "Kirsty Young",
+        "Lee Mack "
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "Truth": 26,
+        "Deception": 5
+      },
+      "first_filename": "BRI_WILTY_EP63_truth_1",
+      "last_filename": "BRI_WILTY_EP63_truth_31"
+    },
+    {
+      "ep_token": 64,
+      "youtube_id": "MZ_p8qaG08o",
+      "youtube_url": "https://www.youtube.com/watch?v=MZ_p8qaG08o&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=64",
+      "sample_count": 24,
+      "participants": [
+        "David Mitchell",
+        "Fiona Bruce",
+        "Fiona Bruce ",
+        "Lee Mack ",
+        "Micky Flanagan",
+        "Steve Jones "
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "Truth": 15,
+        "Deception": 9
+      },
+      "first_filename": "BRI_WILTY_EP64_truth_1",
+      "last_filename": "BRI_WILTY_EP64_lie_24"
+    },
+    {
+      "ep_token": 65,
+      "youtube_id": "Bo6sN8TmAUk",
+      "youtube_url": "https://www.youtube.com/watch?v=Bo6sN8TmAUk&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=65",
+      "sample_count": 18,
+      "participants": [
+        "Adam Buxton",
+        "Bruno Tonioli",
+        "David Mitchell",
+        "Kirsty Wark",
+        "Lee Mack"
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "Truth": 10,
+        "Deception": 8
+      },
+      "first_filename": "BRI_WILTY_EP65_truth_1",
+      "last_filename": "BRI_WILTY_EP65_lie_18"
+    },
+    {
+      "ep_token": 66,
+      "youtube_id": "JyqdXpgnDNo",
+      "youtube_url": "https://www.youtube.com/watch?v=JyqdXpgnDNo&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=66",
+      "sample_count": 19,
+      "participants": [
+        "Bob Mortimer",
+        "Kian Egan",
+        "Lee Mack",
+        "Mel Giedroyc"
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "Truth": 16,
+        "Deception": 3
+      },
+      "first_filename": "BRI_WILTY_EP66_truth_1",
+      "last_filename": "BRI_WILTY_EP66_truth_19"
+    },
+    {
+      "ep_token": 67,
+      "youtube_id": "JOqMqNlhLOI",
+      "youtube_url": "https://www.youtube.com/watch?v=JOqMqNlhLOI&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=67",
+      "sample_count": 16,
+      "participants": [
+        "David Mitchell",
+        "Ed Byrne",
+        "Heston Blumenthal",
+        "Lee Mack",
+        "Miles Jupp"
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "Deception": 9,
+        "Truth": 7
+      },
+      "first_filename": "BRI_WILTY_EP67_lie_1",
+      "last_filename": "BRI_WILTY_EP67_truth_16"
+    },
+    {
+      "ep_token": 68,
+      "youtube_id": "HPlXvaGFJ3I",
+      "youtube_url": "https://www.youtube.com/watch?v=HPlXvaGFJ3I&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=68",
+      "sample_count": 21,
+      "participants": [
+        "Carol Vorderman",
+        "David Mitchell",
+        "Hal Cruttenden",
+        "Kelly Hoppen",
+        "Lee Mack"
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "Deception": 13,
+        "Truth": 8
+      },
+      "first_filename": "BRI_WILTY_EP68_lie_1",
+      "last_filename": "BRI_WILTY_EP68_lie_21"
+    },
+    {
+      "ep_token": 69,
+      "youtube_id": "YOw1CSQ1Kro",
+      "youtube_url": "https://www.youtube.com/watch?v=YOw1CSQ1Kro&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=69",
+      "sample_count": 25,
+      "participants": [
+        "Amanda Abbington",
+        "Gareth Malone",
+        "Greg Davies",
+        "Phill Jupitus",
+        "Richard Osman"
+      ],
+      "prefixes": [
+        "BRI"
+      ],
+      "labels": {
+        "Deception": 15,
+        "Truth": 10
+      },
+      "first_filename": "BRI_WILTY_EP69_lie_1",
+      "last_filename": "BRI_WILTY_EP69_truth_26"
+    },
+    {
+      "ep_token": 70,
+      "youtube_id": "UOaPxUeJA3I",
+      "youtube_url": "https://www.youtube.com/watch?v=UOaPxUeJA3I&list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b&index=70&ab_channel=PolinaBogatova",
+      "sample_count": 21,
+      "participants": [
+        "David Mitchell",
+        "Jo Brand",
+        "Paul Foot",
+        "Ray Mears"
+      ],
+      "prefixes": [
+        "YW"
+      ],
+      "labels": {
+        "truth": 16,
+        "deception": 5
+      },
+      "first_filename": "YW_WILTY_EP70_truth1",
+      "last_filename": "YW_WILTY_EP70_lie21"
+    },
+    {
+      "ep_token": 71,
+      "youtube_id": "r_EYquoGsK0",
+      "youtube_url": "https://youtu.be/r_EYquoGsK0?list=PL5feTlxqLhgQd8vMlwhv8P954SXrHpR7b",
+      "sample_count": 49,
+      "participants": [
+        "Adrian",
+        "Ashley ",
+        "David",
+        "June",
+        "June ",
+        "Lee"
+      ],
+      "prefixes": [
+        "SJ"
+      ],
+      "labels": {
+        "truth": 32,
+        "deception": 17
+      },
+      "first_filename": "SJ_WILTY_EP71_true_1",
+      "last_filename": "SJ_WILTY_EP71_lie_18"
+    },
+    {
+      "ep_token": 72,
+      "youtube_id": "FCn_xqDKU6w",
+      "youtube_url": "https://youtu.be/FCn_xqDKU6w",
+      "sample_count": 26,
+      "participants": [
+        "Bob",
+        "Catherine ",
+        "David ",
+        "Gabbie",
+        "Gabbie ",
+        "Lee",
+        "Steve "
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "lie": 17,
+        "truth ": 9
+      },
+      "first_filename": "LS_WILTY_EP72_lie1",
+      "last_filename": "LS_WILTY_EP72_lie17"
+    },
+    {
+      "ep_token": 73,
+      "youtube_id": "CHT1ESSpKQU",
+      "youtube_url": "https://youtu.be/CHT1ESSpKQU",
+      "sample_count": 26,
+      "participants": [
+        "Alex",
+        "Alex ",
+        "Grey ",
+        "Jon ",
+        "Lee",
+        "Lee "
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "truth ": 17,
+        "lie": 9
+      },
+      "first_filename": "LS_WILTY_EP73_ true1",
+      "last_filename": "LS_WILTY_EP73_ lie9"
+    },
+    {
+      "ep_token": 75,
+      "youtube_id": "xmNBmKCGZXY",
+      "youtube_url": "https://youtu.be/xmNBmKCGZXY",
+      "sample_count": 1,
+      "participants": [
+        "Lee"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "lie": 1
+      },
+      "first_filename": "LS_WILTY_EP75_lie10",
+      "last_filename": "LS_WILTY_EP75_lie10"
+    },
+    {
+      "ep_token": 75,
+      "youtube_id": "zeY-HNXhvrg",
+      "youtube_url": "https://youtu.be/zeY-HNXhvrg",
+      "sample_count": 13,
+      "participants": [
+        "Bob",
+        "Danny ",
+        "David ",
+        "Grey ",
+        "Square"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "lie": 9,
+        "truth": 4
+      },
+      "first_filename": "LS_WILTY_EP75_lie1",
+      "last_filename": "LS_WILTY_EP75_lie9"
+    },
+    {
+      "ep_token": 76,
+      "youtube_id": "xmNBmKCGZXY",
+      "youtube_url": "https://youtu.be/xmNBmKCGZXY",
+      "sample_count": 21,
+      "participants": [
+        "Clara ",
+        "David ",
+        "Henning",
+        "Lee",
+        "Shawn"
+      ],
+      "prefixes": [
+        "LS"
+      ],
+      "labels": {
+        "truth": 14,
+        "truth ": 1,
+        "lie": 6
+      },
+      "first_filename": "LS_WILTY_EP76_true1",
+      "last_filename": "LS_WILTY_EP76_lie16"
+    }
+  ]
+}

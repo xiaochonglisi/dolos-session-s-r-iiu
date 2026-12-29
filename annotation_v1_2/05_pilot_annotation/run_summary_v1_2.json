@@ -1,0 +1,18 @@
+{
+  "mode": "pilot",
+  "version": "DOLOS_ISO24617_PROFILE_v1.2_auto_v2",
+  "sessions": [
+    "CLAIM_SESS_0001",
+    "CLAIM_SESS_0002",
+    "CLAIM_SESS_0003",
+    "CLAIM_SESS_0004",
+    "CLAIM_SESS_0005",
+    "CLAIM_SESS_0007",
+    "CLAIM_SESS_0030",
+    "PARTIAL_CLAIM_SESS_0001"
+  ],
+  "drlink_count": 15,
+  "question_count": 220,
+  "information_point_count": 67,
+  "exception_count": 0
+}

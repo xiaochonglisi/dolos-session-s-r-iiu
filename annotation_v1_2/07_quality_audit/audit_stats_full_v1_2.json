@@ -1,0 +1,89 @@
+{
+  "mode": "full",
+  "drlink_count": 1479,
+  "question_count": 8527,
+  "information_point_count": 3416,
+  "relation_distribution": {
+    "expansion": 293,
+    "condition": 171,
+    "contrast": 449,
+    "cause": 421,
+    "elaboration": 111,
+    "purpose": 25,
+    "exemplification": 9
+  },
+  "relation_confidence": {
+    "low": 429,
+    "high": 481,
+    "medium": 569
+  },
+  "relation_realization": {
+    "implicit": 404,
+    "explicit": 1075
+  },
+  "cross_turn_links": 658,
+  "question_need_distribution": {
+    "time": 464,
+    "verification": 3322,
+    "other": 3071,
+    "purpose": 92,
+    "quantity": 152,
+    "person": 294,
+    "manner": 413,
+    "cause": 325,
+    "place": 365,
+    "evidence": 16,
+    "procedural": 13
+  },
+  "question_confidence": {
+    "high": 5514,
+    "medium": 2053,
+    "low": 960
+  },
+  "information_status_distribution": {
+    "first_mention": 2448,
+    "uncertain": 55,
+    "added_detail": 816,
+    "correction": 76,
+    "restatement": 21
+  },
+  "scene_type_distribution": {
+    "statement": 821,
+    "answer": 2595
+  },
+  "point_confidence": {
+    "medium": 3113,
+    "low": 303
+  },
+  "review_rates": {
+    "drlinks": 0.6747802569303584,
+    "questions": 0.35334818810836166,
+    "points": 1.0
+  },
+  "priority_relations_present": {
+    "elaboration": true,
+    "cause": true,
+    "purpose": true,
+    "exemplification": true,
+    "restatement": false,
+    "expansion": true,
+    "contrast": true,
+    "condition": true
+  },
+  "required_needs_present": {
+    "person": true,
+    "time": true,
+    "place": true,
+    "quantity": true,
+    "cause": true,
+    "purpose": true,
+    "manner": true,
+    "evidence": true
+  },
+  "required_status_present": {
+    "first_mention": true,
+    "restatement": true,
+    "added_detail": true,
+    "correction": true
+  }
+}

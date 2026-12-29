@@ -1,0 +1,29 @@
+{
+  "stage": "claim_anchored_sessions_v9",
+  "created_at": "2026-12-21T20:58:50+08:00",
+  "videos": 75,
+  "wiki_claim_anchor_attempts": 647,
+  "claim_anchor_confidence": {
+    "high": 538,
+    "low": 19,
+    "unmatched": 70,
+    "medium": 20
+  },
+  "output_claim_sessions_with_dolos_clips": 374,
+  "clip_rows": 1678,
+  "clip_mapping_status": {
+    "mapped_by_claim_interval": 1556,
+    "unresolved_no_claim_interval": 122
+  },
+  "unresolved_reasons": {
+    "claim_opening_not_reliably_located_in_this_video_edit": 29,
+    "no_timed_transcript_source": 93
+  },
+  "v8_crosswalk_change_type": {
+    "one_to_one": 543,
+    "v8_split_across_claims": 17,
+    "unmapped": 36
+  },
+  "truth_lie_labels_used": false,
+  "old_session_annotations_used": false
+}

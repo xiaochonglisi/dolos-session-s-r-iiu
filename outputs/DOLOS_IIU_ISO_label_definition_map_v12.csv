@@ -1,0 +1,16 @@
+﻿legacy_field,legacy_value,legacy_definition,iso_counterpart,default_mapping_status
+L1,AFFIRM,target establishes or affirms content,Inform or Answer/Confirm depending on question dependence,compatible_but_different_granularity
+L1,EXPAND,target elaborates previously opened content,Inform or Answer; ISO has no EXPAND function,compatible_but_different_granularity
+L1,HEDGE,target qualifies certainty or commitment,"certainty=uncertain qualifier, not a Task function",not_comparable
+L1,REJECT,target rejects prior content,Disconfirm or Disagreement,equivalent
+operation,ASSERT,assert a proposition,Inform or Answer,compatible_but_different_granularity
+operation,ELABORATE,add detail,Inform or Answer,compatible_but_different_granularity
+operation,EXPLAIN,give cause or explanation,Inform or Answer,compatible_but_different_granularity
+operation,QUALIFY,qualify a proposition,certainty/conditionality qualifier,not_comparable
+operation,CONFIRM,confirm prior proposition,Confirm,equivalent
+operation,DENY,deny prior proposition,Disconfirm,equivalent
+operation,REVISE,replace earlier content,Correction or SelfCorrection,compatible_but_different_granularity
+task,ESTABLISH|DETAIL|CLARIFY|CAUSE|VERIFY|OPEN,session information-slot / discourse task,no ISO communicative function equivalent,not_comparable
+L2_center,OPEN|ANSWER|FOLLOW,position of the unit in the local exchange,"stimulus_status and Answer/Inform family, not a 1:1 function",compatible_but_different_granularity
+relation_to_question,RESPONDS_TO|NONE,whether the IIU is linked to a related question,functionalDependence link,compatible_but_different_granularity
+related_question_id,question id or empty,single related question pointer,stimulus unit plus one or more dependence antecedents,compatible_but_different_granularity

@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-20T00:00:00Z",
+  "pages": [
+    {
+      "episode_code": "04x01",
+      "source_type": "overview",
+      "page_title": "Series_4,_Episode_1",
+      "status": "ok",
+      "api_url": "fixture://overview",
+      "parse": {"text": "<div class=\"mw-parser-output\"><p>Title: Series 4, Episode 1</p><p>Sanjeev Bhaskar: I once had to ask Michael Winner to calm down. — True</p></div>"}
+    },
+    {
+      "episode_code": "03x01",
+      "source_type": "transcript",
+      "page_title": "Series_3,_Episode_1_Transcript",
+      "status": "ok",
+      "api_url": "fixture://transcript",
+      "parse": {"text": "<div class=\"mw-parser-output\"><h2>Transcript</h2><p>Rob: Good evening.</p><p>Carol?: Oh, me, okay.</p><p>??: Who?</p></div>"}
+    },
+    {
+      "episode_code": "01x01",
+      "source_type": "transcript",
+      "page_title": "Series_1,_Episode_1_Transcript",
+      "status": "missing_or_api_error",
+      "api_url": "fixture://missing"
+    }
+  ]
+}

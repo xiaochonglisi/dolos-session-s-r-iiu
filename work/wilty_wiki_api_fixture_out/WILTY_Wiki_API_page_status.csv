@@ -1,0 +1,4 @@
+﻿episode_code,source_type,status,records,page_title,api_url
+04x01,overview,ok,1,"Series_4,_Episode_1",fixture://overview
+03x01,transcript,ok,3,"Series_3,_Episode_1_Transcript",fixture://transcript
+01x01,transcript,missing_or_api_error,0,"Series_1,_Episode_1_Transcript",fixture://missing

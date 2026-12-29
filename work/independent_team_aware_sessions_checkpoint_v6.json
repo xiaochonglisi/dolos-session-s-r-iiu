@@ -1,0 +1,25 @@
+{
+  "stage": "independent_team_aware_sessions_v6",
+  "created_at": "2026-12-21T19:55:05+08:00",
+  "generation_used_old_session_annotations": false,
+  "sessions": 610,
+  "target_team_coverage": {
+    "Lee's Team": 304,
+    "David's Team": 281,
+    "HOST": 4,
+    "UNRESOLVED": 13,
+    "Greg's Team": 8
+  },
+  "turn_speaker_basis": {
+    "unresolved": 26000,
+    "WILTY_host_procedural_prompt": 698,
+    "DOLOS_protagonist_design_confirmed_by_user": 3704,
+    "WILTY_Wiki_claim_text_continuation": 15,
+    "ForeverDreaming_explicit_speaker_cue_text_aligned": 65,
+    "WILTY_opposing_team_question_structure": 9173,
+    "WILTY_host_transition_or_reveal_structure": 69
+  },
+  "explicit_foreverdreaming_turn_matches": 88,
+  "target_overlap_turns_promoted_to_high_speaker_confidence": 3704,
+  "note": "Team-level questioner assignment is a structural prior, not an exact person identity. Exact speaker names are only used when explicitly evidenced."
+}

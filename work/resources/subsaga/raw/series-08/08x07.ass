@@ -1,0 +1,685 @@
+[Script Info]
+Title: 
+Original Script: <unknown>
+Script Updated By: http://subsaga.com/
+ScriptType: v4.00+
+Script Type: v4.00+
+PlayResX: 0
+PlayResY: 0
+PlayDepth: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,Bold,Italic,Underline,Alignment
+Style: s0,sansSerif,16,&H00FFFFFF,0,0,0,2
+Style: s2,sansSerif,16,&H0000FF00,0,0,0,2
+Style: s1,sansSerif,16,&H0000FFFF,0,0,0,2
+Style: s3,sansSerif,16,&H00FFFF00,0,0,0,2
+
+[Events]
+Format: Layer, Start, End, Style, Actor, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:19.64,0:00:22.96,s0,,0000,0000,0000,,APPLAUSE
+Dialogue: 0,0:00:22.96,0:00:26.12,s1,,0000,0000,0000,,Good evening, and welcome to\nWould I Lie To You? -
+Dialogue: 0,0:00:26.12,0:00:28.20,s1,,0000,0000,0000,,the show that says,\n"If it looks like a lie
+Dialogue: 0,0:00:28.20,0:00:31.08,s1,,0000,0000,0000,,"and sounds like a lie,\nthen it's probably true."
+Dialogue: 0,0:00:31.08,0:00:34.72,s1,,0000,0000,0000,,On David Mitchell's team tonight,\nhe's the comedian's comedian
+Dialogue: 0,0:00:34.72,0:00:36.44,s1,,0000,0000,0000,,and the hairdresser's nightmare,
+Dialogue: 0,0:00:36.44,0:00:37.60,s1,,0000,0000,0000,,it's Paul Foot.
+Dialogue: 0,0:00:37.60,0:00:39.16,s0,,0000,0000,0000,,APPLAUSE AND CHEERING
+Dialogue: 0,0:00:40.52,0:00:43.96,s1,,0000,0000,0000,,And the star of Getting On,\nwhere she plays a nurse
+Dialogue: 0,0:00:43.96,0:00:47.72,s1,,0000,0000,0000,,whose jobs include bathing old\npeople and emptying their bed pans.
+Dialogue: 0,0:00:47.72,0:00:50.48,s1,,0000,0000,0000,,Forgive me if I don't shake hands,\nit's Jo Brand.
+Dialogue: 0,0:00:50.48,0:00:51.80,s0,,0000,0000,0000,,APPLAUSE AND CHEERING
+Dialogue: 0,0:00:53.80,0:00:58.68,s1,,0000,0000,0000,,And on Lee Mack's team tonight,\na survival expert
+Dialogue: 0,0:00:58.68,0:01:02.56,s1,,0000,0000,0000,,who can kill, skin and gut a rabbit\nin seconds.
+Dialogue: 0,0:01:02.56,0:01:04.88,s1,,0000,0000,0000,,That's the last time I take him\nto a petting zoo.
+Dialogue: 0,0:01:04.88,0:01:06.16,s1,,0000,0000,0000,,It's Ray Mears.
+Dialogue: 0,0:01:06.16,0:01:07.60,s0,,0000,0000,0000,,APPLAUSE AND CHEERING
+Dialogue: 0,0:01:09.00,0:01:11.36,s1,,0000,0000,0000,,And a stand up comedian
+Dialogue: 0,0:01:11.36,0:01:14.44,s1,,0000,0000,0000,,who, until a few years ago,\nused to live with her nan.
+Dialogue: 0,0:01:14.44,0:01:16.96,s1,,0000,0000,0000,,Must have been a bit awkward\nfor her to bring young men home
+Dialogue: 0,0:01:16.96,0:01:19.28,s1,,0000,0000,0000,,what with her granddaughter\nbeing there all the time.
+Dialogue: 0,0:01:19.28,0:01:20.80,s1,,0000,0000,0000,,It's Roisin Conaty.
+Dialogue: 0,0:01:20.80,0:01:22.12,s0,,0000,0000,0000,,APPLAUSE AND CHEERING
+Dialogue: 0,0:01:23.48,0:01:26.80,s1,,0000,0000,0000,,And so we begin with Round 1,\nHome Truths,
+Dialogue: 0,0:01:26.80,0:01:28.80,s1,,0000,0000,0000,,where our panellists\neach read out a statement
+Dialogue: 0,0:01:28.80,0:01:30.28,s1,,0000,0000,0000,,from the card in front of them.
+Dialogue: 0,0:01:30.28,0:01:32.80,s1,,0000,0000,0000,,To make things harder,\nthey've never seen the card before,
+Dialogue: 0,0:01:32.80,0:01:35.04,s1,,0000,0000,0000,,they've no idea\nwhat they'll be faced with,
+Dialogue: 0,0:01:35.04,0:01:38.32,s1,,0000,0000,0000,,and it's up to the opposing team\nto sort the fact from the fiction.
+Dialogue: 0,0:01:38.32,0:01:41.44,s2,,0000,0000,0000,,{\1c&H00FFFF&}- And Jo is first up tonight.{\r}\N- Right.
+Dialogue: 0,0:01:42.84,0:01:46.84,s2,,0000,0000,0000,,"Once, on Christmas Day, I was\nforced to hitch hike my way home
+Dialogue: 0,0:01:46.84,0:01:49.40,s2,,0000,0000,0000,,"and was picked up\nby four different drivers."
+Dialogue: 0,0:01:50.48,0:01:51.96,s0,,0000,0000,0000,,- CHUCKLING\N{\1c&H00FFFF&}- Lee's team.{\r}
+Dialogue: 0,0:01:51.96,0:01:53.56,s3,,0000,0000,0000,,Where were you going from and to?
+Dialogue: 0,0:01:53.56,0:01:57.12,s2,,0000,0000,0000,,I was going from London\ndown to Hastings.
+Dialogue: 0,0:01:57.12,0:01:58.52,s3,,0000,0000,0000,,How old were you?
+Dialogue: 0,0:01:58.52,0:02:01.04,s2,,0000,0000,0000,,Er, I was about 17 and a half.
+Dialogue: 0,0:02:01.04,0:02:03.96,s3,,0000,0000,0000,,And because nothing was running\non Christmas Day or you were skint?
+Dialogue: 0,0:02:03.96,0:02:06.00,s2,,0000,0000,0000,,No, well, what happened was\nI was meant to go home
+Dialogue: 0,0:02:06.00,0:02:08.36,s2,,0000,0000,0000,,on Christmas Eve\nbut I missed the last train.
+Dialogue: 0,0:02:08.36,0:02:11.00,s0,,0000,0000,0000,,- So you started your journey\nin London?\N{\1c&H00FF00&}- I did.{\r}
+Dialogue: 0,0:02:11.00,0:02:13.80,s3,,0000,0000,0000,,- And how long did it take\nto get picked up?\N{\1c&H00FF00&}- Um...{\r}
+Dialogue: 0,0:02:13.80,0:02:16.80,s2,,0000,0000,0000,,{\1c&HFFFF00&}- For the first bit.{\r}\N- Not long\nactually. 10 minutes...ish.
+Dialogue: 0,0:02:16.80,0:02:18.00,s3,,0000,0000,0000,,And he said?
+Dialogue: 0,0:02:18.00,0:02:19.76,s2,,0000,0000,0000,,"Would...would you like to come back
+Dialogue: 0,0:02:19.76,0:02:22.48,s2,,0000,0000,0000,,"and have Christmas lunch with me?\nI'm very lonely."
+Dialogue: 0,0:02:22.48,0:02:24.00,s2,,0000,0000,0000,,{\1c&H00FFFF&}- Seriously, he said that?{\r}\N- Yeah.
+Dialogue: 0,0:02:24.00,0:02:25.84,s1,,0000,0000,0000,,What sort of a man was he?
+Dialogue: 0,0:02:25.84,0:02:29.04,s2,,0000,0000,0000,,He was a gay man in his mid 70s.
+Dialogue: 0,0:02:29.04,0:02:30.56,s1,,0000,0000,0000,,How far did you go with him?
+Dialogue: 0,0:02:30.56,0:02:31.68,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:02:31.68,0:02:33.28,s1,,0000,0000,0000,,No! Whoa, no, no, no, no.
+Dialogue: 0,0:02:33.28,0:02:35.84,s1,,0000,0000,0000,,I mean how far on your journey\ndid you go?
+Dialogue: 0,0:02:35.84,0:02:39.04,s2,,0000,0000,0000,,He drop... I think he drove me\nabout 10 miles.
+Dialogue: 0,0:02:39.04,0:02:42.04,s2,,0000,0000,0000,,{\1c&H00FFFF&}- Right.{\r}\N- Something like that.\N{\1c&H00FFFF&}- So that's the first person.{\r}\N- Yeah.
+Dialogue: 0,0:02:42.04,0:02:43.84,s1,,0000,0000,0000,,And then do you remember\nthe second one?
+Dialogue: 0,0:02:43.84,0:02:45.28,s1,,0000,0000,0000,,{\1c&H00FF00&}- Er, a woman...{\r}\N- Yes.
+Dialogue: 0,0:02:45.28,0:02:48.64,s2,,0000,0000,0000,,..who picked me up round about\nthe Eltham area, I think.
+Dialogue: 0,0:02:48.64,0:02:50.92,s3,,0000,0000,0000,,Oh, I like a euphemism\nearly on in the show.
+Dialogue: 0,0:02:50.92,0:02:53.44,s0,,0000,0000,0000,,- ALL LAUGH\N{\1c&H00FF00&}- Sh... Sh...{\r}
+Dialogue: 0,0:02:55.20,0:02:58.24,s3,,0000,0000,0000,,We've all been picked up\nin the Eltham area, haven't we?
+Dialogue: 0,0:02:58.24,0:03:00.56,s2,,0000,0000,0000,,Actually you're more accurate\nthan you realise.
+Dialogue: 0,0:03:00.56,0:03:03.00,s2,,0000,0000,0000,,She actually did make a pass at me.
+Dialogue: 0,0:03:03.00,0:03:04.60,s3,,0000,0000,0000,,You... This is two now!
+Dialogue: 0,0:03:04.60,0:03:07.40,s2,,0000,0000,0000,,Well, um, she said,\n"Where do you want to go?"
+Dialogue: 0,0:03:10.36,0:03:13.16,s2,,0000,0000,0000,,And I said, "Down to the coast,\nplease."
+Dialogue: 0,0:03:13.16,0:03:14.48,s1,,0000,0000,0000,,Oh, my God.
+Dialogue: 0,0:03:16.12,0:03:18.08,s1,,0000,0000,0000,,Oh, oh.
+Dialogue: 0,0:03:18.08,0:03:19.60,s1,,0000,0000,0000,,Did she go down to the coast?
+Dialogue: 0,0:03:19.60,0:03:22.92,s2,,0000,0000,0000,,Well, what she actually did was\nshe put her arm round my neck
+Dialogue: 0,0:03:22.92,0:03:24.00,s2,,0000,0000,0000,,and tried to kiss me.
+Dialogue: 0,0:03:24.00,0:03:26.20,s3,,0000,0000,0000,,She didn't. What had led her\nto believe that this was
+Dialogue: 0,0:03:26.20,0:03:27.76,s3,,0000,0000,0000,,a possibility? What had happened?
+Dialogue: 0,0:03:27.76,0:03:29.68,s0,,0000,0000,0000,,The mistletoe on the wing mirror?
+Dialogue: 0,0:03:29.68,0:03:31.72,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:03:31.72,0:03:33.00,s2,,0000,0000,0000,,So she tried to kiss me,
+Dialogue: 0,0:03:33.00,0:03:35.12,s2,,0000,0000,0000,,I opened the door and got out\nof the car,
+Dialogue: 0,0:03:35.12,0:03:36.64,s3,,0000,0000,0000,,{\1c&H00FF00&}- and ran away.{\r}\N- Ah, so that's...
+Dialogue: 0,0:03:36.64,0:03:38.60,s3,,0000,0000,0000,,That explains the second story.
+Dialogue: 0,0:03:38.60,0:03:40.64,s3,,0000,0000,0000,,Right, now get to the third one.
+Dialogue: 0,0:03:40.64,0:03:43.64,s2,,0000,0000,0000,,{\1c&HFFFF00&}- What happened?{\r}\N- The third...\nThe third guy was deaf.
+Dialogue: 0,0:03:44.84,0:03:46.12,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:03:47.88,0:03:48.92,s2,,0000,0000,0000,,He...
+Dialogue: 0,0:03:48.92,0:03:51.72,s3,,0000,0000,0000,,I'll tell you what, if this turns\nout to be a lie, you deserve a medal
+Dialogue: 0,0:03:51.72,0:03:53.36,s3,,0000,0000,0000,,for the...
+Dialogue: 0,0:03:53.36,0:03:56.92,s3,,0000,0000,0000,,For making this as least plausible\nas possible en route to the story.
+Dialogue: 0,0:03:56.92,0:03:58.92,s2,,0000,0000,0000,,{\1c&HFFFF00&}- But, OK, so he's deaf.{\r}\N- Yeah.
+Dialogue: 0,0:03:58.92,0:04:00.84,s2,,0000,0000,0000,,{\1c&HFFFF00&}- Right.{\r}\N- And so, I...
+Dialogue: 0,0:04:00.84,0:04:04.12,s2,,0000,0000,0000,,I had to write down\nwhere I wanted to go.
+Dialogue: 0,0:04:04.12,0:04:07.24,s3,,0000,0000,0000,,- And you said Hastings on the card?\N{\1c&H00FF00&}- Yeah.{\r}\N- What did he say?
+Dialogue: 0,0:04:07.24,0:04:10.16,s2,,0000,0000,0000,,He didn't say anything,\nhe just started driving.
+Dialogue: 0,0:04:10.16,0:04:12.20,s0,,0000,0000,0000,,- Oh, my God.\N{\1c&HFFFF00&}- That's a bit menacing,\nisn't it?{\r}
+Dialogue: 0,0:04:12.20,0:04:14.12,s2,,0000,0000,0000,,He didn't look scary.
+Dialogue: 0,0:04:14.12,0:04:15.76,s1,,0000,0000,0000,,And who was the fourth?
+Dialogue: 0,0:04:15.76,0:04:17.68,s2,,0000,0000,0000,,The fourth was a farmer.
+Dialogue: 0,0:04:18.80,0:04:22.00,s2,,0000,0000,0000,,He said that he was fed up\nwith his family,
+Dialogue: 0,0:04:22.00,0:04:25.12,s2,,0000,0000,0000,,so he took me all the way\nto Hastings from London.
+Dialogue: 0,0:04:26.80,0:04:28.64,s3,,0000,0000,0000,,So he's having a bad day\non Christmas Day
+Dialogue: 0,0:04:28.64,0:04:30.72,s3,,0000,0000,0000,,and decides he'd rather\ndrive you to Hastings.
+Dialogue: 0,0:04:30.72,0:04:34.40,s2,,0000,0000,0000,,Well, he said that he'd told his\nwife he was going out for a paper.
+Dialogue: 0,0:04:37.52,0:04:38.56,s2,,0000,0000,0000,,That's the end, really,
+Dialogue: 0,0:04:38.56,0:04:40.88,s2,,0000,0000,0000,,cos he dropped me off\nwhere I was going.
+Dialogue: 0,0:04:40.88,0:04:43.40,s0,,0000,0000,0000,,Did you invite the man in\nfor a mince pie or something?
+Dialogue: 0,0:04:43.40,0:04:46.12,s3,,0000,0000,0000,,{\1c&H00FF00&}- No.{\r}\N- You didn't even invite him in?
+Dialogue: 0,0:04:46.12,0:04:47.20,s2,,0000,0000,0000,,No.
+Dialogue: 0,0:04:48.12,0:04:50.36,s0,,0000,0000,0000,,{\1c&H00FF00&}- Do you think that's a bit weird?{\r}\N{\1c&H00FFFF&}- I don't.{\r}
+Dialogue: 0,0:04:50.36,0:04:52.76,s0,,0000,0000,0000,,I think it's the weirdest bit\nof the story.
+Dialogue: 0,0:04:56.48,0:05:00.52,s0,,0000,0000,0000,,He's given you a lift all the way\nto Hastings on Christmas Day.
+Dialogue: 0,0:05:00.52,0:05:03.48,s0,,0000,0000,0000,,He's the only one who hasn't\nmade a sexual pass at you.
+Dialogue: 0,0:05:03.48,0:05:05.16,s0,,0000,0000,0000,,He's been entirely honourable.
+Dialogue: 0,0:05:05.16,0:05:08.48,s0,,0000,0000,0000,,Just give him a little bit of a\nmince pie and some brandy butter.
+Dialogue: 0,0:05:09.92,0:05:12.24,s1,,0000,0000,0000,,So, what do you think?\nThere's a lot of detail in there.
+Dialogue: 0,0:05:12.24,0:05:14.80,s0,,0000,0000,0000,,- I think it's not true.\N{\1c&HFFFF00&}- Based on?{\r}
+Dialogue: 0,0:05:14.80,0:05:15.96,s2,,0000,0000,0000,,I think she's just...
+Dialogue: 0,0:05:15.96,0:05:18.88,s2,,0000,0000,0000,,It's got too many characters,\nlike a Tarantino film.
+Dialogue: 0,0:05:20.40,0:05:22.40,s3,,0000,0000,0000,,The bit I'm doubting is that...
+Dialogue: 0,0:05:22.40,0:05:24.92,s3,,0000,0000,0000,,Wouldn't you just write\non a piece of paper, "Hastings"
+Dialogue: 0,0:05:24.92,0:05:26.88,s3,,0000,0000,0000,,and hope someone's going there,\nrather than,
+Dialogue: 0,0:05:26.88,0:05:28.56,s3,,0000,0000,0000,,"Anyone going sort of that way,
+Dialogue: 0,0:05:28.56,0:05:30.48,s3,,0000,0000,0000,,"and I'll keep getting out\nand getting out?"
+Dialogue: 0,0:05:30.48,0:05:31.64,s0,,0000,0000,0000,,Have you ever hitch hiked?
+Dialogue: 0,0:05:31.64,0:05:34.00,s0,,0000,0000,0000,,You sound very idealistic\nabout it all.
+Dialogue: 0,0:05:34.96,0:05:37.96,s0,,0000,0000,0000,,"Well, I'm not getting in a car\nuntil they're going to Hastings.
+Dialogue: 0,0:05:39.00,0:05:41.92,s0,,0000,0000,0000,,"I don't care what day of the year\nit is."
+Dialogue: 0,0:05:41.92,0:05:43.24,s0,,0000,0000,0000,,"Hastings, no."
+Dialogue: 0,0:05:44.80,0:05:45.84,s1,,0000,0000,0000,,Paul does have a point.
+Dialogue: 0,0:05:45.84,0:05:47.20,s1,,0000,0000,0000,,That's not how it works.
+Dialogue: 0,0:05:47.20,0:05:49.16,s1,,0000,0000,0000,,You just go a little bit,\nand then maybe...
+Dialogue: 0,0:05:49.16,0:05:51.32,s1,,0000,0000,0000,,And that's part of the fun\nof hitch hiking.
+Dialogue: 0,0:05:51.32,0:05:53.72,s3,,0000,0000,0000,,Rob, don't try and pretend to me\nyou've ever hitch hiked.
+Dialogue: 0,0:05:53.72,0:05:55.08,s3,,0000,0000,0000,,I know you well enough to know.
+Dialogue: 0,0:05:55.08,0:05:58.36,s3,,0000,0000,0000,,Getting at the back of a Mercedes\nonce a week is not hitch hiking.
+Dialogue: 0,0:05:58.36,0:05:59.40,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:06:00.64,0:06:02.28,s1,,0000,0000,0000,,I've seen it in films though.
+Dialogue: 0,0:06:03.76,0:06:05.16,s2,,0000,0000,0000,,{\1c&HFFFF00&}- So Ray think's it's true.{\r}\N- True.
+Dialogue: 0,0:06:05.16,0:06:07.00,s2,,0000,0000,0000,,It's got to be true.\nToo wacky to be made up.
+Dialogue: 0,0:06:07.00,0:06:08.76,s3,,0000,0000,0000,,You think they're too wacky\nto be made up,
+Dialogue: 0,0:06:08.76,0:06:10.28,s3,,0000,0000,0000,,you think it's too wacky to be true.
+Dialogue: 0,0:06:10.28,0:06:13.44,s0,,0000,0000,0000,,Yeah, I think she enjoyed\nmaking them up.
+Dialogue: 0,0:06:13.44,0:06:14.88,s1,,0000,0000,0000,,So what's it going to be then, Lee?
+Dialogue: 0,0:06:14.88,0:06:16.36,s3,,0000,0000,0000,,OK, well, we'll say...
+Dialogue: 0,0:06:16.36,0:06:19.04,s3,,0000,0000,0000,,Be it on your head, Ray,\nbut we'll say it's the truth.
+Dialogue: 0,0:06:19.04,0:06:23.12,s1,,0000,0000,0000,,Saying it's the truth. OK.\nJo Brand, truth or lie?
+Dialogue: 0,0:06:23.12,0:06:25.04,s2,,0000,0000,0000,,It is...
+Dialogue: 0,0:06:25.04,0:06:26.16,s2,,0000,0000,0000,,..true.
+Dialogue: 0,0:06:26.16,0:06:27.84,s0,,0000,0000,0000,,APPLAUSE\nAh!
+Dialogue: 0,0:06:30.44,0:06:31.56,s1,,0000,0000,0000,,Yeah, it is true.
+Dialogue: 0,0:06:31.56,0:06:34.12,s1,,0000,0000,0000,,Jo did have to hitch hike home\non Christmas Day
+Dialogue: 0,0:06:34.12,0:06:36.52,s1,,0000,0000,0000,,and was picked up\nby four different drivers.
+Dialogue: 0,0:06:36.52,0:06:37.96,s1,,0000,0000,0000,,Paul, you're next.
+Dialogue: 0,0:06:37.96,0:06:39.80,s0,,0000,0000,0000,,{\1c&H00FFFF&}- Oh, dear.{\r}\N- LAUGHTER
+Dialogue: 0,0:06:41.36,0:06:44.60,s2,,0000,0000,0000,,"I am absolutely repulsed\nby beards."
+Dialogue: 0,0:06:46.16,0:06:48.96,s0,,0000,0000,0000,,AUDIENCE LAUGHS HYSTERICALLY
+Dialogue: 0,0:06:54.24,0:06:56.56,s2,,0000,0000,0000,,"When my friend grew a beard,
+Dialogue: 0,0:06:56.56,0:07:00.40,s2,,0000,0000,0000,,"I changed my phone number\nso he couldn't contact me."
+Dialogue: 0,0:07:01.76,0:07:03.80,s1,,0000,0000,0000,,Right, there we are. Lee.
+Dialogue: 0,0:07:03.80,0:07:05.84,s2,,0000,0000,0000,,{\1c&HFFFF00&}- What's his name?{\r}\N- His name is Ben.
+Dialogue: 0,0:07:05.84,0:07:08.24,s3,,0000,0000,0000,,Ben. And what did Ben do?
+Dialogue: 0,0:07:08.24,0:07:10.60,s2,,0000,0000,0000,,Well, he used to be a child.
+Dialogue: 0,0:07:13.16,0:07:16.20,s2,,0000,0000,0000,,Then, when he got older,\nhe was a tree surgeon.
+Dialogue: 0,0:07:16.20,0:07:17.32,s3,,0000,0000,0000,,Right.
+Dialogue: 0,0:07:18.76,0:07:22.56,s3,,0000,0000,0000,,So, what is it about beards\nthat you find so repulsive?
+Dialogue: 0,0:07:22.56,0:07:23.76,s2,,0000,0000,0000,,Well, it's just...
+Dialogue: 0,0:07:24.76,0:07:28.44,s2,,0000,0000,0000,,Like...like the idea\nof touching a beard is horrible
+Dialogue: 0,0:07:28.44,0:07:31.24,s2,,0000,0000,0000,,and it can't be hygienic.
+Dialogue: 0,0:07:31.24,0:07:32.64,s2,,0000,0000,0000,,I mean there must be dirt in it.
+Dialogue: 0,0:07:32.64,0:07:34.00,s1,,0000,0000,0000,,Well, look to your left.
+Dialogue: 0,0:07:34.00,0:07:36.36,s1,,0000,0000,0000,,I think you'd have to go a long way
+Dialogue: 0,0:07:36.36,0:07:40.52,s1,,0000,0000,0000,,to find a better,\nmore respectfully kept beard
+Dialogue: 0,0:07:40.52,0:07:41.80,s1,,0000,0000,0000,,than David Mitchell's.
+Dialogue: 0,0:07:41.80,0:07:45.48,s2,,0000,0000,0000,,But David Mitchell can afford\nto have a beard cleaning person.
+Dialogue: 0,0:07:45.48,0:07:47.04,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:07:47.04,0:07:50.00,s2,,0000,0000,0000,,The average beard person just...\nThey don't ever wash it, do they?
+Dialogue: 0,0:07:50.00,0:07:52.16,s2,,0000,0000,0000,,It's all dirty. Bits of egg\nin there and all sorts.
+Dialogue: 0,0:07:53.12,0:07:55.88,s3,,0000,0000,0000,,- You would never consider a beard\nthen, obviously?\N{\1c&H00FF00&}- Oh, no. I...{\r}
+Dialogue: 0,0:07:55.88,0:07:57.40,s3,,0000,0000,0000,,But on a windy day,
+Dialogue: 0,0:07:57.40,0:08:00.64,s3,,0000,0000,0000,,surely those bits of hair around\nthe side of your head
+Dialogue: 0,0:08:00.64,0:08:02.12,s3,,0000,0000,0000,,are going to go over your face,
+Dialogue: 0,0:08:02.12,0:08:03.76,s3,,0000,0000,0000,,cos that's quite long hair\nyou've got.
+Dialogue: 0,0:08:03.76,0:08:06.04,s0,,0000,0000,0000,,{\1c&H00FF00&}- But they're all lovely and soft.{\r}\N{\1c&HFFFF00&}- Well.{\r}
+Dialogue: 0,0:08:06.04,0:08:09.68,s2,,0000,0000,0000,,Whereas, with a beard,\nit's all scratchy and thick hair.
+Dialogue: 0,0:08:09.68,0:08:12.20,s1,,0000,0000,0000,,I imagine David's beard\nisn't scratchy,
+Dialogue: 0,0:08:12.20,0:08:18.12,s1,,0000,0000,0000,,I imagine David's beard\nis comforting, soft and welcoming.
+Dialogue: 0,0:08:18.12,0:08:19.64,s1,,0000,0000,0000,,And I invite you now...
+Dialogue: 0,0:08:22.32,0:08:24.76,s1,,0000,0000,0000,,..to enjoy David's beard.
+Dialogue: 0,0:08:24.76,0:08:27.72,s0,,0000,0000,0000,,I mean, strictly speaking\nit's not your invitation to give.
+Dialogue: 0,0:08:28.92,0:08:31.80,s1,,0000,0000,0000,,But you would be doing\na great service to Paul,
+Dialogue: 0,0:08:31.80,0:08:33.44,s1,,0000,0000,0000,,who's obviously\na troubled young man.
+Dialogue: 0,0:08:33.44,0:08:36.44,s0,,0000,0000,0000,,- No, I would be honoured were Paul...\N{\1c&H00FFFF&}- Paul, please.{\r}\N- ..to fondle my face.
+Dialogue: 0,0:08:36.44,0:08:37.60,s1,,0000,0000,0000,,Paul, knock yourself out.
+Dialogue: 0,0:08:37.60,0:08:39.36,s0,,0000,0000,0000,,Leave it to me to invite him.
+Dialogue: 0,0:08:39.36,0:08:41.72,s0,,0000,0000,0000,,Go ahead if it would\ngive you pleasure.
+Dialogue: 0,0:08:41.72,0:08:43.96,s2,,0000,0000,0000,,It does not give me pleasure,\nthat's the whole point.
+Dialogue: 0,0:08:43.96,0:08:45.92,s2,,0000,0000,0000,,I hate it, but, you know...
+Dialogue: 0,0:08:47.40,0:08:50.04,s1,,0000,0000,0000,,Oh, he's doing it. He's doing it.
+Dialogue: 0,0:08:50.04,0:08:51.60,s1,,0000,0000,0000,,He's do...
+Dialogue: 0,0:08:51.60,0:08:54.44,s0,,0000,0000,0000,,If this is going to make you\nthrow up, I...
+Dialogue: 0,0:08:54.44,0:08:56.88,s0,,0000,0000,0000,,We can both do without\nthat footage on YouTube.
+Dialogue: 0,0:08:58.00,0:09:00.24,s3,,0000,0000,0000,,Did you tell your friend\nwhy you changed your number?
+Dialogue: 0,0:09:00.24,0:09:02.72,s2,,0000,0000,0000,,Oh, no, well, what happened is...
+Dialogue: 0,0:09:02.72,0:09:05.68,s2,,0000,0000,0000,,He just... He used to have\na smooth face,
+Dialogue: 0,0:09:05.68,0:09:07.92,s2,,0000,0000,0000,,then he grew...\nAnd it was a massive beard,
+Dialogue: 0,0:09:07.92,0:09:10.60,s2,,0000,0000,0000,,and it was all really long,\nand really unkempt
+Dialogue: 0,0:09:10.60,0:09:12.28,s2,,0000,0000,0000,,you know, like all long.
+Dialogue: 0,0:09:12.28,0:09:14.04,s2,,0000,0000,0000,,And then I just couldn't\ndeal with it.
+Dialogue: 0,0:09:14.04,0:09:16.08,s1,,0000,0000,0000,,And you've never seen or heard\nfrom him since?
+Dialogue: 0,0:09:16.08,0:09:18.28,s2,,0000,0000,0000,,Well, I can't, because he hasn't got\nmy number.
+Dialogue: 0,0:09:18.28,0:09:19.40,s2,,0000,0000,0000,,He can't contact me.
+Dialogue: 0,0:09:19.40,0:09:21.08,s1,,0000,0000,0000,,When was this, Paul? How long ago?
+Dialogue: 0,0:09:22.32,0:09:23.52,s2,,0000,0000,0000,,2010.
+Dialogue: 0,0:09:23.52,0:09:26.76,s1,,0000,0000,0000,,That's a long... Oh, sorry, I\nthought you were going to say years.
+Dialogue: 0,0:09:26.76,0:09:29.92,s2,,0000,0000,0000,,2010 years after the birth\nof Christ, is that...?
+Dialogue: 0,0:09:31.44,0:09:33.04,s3,,0000,0000,0000,,I mean, you've picked\na good example.
+Dialogue: 0,0:09:33.04,0:09:34.56,s3,,0000,0000,0000,,If you saw an image of Jesus Christ,
+Dialogue: 0,0:09:34.56,0:09:36.56,s3,,0000,0000,0000,,would you have problems\nlooking at his beard?
+Dialogue: 0,0:09:36.56,0:09:38.76,s3,,0000,0000,0000,,Or does it have to be a friend\nin your personal space?
+Dialogue: 0,0:09:38.76,0:09:40.20,s2,,0000,0000,0000,,Well, I mean,
+Dialogue: 0,0:09:40.20,0:09:42.64,s2,,0000,0000,0000,,Jesus isn't my friend in that way.
+Dialogue: 0,0:09:42.64,0:09:44.00,s3,,0000,0000,0000,,{\1c&H00FFFF&}- He is, Paul.{\r}\N- Yes.
+Dialogue: 0,0:09:47.88,0:09:49.40,s1,,0000,0000,0000,,And he's yours too.
+Dialogue: 0,0:09:49.40,0:09:51.20,s0,,0000,0000,0000,,AUDIENCE LAUGHS
+Dialogue: 0,0:09:51.20,0:09:52.36,s1,,0000,0000,0000,,But not yours, Lee.
+Dialogue: 0,0:09:54.20,0:09:57.92,s1,,0000,0000,0000,,All right, so what's it going to be,\nLee? Is it true or is it a lie?
+Dialogue: 0,0:09:57.92,0:09:59.04,s3,,0000,0000,0000,,What do we think?
+Dialogue: 0,0:10:00.16,0:10:01.20,s0,,0000,0000,0000,,True.
+Dialogue: 0,0:10:03.24,0:10:05.56,s0,,0000,0000,0000,,Absolutely every word of it.
+Dialogue: 0,0:10:07.00,0:10:09.64,s0,,0000,0000,0000,,{\1c&H00FFFF&}- It's a lie. It's got to be a lie.{\r}\N{\1c&HFFFF00&}- You've done the opposite again.{\r}
+Dialogue: 0,0:10:10.92,0:10:13.36,s3,,0000,0000,0000,,OK, so you're saying it's a lie,\nyou're saying it's true.
+Dialogue: 0,0:10:13.36,0:10:16.32,s3,,0000,0000,0000,,{\1c&HFFFFFF&}- True.{\r}\N- I'm going to go for true.\N{\1c&H00FFFF&}- You're going to say it's true.{\r}\N- Yeah.
+Dialogue: 0,0:10:16.32,0:10:19.52,s1,,0000,0000,0000,,OK, Paul Foot, was that true\nor was it a lie?
+Dialogue: 0,0:10:19.52,0:10:20.56,s2,,0000,0000,0000,,It is...
+Dialogue: 0,0:10:20.56,0:10:21.60,s2,,0000,0000,0000,,true.
+Dialogue: 0,0:10:21.60,0:10:23.16,s0,,0000,0000,0000,,- APPLAUSE\N{\1c&HFFFF00&}- Oh, very good.{\r}
+Dialogue: 0,0:10:25.44,0:10:28.64,s1,,0000,0000,0000,,Yes, it's true,\nPaul is repulsed by beards
+Dialogue: 0,0:10:28.64,0:10:30.12,s1,,0000,0000,0000,,and did change his phone number
+Dialogue: 0,0:10:30.12,0:10:32.80,s1,,0000,0000,0000,,rather than tell a friend\nhe didn't like his beard.
+Dialogue: 0,0:10:32.80,0:10:34.24,s2,,0000,0000,0000,,{\1c&H00FFFF&}- Ray, your turn.{\r}\N- Hmm.
+Dialogue: 0,0:10:35.56,0:10:37.00,s0,,0000,0000,0000,,- HE MUTTERS:\N{\1c&H00FF00&}- What have we got here?{\r}
+Dialogue: 0,0:10:37.00,0:10:39.00,s2,,0000,0000,0000,,"To hone my tracking skills,
+Dialogue: 0,0:10:39.00,0:10:41.84,s2,,0000,0000,0000,,"I used to secretly follow joggers\nin the woods."
+Dialogue: 0,0:10:41.84,0:10:43.48,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:10:46.04,0:10:47.80,s0,,0000,0000,0000,,{\1c&H00FFFF&}- David.{\r}\N- Which woods?
+Dialogue: 0,0:10:47.80,0:10:49.72,s2,,0000,0000,0000,,That was in south London back then.
+Dialogue: 0,0:10:49.72,0:10:51.60,s0,,0000,0000,0000,,South... The woods of South London?
+Dialogue: 0,0:10:51.60,0:10:53.92,s0,,0000,0000,0000,,- ALL LAUGH\N{\1c&H00FF00&}- It could have been lots of places.{\r}
+Dialogue: 0,0:10:53.92,0:10:56.12,s0,,0000,0000,0000,,What you're saying is a park.
+Dialogue: 0,0:10:56.12,0:10:57.92,s0,,0000,0000,0000,,You followed joggers in the park.
+Dialogue: 0,0:10:57.92,0:10:59.20,s2,,0000,0000,0000,,A park, yes.
+Dialogue: 0,0:10:59.20,0:11:01.20,s1,,0000,0000,0000,,I've jogged through the woods\nin South London.
+Dialogue: 0,0:11:01.20,0:11:05.52,s1,,0000,0000,0000,,{\1c&H00FF00&}- I never followed your tracks, Jo.{\r}\N- No, well, I only jog at 0.03mph,
+Dialogue: 0,0:11:05.52,0:11:07.56,s1,,0000,0000,0000,,so I'd be following you.
+Dialogue: 0,0:11:10.00,0:11:12.00,s3,,0000,0000,0000,,What does tracking involve,\ncan you tell me?
+Dialogue: 0,0:11:12.00,0:11:15.28,s2,,0000,0000,0000,,Yeah, you're following\nthe marks and disturbances
+Dialogue: 0,0:11:15.28,0:11:18.80,s2,,0000,0000,0000,,that animals, or people, or anything\nleaves as it moves along.
+Dialogue: 0,0:11:18.80,0:11:22.36,s1,,0000,0000,0000,,So what is the evidence\nof a recent jogger?
+Dialogue: 0,0:11:22.36,0:11:25.08,s2,,0000,0000,0000,,It can vary. So, for example, if...
+Dialogue: 0,0:11:25.08,0:11:26.96,s2,,0000,0000,0000,,It depends what the jogger's\nwearing.
+Dialogue: 0,0:11:26.96,0:11:29.16,s1,,0000,0000,0000,,Probably running shoes.
+Dialogue: 0,0:11:29.16,0:11:32.24,s2,,0000,0000,0000,,But they might have, for example,\nshorts on or long trousers.
+Dialogue: 0,0:11:32.24,0:11:34.68,s3,,0000,0000,0000,,Right, here's a question,\nimagine they've got shorts on,
+Dialogue: 0,0:11:34.68,0:11:35.72,s3,,0000,0000,0000,,what would they leave?
+Dialogue: 0,0:11:35.72,0:11:38.48,s2,,0000,0000,0000,,Well, then they would avoid\nmaybe stinging nettles and brambles
+Dialogue: 0,0:11:38.48,0:11:41.40,s3,,0000,0000,0000,,{\1c&H00FF00&}- as they're running on...{\r}\N- Whereas\nthe ones with tracksuit bottoms on
+Dialogue: 0,0:11:41.40,0:11:43.76,s3,,0000,0000,0000,,are just going right through\nthe bushes.
+Dialogue: 0,0:11:43.76,0:11:46.96,s2,,0000,0000,0000,,And you might even find fibres\nleft on brambles
+Dialogue: 0,0:11:46.96,0:11:48.28,s2,,0000,0000,0000,,as the person passes by
+Dialogue: 0,0:11:48.28,0:11:52.00,s2,,0000,0000,0000,,that enable you to determine\nthe colour of the garments
+Dialogue: 0,0:11:52.00,0:11:54.44,s0,,0000,0000,0000,,{\1c&H00FF00&}- that they're wearing.{\r}\N{\1c&H00FFFF&}- All right.{\r}\N{\1c&HFFFF00&}- Can I ask you a question?{\r}
+Dialogue: 0,0:11:54.44,0:11:56.44,s3,,0000,0000,0000,,Have you thought of getting\na PlayStation?
+Dialogue: 0,0:11:58.16,0:12:00.52,s3,,0000,0000,0000,,{\1c&H00FF00&}- No.{\r}\N- Just checking.
+Dialogue: 0,0:12:00.52,0:12:03.16,s0,,0000,0000,0000,,So you could find...\nIf they're wearing trousers
+Dialogue: 0,0:12:03.16,0:12:06.24,s0,,0000,0000,0000,,and are therefore crashing\nthrough the nettles and brambles,
+Dialogue: 0,0:12:06.24,0:12:07.76,s0,,0000,0000,0000,,you can find fibres.
+Dialogue: 0,0:12:07.76,0:12:10.68,s0,,0000,0000,0000,,And if it's wet,\nyou can see footprints.
+Dialogue: 0,0:12:10.68,0:12:11.84,s2,,0000,0000,0000,,Mm-hm, this is true.
+Dialogue: 0,0:12:11.84,0:12:15.52,s0,,0000,0000,0000,,What if they're not wearing trousers\nand it isn't wet? What...
+Dialogue: 0,0:12:15.52,0:12:18.68,s2,,0000,0000,0000,,If they're not wearing trousers,\nthey're probably not a jogger.
+Dialogue: 0,0:12:18.68,0:12:21.44,s3,,0000,0000,0000,,Basic rule, trousers - jogger,\nno trousers - dogger.
+Dialogue: 0,0:12:21.44,0:12:22.76,s3,,0000,0000,0000,,That's how I remember them.
+Dialogue: 0,0:12:22.76,0:12:24.04,s0,,0000,0000,0000,,LAUGHTER AND APPLAUSE
+Dialogue: 0,0:12:24.04,0:12:25.24,s3,,0000,0000,0000,,Very basic system.
+Dialogue: 0,0:12:27.20,0:12:29.68,s3,,0000,0000,0000,,You've got to have a system\nfor these things, haven't you?
+Dialogue: 0,0:12:30.92,0:12:32.68,s0,,0000,0000,0000,,So, when you're arriving\nat the woods
+Dialogue: 0,0:12:32.68,0:12:34.80,s0,,0000,0000,0000,,long after the joggers have gone,
+Dialogue: 0,0:12:34.80,0:12:38.20,s0,,0000,0000,0000,,what do you look for first\nas the start of the trail?
+Dialogue: 0,0:12:38.20,0:12:40.00,s2,,0000,0000,0000,,A muddy puddle,\nsomething like that,
+Dialogue: 0,0:12:40.00,0:12:41.60,s2,,0000,0000,0000,,where there's a clear footprint.
+Dialogue: 0,0:12:41.60,0:12:44.52,s2,,0000,0000,0000,,But then you're trying to establish\nmaybe the height of the person
+Dialogue: 0,0:12:44.52,0:12:46.88,s2,,0000,0000,0000,,that you're running...\nTheir personality even shows.
+Dialogue: 0,0:12:46.88,0:12:49.20,s2,,0000,0000,0000,,{\1c&HFFFF00&}- Their personality?!{\r}\N- Their\npersonality shows and...
+Dialogue: 0,0:12:49.20,0:12:51.16,s3,,0000,0000,0000,,What like things like,\noh, they like jogging?
+Dialogue: 0,0:12:51.16,0:12:54.00,s2,,0000,0000,0000,,Whether they're... Yeah, whether...\nYeah, exactly.
+Dialogue: 0,0:12:54.00,0:12:55.56,s0,,0000,0000,0000,,{\1c&H00FF00&}- No.{\r}\N- Best way you can learn,\nisn't it?
+Dialogue: 0,0:12:55.56,0:12:57.36,s2,,0000,0000,0000,,Whether they're listening\nto music or...
+Dialogue: 0,0:12:57.36,0:12:59.68,s3,,0000,0000,0000,,How do you tell\nif they're listening to music?
+Dialogue: 0,0:12:59.68,0:13:02.28,s2,,0000,0000,0000,,You can get a different...get\na different thing in the trail.
+Dialogue: 0,0:13:02.28,0:13:05.48,s0,,0000,0000,0000,,Can you tell what they're listening\nto from the rhythm of their\nfootprints?
+Dialogue: 0,0:13:05.48,0:13:07.80,s0,,0000,0000,0000,,You go, "Oh, this jogger's\nlistening to samba music."
+Dialogue: 0,0:13:09.08,0:13:12.20,s2,,0000,0000,0000,,{\1c&HFFFF00&}- I'm dying to know.{\r}\N- I can't yet\ndetermine what music they're\nlistening to.
+Dialogue: 0,0:13:12.20,0:13:14.88,s2,,0000,0000,0000,,{\1c&H00FFFF&}- How do you know they listen to\nmusic?{\r}\N- People move differently.
+Dialogue: 0,0:13:14.88,0:13:16.76,s1,,0000,0000,0000,,- Rubbish.\N{\1c&H00FF00&}- Seriously.{\r}\N- Nonsense.
+Dialogue: 0,0:13:17.84,0:13:20.56,s1,,0000,0000,0000,,So, David, what are you going\nto say, is it the truth?
+Dialogue: 0,0:13:21.52,0:13:23.04,s0,,0000,0000,0000,,What do you think, Jo?
+Dialogue: 0,0:13:23.04,0:13:25.48,s3,,0000,0000,0000,,Well, I think it's plausible.
+Dialogue: 0,0:13:25.48,0:13:28.80,s0,,0000,0000,0000,,It's certainly a very complete\nstory. What do you think?
+Dialogue: 0,0:13:28.80,0:13:30.00,s3,,0000,0000,0000,,I think he does do it.
+Dialogue: 0,0:13:30.00,0:13:31.76,s0,,0000,0000,0000,,Well, I think,\nwe think it's true, then.
+Dialogue: 0,0:13:31.76,0:13:33.24,s1,,0000,0000,0000,,- You think it's true?\N{\1c&HFFFFFF&}- Yeah.{\r}\N- OK.
+Dialogue: 0,0:13:33.24,0:13:36.80,s1,,0000,0000,0000,,Ray Mears, were you telling the\ntruth, or were you telling a lie?
+Dialogue: 0,0:13:38.12,0:13:39.72,s2,,0000,0000,0000,,It's a truth.
+Dialogue: 0,0:13:42.08,0:13:44.56,s0,,0000,0000,0000,,Well done. Well done, us.
+Dialogue: 0,0:13:44.56,0:13:45.72,s1,,0000,0000,0000,,Yes, it's true.
+Dialogue: 0,0:13:45.72,0:13:48.84,s1,,0000,0000,0000,,Ray did used to secretly follow\njoggers in the woods
+Dialogue: 0,0:13:48.84,0:13:51.28,s1,,0000,0000,0000,,to hone his tracking skills.
+Dialogue: 0,0:13:51.28,0:13:53.32,s1,,0000,0000,0000,,Our next round is called\nThis Is My...
+Dialogue: 0,0:13:53.32,0:13:54.72,s1,,0000,0000,0000,,where we bring on a mystery guest
+Dialogue: 0,0:13:54.72,0:13:57.04,s1,,0000,0000,0000,,who has a close connection\nto one of our panellists.
+Dialogue: 0,0:13:57.04,0:13:59.36,s1,,0000,0000,0000,,This week, each of David's team\nwill claim it's them
+Dialogue: 0,0:13:59.36,0:14:01.56,s1,,0000,0000,0000,,that has the genuine connection\nto the guest,
+Dialogue: 0,0:14:01.56,0:14:04.20,s1,,0000,0000,0000,,and it's up to Lee's team\nto spot who's telling the truth.
+Dialogue: 0,0:14:04.20,0:14:07.60,s1,,0000,0000,0000,,So, please welcome this week's\nspecial guest, Andy.
+Dialogue: 0,0:14:07.60,0:14:09.32,s0,,0000,0000,0000,,APPLAUSE
+Dialogue: 0,0:14:14.88,0:14:18.96,s1,,0000,0000,0000,,So, Jo Brand, what is Andy to you?
+Dialogue: 0,0:14:18.96,0:14:22.88,s2,,0000,0000,0000,,Er, this is Andy,\nand he once helped me
+Dialogue: 0,0:14:22.88,0:14:26.32,s2,,0000,0000,0000,,break into an ex boyfriend's house
+Dialogue: 0,0:14:26.32,0:14:29.96,s2,,0000,0000,0000,,through the dog flap\nso I could steal all his pants.
+Dialogue: 0,0:14:29.96,0:14:31.52,s0,,0000,0000,0000,,AUDIENCE LAUGHS
+Dialogue: 0,0:14:31.52,0:14:34.76,s1,,0000,0000,0000,,Right. Paul, how do you know Andy?
+Dialogue: 0,0:14:34.76,0:14:36.48,s3,,0000,0000,0000,,This is Andy.
+Dialogue: 0,0:14:36.48,0:14:39.36,s3,,0000,0000,0000,,He is a great believer\nin telekinesis,
+Dialogue: 0,0:14:39.36,0:14:42.12,s3,,0000,0000,0000,,and, together,\nwe conduct experiments
+Dialogue: 0,0:14:42.12,0:14:46.20,s3,,0000,0000,0000,,to try and move objects\nwith the power of our minds.
+Dialogue: 0,0:14:46.20,0:14:49.60,s1,,0000,0000,0000,,OK. And finally, David,\nwhat's your relationship with Andy?
+Dialogue: 0,0:14:49.60,0:14:50.76,s0,,0000,0000,0000,,This is Andy.
+Dialogue: 0,0:14:50.76,0:14:54.60,s0,,0000,0000,0000,,I once accidentally nudged him\ninto a fountain..
+Dialogue: 0,0:14:54.60,0:14:55.88,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:14:55.88,0:14:58.72,s0,,0000,0000,0000,,..whilst trying to take a photo\nof a tank.
+Dialogue: 0,0:15:00.92,0:15:02.80,s1,,0000,0000,0000,,Well, there we are.
+Dialogue: 0,0:15:02.80,0:15:04.28,s1,,0000,0000,0000,,Jo's fellow pants pincher,
+Dialogue: 0,0:15:04.28,0:15:07.56,s1,,0000,0000,0000,,Paul's psychic sidekick,\nor David's fountain friend.
+Dialogue: 0,0:15:07.56,0:15:09.64,s3,,0000,0000,0000,,{\1c&H00FFFF&}- Lee, where do you want to start?{\r}\N- Jo.
+Dialogue: 0,0:15:09.64,0:15:11.52,s2,,0000,0000,0000,,Mm-hm.
+Dialogue: 0,0:15:11.52,0:15:13.32,s3,,0000,0000,0000,,Just talk us through the incident\nagain.
+Dialogue: 0,0:15:13.32,0:15:16.96,s2,,0000,0000,0000,,Well, I was probably about 18-ish,\nsomething like that, and, Andy...
+Dialogue: 0,0:15:16.96,0:15:20.08,s3,,0000,0000,0000,,You'd just got in from a long hitch,\nhad you?
+Dialogue: 0,0:15:20.08,0:15:21.12,s2,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:15:21.12,0:15:23.72,s2,,0000,0000,0000,,Um, and Andy is a friend of mine.
+Dialogue: 0,0:15:23.72,0:15:28.68,s2,,0000,0000,0000,,I was going out with this bloke\nwho was a millionaire.
+Dialogue: 0,0:15:28.68,0:15:32.40,s2,,0000,0000,0000,,We went to a party\nnext door to his house.
+Dialogue: 0,0:15:32.40,0:15:36.56,s2,,0000,0000,0000,,- He ended up snogging someone else\nat this party.\N{\1c&HFFFF00&}- Oh, right.{\r}
+Dialogue: 0,0:15:36.56,0:15:38.12,s3,,0000,0000,0000,,Who did he snog?
+Dialogue: 0,0:15:38.12,0:15:41.36,s2,,0000,0000,0000,,A woman with blonde hair.\nI can't remember her name.
+Dialogue: 0,0:15:41.36,0:15:42.60,s0,,0000,0000,0000,,Roisin.
+Dialogue: 0,0:15:44.32,0:15:46.16,s2,,0000,0000,0000,,So I was quite cross,
+Dialogue: 0,0:15:46.16,0:15:48.96,s2,,0000,0000,0000,,and I just wanted to...
+Dialogue: 0,0:15:48.96,0:15:51.56,s2,,0000,0000,0000,,do something to make my feelings...
+Dialogue: 0,0:15:51.56,0:15:54.28,s3,,0000,0000,0000,,And you decided to go\nthrough the dog flap?
+Dialogue: 0,0:15:54.28,0:15:55.72,s3,,0000,0000,0000,,{\1c&H00FF00&}- Yeah.{\r}\N- What kind of dog did he have?
+Dialogue: 0,0:15:55.72,0:15:56.84,s2,,0000,0000,0000,,A St Bernard.
+Dialogue: 0,0:15:56.84,0:15:58.28,s0,,0000,0000,0000,,- SHE LAUGHS\N{\1c&H00FF00&}- No, he didn't.{\r}
+Dialogue: 0,0:16:00.72,0:16:02.60,s0,,0000,0000,0000,,ALL LAUGH
+Dialogue: 0,0:16:02.60,0:16:06.00,s2,,0000,0000,0000,,No, he had...he had\na fat Scottie dog.
+Dialogue: 0,0:16:06.00,0:16:07.16,s3,,0000,0000,0000,,Like a Highland terrier?
+Dialogue: 0,0:16:07.16,0:16:08.44,s3,,0000,0000,0000,,{\1c&H00FF00&}- Yeah.{\r}\N- They're tiny.
+Dialogue: 0,0:16:08.44,0:16:11.16,s2,,0000,0000,0000,,I know, but I was thin at the time.\nI was thin when I was a teenager.
+Dialogue: 0,0:16:11.16,0:16:14.96,s3,,0000,0000,0000,,No, no, no. You might have been thin\nbut you weren't like 1ft high.
+Dialogue: 0,0:16:14.96,0:16:16.32,s3,,0000,0000,0000,,Terriers are like...big cats.
+Dialogue: 0,0:16:16.32,0:16:17.96,s2,,0000,0000,0000,,I didn't walk straight through.
+Dialogue: 0,0:16:19.96,0:16:23.20,s2,,0000,0000,0000,,- I wriggled through it.\N{\1c&HFFFFFF&}- Wriggled?{\r}\N- Yeah.
+Dialogue: 0,0:16:23.20,0:16:25.40,s1,,0000,0000,0000,,What did Andy...\nWhat was Andy's part in this?
+Dialogue: 0,0:16:25.40,0:16:28.60,s2,,0000,0000,0000,,Andy's part in it\nwas that he helped push me through
+Dialogue: 0,0:16:28.60,0:16:30.08,s2,,0000,0000,0000,,from the garden side.
+Dialogue: 0,0:16:30.08,0:16:33.28,s3,,0000,0000,0000,,See, not as easy now, is it? You\nneeded a friend to get you through\nthe tiny...
+Dialogue: 0,0:16:33.28,0:16:37.00,s2,,0000,0000,0000,,- Well, a bit, yeah. And he kept watch\nin case...\N{\1c&HFFFF00&}- In case what?{\r}
+Dialogue: 0,0:16:37.00,0:16:39.00,s2,,0000,0000,0000,,The neighbours noticed.
+Dialogue: 0,0:16:39.00,0:16:40.96,s3,,0000,0000,0000,,Yeah, best way to stop\nanyone noticing
+Dialogue: 0,0:16:40.96,0:16:43.92,s3,,0000,0000,0000,,someone going through a dog flap is\nto have someone stood up next to it.
+Dialogue: 0,0:16:43.92,0:16:46.96,s1,,0000,0000,0000,,Yeah, a complete stranger standing\nnext to the door's a bit suspicious.
+Dialogue: 0,0:16:46.96,0:16:49.48,s3,,0000,0000,0000,,{\1c&H00FF00&}- Well.{\r}\N- When you got in the house,\nwhat did you do?
+Dialogue: 0,0:16:49.48,0:16:51.52,s3,,0000,0000,0000,,{\1c&H00FF00&}- Went to his bedroom.{\r}\N- Yeah.
+Dialogue: 0,0:16:51.52,0:16:53.60,s2,,0000,0000,0000,,Got all his pants\nout of the drawer...
+Dialogue: 0,0:16:54.64,0:16:57.28,s2,,0000,0000,0000,,..and all his pants\nout of the washing basket.
+Dialogue: 0,0:16:57.28,0:17:00.00,s0,,0000,0000,0000,,- Ah!\N{\1c&H00FF00&}- Threw them out into the garden,{\r}
+Dialogue: 0,0:17:00.00,0:17:02.48,s2,,0000,0000,0000,,and then we went\nand chucked them in a bin,
+Dialogue: 0,0:17:02.48,0:17:04.08,s2,,0000,0000,0000,,and then went to the pub\nor something.
+Dialogue: 0,0:17:04.08,0:17:06.32,s1,,0000,0000,0000,,Why pants? If he's a millionaire,\nwhy didn't you...
+Dialogue: 0,0:17:06.32,0:17:08.40,s1,,0000,0000,0000,,If you broke in and risked\ngetting arrested,
+Dialogue: 0,0:17:08.40,0:17:10.64,s1,,0000,0000,0000,,why didn't you steal something,\nor break something,
+Dialogue: 0,0:17:10.64,0:17:12.04,s1,,0000,0000,0000,,or write on, like, a painting?
+Dialogue: 0,0:17:12.04,0:17:15.64,s2,,0000,0000,0000,,Because a bit of me\nwanted to do something
+Dialogue: 0,0:17:15.64,0:17:19.60,s2,,0000,0000,0000,,that he would think was a bit weird,\nand possibly not know it was me.
+Dialogue: 0,0:17:19.60,0:17:21.24,s3,,0000,0000,0000,,Did he ever find out?
+Dialogue: 0,0:17:21.24,0:17:22.68,s2,,0000,0000,0000,,I never saw him again.
+Dialogue: 0,0:17:22.68,0:17:24.92,s0,,0000,0000,0000,,{\1c&HFFFF00&}- You don't know to this day if he...?{\r}\N{\1c&H00FFFF&}- ..blamed the dog.{\r}
+Dialogue: 0,0:17:24.92,0:17:26.56,s0,,0000,0000,0000,,- He knows now.\N{\1c&HFFFF00&}- He knows now, yeah.{\r}
+Dialogue: 0,0:17:26.56,0:17:29.20,s2,,0000,0000,0000,,Well, hopefully he's dead,\nso he doesn't.
+Dialogue: 0,0:17:29.20,0:17:30.32,s0,,0000,0000,0000,,ALL LAUGH
+Dialogue: 0,0:17:32.60,0:17:33.92,s2,,0000,0000,0000,,Joke, everyone.
+Dialogue: 0,0:17:35.52,0:17:36.76,s3,,0000,0000,0000,,The good thing is, Jo...
+Dialogue: 0,0:17:38.00,0:17:39.88,s3,,0000,0000,0000,,..as long as you've moved on.
+Dialogue: 0,0:17:39.88,0:17:41.28,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:17:44.40,0:17:45.72,s1,,0000,0000,0000,,{\1c&HFFFF00&}- Blimey.{\r}\N- Right.
+Dialogue: 0,0:17:45.72,0:17:47.80,s1,,0000,0000,0000,,Who else would you like to quiz?
+Dialogue: 0,0:17:47.80,0:17:50.56,s3,,0000,0000,0000,,OK, Paul. So you believe\nit is possible to move an object
+Dialogue: 0,0:17:50.56,0:17:51.76,s3,,0000,0000,0000,,with the power of thought?
+Dialogue: 0,0:17:51.76,0:17:54.20,s2,,0000,0000,0000,,Yeah. It's not just possible,\nwe've done it.
+Dialogue: 0,0:17:54.20,0:17:57.20,s0,,0000,0000,0000,,{\1c&H00FFFF&}- What things have you moved?{\r}\N{\1c&H00FF00&}- We moved a vase.{\r}
+Dialogue: 0,0:17:57.20,0:17:59.16,s2,,0000,0000,0000,,{\1c&HFFFF00&}- You moved a vase?{\r}\N- A vase.
+Dialogue: 0,0:17:59.16,0:18:01.32,s3,,0000,0000,0000,,How far did the vase move?
+Dialogue: 0,0:18:01.32,0:18:03.32,s0,,0000,0000,0000,,{\1c&H00FF00&}- About half an inch.{\r}\N{\1c&HFFFF00&}- Right.{\r}\N- About?
+Dialogue: 0,0:18:03.32,0:18:05.56,s1,,0000,0000,0000,,How many times have you done this,\nPaul?
+Dialogue: 0,0:18:05.56,0:18:08.56,s3,,0000,0000,0000,,We've moved things\nabout three or four times.
+Dialogue: 0,0:18:08.56,0:18:10.04,s3,,0000,0000,0000,,What other things have you moved?
+Dialogue: 0,0:18:10.04,0:18:11.84,s2,,0000,0000,0000,,We moved um,
+Dialogue: 0,0:18:11.84,0:18:14.60,s2,,0000,0000,0000,,er, a crisp...crisp packet.
+Dialogue: 0,0:18:14.60,0:18:16.04,s3,,0000,0000,0000,,Well, they do...
+Dialogue: 0,0:18:16.04,0:18:17.12,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:18:17.12,0:18:19.60,s3,,0000,0000,0000,,Was the window open\nby any chance at all?
+Dialogue: 0,0:18:19.60,0:18:21.96,s2,,0000,0000,0000,,No, it was full. It was full\nand there was no wind.
+Dialogue: 0,0:18:21.96,0:18:23.56,s2,,0000,0000,0000,,There's no way\nthat could have moved,
+Dialogue: 0,0:18:23.56,0:18:26.12,s0,,0000,0000,0000,,{\1c&H00FF00&}- It turned.{\r}\N{\1c&HFFFF00&}- It turned.{\r}\N- No.
+Dialogue: 0,0:18:26.12,0:18:28.96,s3,,0000,0000,0000,,How do you know it just didn't move\non its own, without telekinesis?
+Dialogue: 0,0:18:28.96,0:18:31.24,s2,,0000,0000,0000,,Because if you put a crisp packet\nin conditions
+Dialogue: 0,0:18:31.24,0:18:32.76,s2,,0000,0000,0000,,with no wind, it won't just turn.
+Dialogue: 0,0:18:32.76,0:18:34.52,s3,,0000,0000,0000,,It could go on its own\nif it was Walkers.
+Dialogue: 0,0:18:34.52,0:18:35.56,s0,,0000,0000,0000,,It's got air in it.
+Dialogue: 0,0:18:35.56,0:18:36.80,s0,,0000,0000,0000,,AUDIENCE LAUGHS
+Dialogue: 0,0:18:41.64,0:18:42.68,s3,,0000,0000,0000,,Or Skips.
+Dialogue: 0,0:18:42.68,0:18:44.64,s2,,0000,0000,0000,,Oh, Skips, yeah.
+Dialogue: 0,0:18:44.64,0:18:45.96,s1,,0000,0000,0000,,Can you move fruit?
+Dialogue: 0,0:18:45.96,0:18:47.96,s3,,0000,0000,0000,,Oh, hello.
+Dialogue: 0,0:18:47.96,0:18:50.44,s2,,0000,0000,0000,,But, you know, I couldn't...\nIt would take some time...
+Dialogue: 0,0:18:50.44,0:18:54.68,s2,,0000,0000,0000,,It takes... And it doesn't work\nin this kind of environment
+Dialogue: 0,0:18:54.68,0:18:56.48,s2,,0000,0000,0000,,with sceptical people watching,
+Dialogue: 0,0:18:56.48,0:18:59.32,s2,,0000,0000,0000,,and everyone all just sort of\njudging. It involves...
+Dialogue: 0,0:18:59.32,0:19:01.52,s1,,0000,0000,0000,,Is it better with gullible people?
+Dialogue: 0,0:19:03.04,0:19:05.24,s2,,0000,0000,0000,,No. No.
+Dialogue: 0,0:19:05.24,0:19:08.08,s0,,0000,0000,0000,,{\1c&H00FFFF&}- You've moved a vase, a crisp packet.{\r}\N{\1c&H00FF00&}- Yeah.{\r}
+Dialogue: 0,0:19:08.08,0:19:12.12,s2,,0000,0000,0000,,{\1c&H00FFFF&}- You said there were two others.\nWhat are they?{\r}\N- A remote control.
+Dialogue: 0,0:19:12.12,0:19:15.24,s1,,0000,0000,0000,,A remote control. Remote control.\nAnd what was the last one?
+Dialogue: 0,0:19:15.24,0:19:16.64,s2,,0000,0000,0000,,A cushion.
+Dialogue: 0,0:19:16.64,0:19:19.48,s3,,0000,0000,0000,,Have you ever visually seen\nanything move?
+Dialogue: 0,0:19:19.48,0:19:22.20,s3,,0000,0000,0000,,Or have you have closed your eyes,\nopened them and it's moved?
+Dialogue: 0,0:19:22.20,0:19:25.32,s2,,0000,0000,0000,,- Yeah, we've always closed our eyes.\N{\1c&HFFFF00&}- Yeah.{\r}\N- And...
+Dialogue: 0,0:19:25.32,0:19:28.72,s3,,0000,0000,0000,,Do you know what? I think I know\nwhat's going on.
+Dialogue: 0,0:19:28.72,0:19:32.48,s2,,0000,0000,0000,,No, but...neither of us moved, we're\nboth at opposite ends of the...
+Dialogue: 0,0:19:32.48,0:19:34.36,s3,,0000,0000,0000,,Yeah, no, I know.\nI'm not doubting you Paul.
+Dialogue: 0,0:19:34.36,0:19:37.92,s3,,0000,0000,0000,,I'm just saying your friend Andy\nmight be a bit of a charlatan.
+Dialogue: 0,0:19:39.36,0:19:40.52,s1,,0000,0000,0000,,What about David?
+Dialogue: 0,0:19:40.52,0:19:42.84,s2,,0000,0000,0000,,Where did this happen then? Come on.\nTell us all.
+Dialogue: 0,0:19:42.84,0:19:49.16,s0,,0000,0000,0000,,It happened, er, in, er,\nat a military museum in France.
+Dialogue: 0,0:19:49.16,0:19:52.32,s3,,0000,0000,0000,,Military museum in France, you're\ntaking a photograph of a tank.
+Dialogue: 0,0:19:52.32,0:19:54.80,s0,,0000,0000,0000,,- Hmm.\N{\1c&H00FF00&}- Which military museum\nin France?{\r}
+Dialogue: 0,0:19:54.80,0:19:57.24,s0,,0000,0000,0000,,It was... It was called
+Dialogue: 0,0:19:57.24,0:20:01.04,s0,,0000,0000,0000,,the Musee De Blande.
+Dialogue: 0,0:20:01.04,0:20:02.16,s0,,0000,0000,0000,,AUDIENCE CHUCKLES
+Dialogue: 0,0:20:02.16,0:20:04.64,s3,,0000,0000,0000,,Do you... What does that mean\nin English?
+Dialogue: 0,0:20:04.64,0:20:07.96,s0,,0000,0000,0000,,I think it means\nit's a museum of armour.
+Dialogue: 0,0:20:07.96,0:20:09.04,s3,,0000,0000,0000,,Right.
+Dialogue: 0,0:20:09.04,0:20:12.24,s3,,0000,0000,0000,,He knows I can't argue with him.\nHe could say anything.
+Dialogue: 0,0:20:12.24,0:20:14.08,s2,,0000,0000,0000,,Whereabouts in France?
+Dialogue: 0,0:20:14.08,0:20:16.28,s0,,0000,0000,0000,,I th... It's sort of...\nI think it's quite near...
+Dialogue: 0,0:20:16.28,0:20:19.12,s0,,0000,0000,0000,,It's sort of in the middle-ish\non the left.
+Dialogue: 0,0:20:20.16,0:20:21.92,s0,,0000,0000,0000,,{\1c&HFFFF00&}- Now you're talking my language.{\r}\N- Yeah.
+Dialogue: 0,0:20:22.96,0:20:24.48,s2,,0000,0000,0000,,And what were you doing there?
+Dialogue: 0,0:20:24.48,0:20:27.04,s0,,0000,0000,0000,,Er, I was looking round the museum.
+Dialogue: 0,0:20:27.04,0:20:30.28,s0,,0000,0000,0000,,{\1c&HFFFF00&}- Museums... Tank museums?{\r}\N- Yeah.\N{\1c&H00FF00&}- Do you do this often?{\r}
+Dialogue: 0,0:20:30.28,0:20:32.24,s0,,0000,0000,0000,,- Well, we were, um...\N{\1c&HFFFF00&}- We?{\r}
+Dialogue: 0,0:20:32.24,0:20:34.68,s3,,0000,0000,0000,,Me and I... I've got a wife now.
+Dialogue: 0,0:20:34.68,0:20:37.28,s3,,0000,0000,0000,,- Wow.\N{\1c&HFFFFFF&}- I'm surprised...{\r}\N- It's definitely a lie.
+Dialogue: 0,0:20:37.28,0:20:40.36,s0,,0000,0000,0000,,To be honest I'm...I'm surprised\nthat's never come up on the card,
+Dialogue: 0,0:20:40.36,0:20:41.72,s0,,0000,0000,0000,,you'd never have believed it.
+Dialogue: 0,0:20:41.72,0:20:45.48,s0,,0000,0000,0000,,{\1c&HFFFF00&}- So... So this is quite recently?{\r}\N- It's, er... Yeah, last summer.
+Dialogue: 0,0:20:45.48,0:20:46.92,s3,,0000,0000,0000,,Last summer you said,
+Dialogue: 0,0:20:46.92,0:20:49.28,s3,,0000,0000,0000,,"Darling, it's time for you\nto know the truth about me."
+Dialogue: 0,0:20:51.24,0:20:54.12,s3,,0000,0000,0000,,{\1c&H00FFFF&}- Well, I'm...{\r}\N- "Now it's time\nto know the real me.
+Dialogue: 0,0:20:54.12,0:20:55.84,s3,,0000,0000,0000,,"Museums, France. Come on."
+Dialogue: 0,0:20:55.84,0:20:58.76,s0,,0000,0000,0000,,I knew you had a microphone\nin our bedroom.
+Dialogue: 0,0:21:00.40,0:21:02.20,s3,,0000,0000,0000,,So, talk us through\nthe incident with Andy
+Dialogue: 0,0:21:02.20,0:21:03.64,s3,,0000,0000,0000,,and how that actually happened.
+Dialogue: 0,0:21:03.64,0:21:06.52,s0,,0000,0000,0000,,Well, um, outside\nthe sort of front bit,
+Dialogue: 0,0:21:06.52,0:21:10.64,s0,,0000,0000,0000,,there's like a piece of artillery\nand a tank.
+Dialogue: 0,0:21:10.64,0:21:15.56,s0,,0000,0000,0000,,And, er, I wanted to take a picture\nof the tank, as well I might.
+Dialogue: 0,0:21:15.56,0:21:18.16,s0,,0000,0000,0000,,- You know.\N{\1c&H00FFFF&}- What sort of tank was it,\nDavid?{\r}
+Dialogue: 0,0:21:18.16,0:21:20.48,s0,,0000,0000,0000,,It was, um... It was a German tank.
+Dialogue: 0,0:21:20.48,0:21:22.08,s0,,0000,0000,0000,,{\1c&HFFFF00&}- Was it?{\r}\N- A tiger tank.
+Dialogue: 0,0:21:22.08,0:21:23.52,s0,,0000,0000,0000,,{\1c&HFFFF00&}- Yeah.{\r}\N{\1c&H00FFFF&}- A tiger tank?{\r}\N- Yeah.
+Dialogue: 0,0:21:23.52,0:21:26.56,s3,,0000,0000,0000,,So, you've taken a photograph\nof your grandad's tank,
+Dialogue: 0,0:21:26.56,0:21:27.68,s3,,0000,0000,0000,,and um...
+Dialogue: 0,0:21:27.68,0:21:28.92,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:21:28.92,0:21:30.12,s3,,0000,0000,0000,,And then...
+Dialogue: 0,0:21:30.12,0:21:31.68,s0,,0000,0000,0000,,LAUGHTER INTERRUPTION
+Dialogue: 0,0:21:31.68,0:21:33.24,s3,,0000,0000,0000,,And have...
+Dialogue: 0,0:21:33.24,0:21:34.88,s3,,0000,0000,0000,,How did it crop up?
+Dialogue: 0,0:21:34.88,0:21:37.48,s3,,0000,0000,0000,,I want to know the actual mechanics\nof how he ends up in the...
+Dialogue: 0,0:21:37.48,0:21:39.24,s0,,0000,0000,0000,,I've not taken the picture\nat this point.
+Dialogue: 0,0:21:39.24,0:21:41.00,s0,,0000,0000,0000,,I'm trying to get the tank in frame
+Dialogue: 0,0:21:41.00,0:21:43.40,s0,,0000,0000,0000,,and I was backing away,\nyou know, just slowly,
+Dialogue: 0,0:21:43.40,0:21:46.76,s0,,0000,0000,0000,,and I, er... There's a...\nThere was a sort of...
+Dialogue: 0,0:21:46.76,0:21:50.32,s0,,0000,0000,0000,,- pondy, fountainy bit which people...\N{\1c&HFFFF00&}- A what?{\r}\N- A pondy, fountainy bit.
+Dialogue: 0,0:21:50.32,0:21:53.04,s3,,0000,0000,0000,,Oh, right. I genuinely thought\nyou were speaking French again.
+Dialogue: 0,0:21:54.40,0:21:57.08,s0,,0000,0000,0000,,{\1c&HFFFF00&}- De ponde fountaine bit.{\r}\N- Fountainy bit.\N{\1c&H00FFFF&}- Ah.{\r}
+Dialogue: 0,0:21:57.08,0:21:58.84,s0,,0000,0000,0000,,And I...I just, um...
+Dialogue: 0,0:21:58.84,0:22:01.72,s0,,0000,0000,0000,,{\1c&HFFFF00&}- You backed into it.{\r}\N- I backed...\nI just sort of...with my elbow,
+Dialogue: 0,0:22:01.72,0:22:03.56,s0,,0000,0000,0000,,and I don't know, he was obviously...
+Dialogue: 0,0:22:03.56,0:22:04.64,s3,,0000,0000,0000,,He was obviously what?
+Dialogue: 0,0:22:04.64,0:22:07.44,s0,,0000,0000,0000,,He was obviously... He was obv...\nI don't know, I was about to say.
+Dialogue: 0,0:22:07.44,0:22:09.92,s0,,0000,0000,0000,,I was about to see how that sentence\nfinished myself, Lee.
+Dialogue: 0,0:22:09.92,0:22:11.32,s0,,0000,0000,0000,,Now I need another run up.
+Dialogue: 0,0:22:11.32,0:22:14.24,s0,,0000,0000,0000,,{\1c&HFFFF00&}- Here we go. This is what I want to\nknow. You've backed into him.{\r}\N- Yeah.
+Dialogue: 0,0:22:14.24,0:22:15.56,s3,,0000,0000,0000,,There can only be two things.
+Dialogue: 0,0:22:15.56,0:22:16.72,s3,,0000,0000,0000,,He's either looking at you
+Dialogue: 0,0:22:16.72,0:22:19.20,s3,,0000,0000,0000,,and, for some reason\nbeyond anything, he just thought,
+Dialogue: 0,0:22:19.20,0:22:21.72,s3,,0000,0000,0000,,I'd better just stand here and\nbe pushed into the fountain,
+Dialogue: 0,0:22:21.72,0:22:23.56,s3,,0000,0000,0000,,or he's facing the fountain,\nin which case,
+Dialogue: 0,0:22:23.56,0:22:25.20,s3,,0000,0000,0000,,why is a man facing a fountain\nso far...
+Dialogue: 0,0:22:25.20,0:22:26.64,s3,,0000,0000,0000,,Was he weeing into the fountain?
+Dialogue: 0,0:22:26.64,0:22:27.68,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:22:27.68,0:22:31.00,s0,,0000,0000,0000,,He was standing on the rim\neating a baguette.
+Dialogue: 0,0:22:31.00,0:22:32.88,s3,,0000,0000,0000,,Ho-ho! Was he?
+Dialogue: 0,0:22:32.88,0:22:35.40,s0,,0000,0000,0000,,- OK.\N{\1c&HFFFF00&}- Was he? Was he wearing a beret?{\r}
+Dialogue: 0,0:22:35.40,0:22:37.08,s3,,0000,0000,0000,,Did he have onions round his neck?
+Dialogue: 0,0:22:37.08,0:22:38.36,s0,,0000,0000,0000,,No, no, no, no, no, no.
+Dialogue: 0,0:22:38.36,0:22:41.00,s1,,0000,0000,0000,,How deep was the water\ninto which he fell?
+Dialogue: 0,0:22:41.00,0:22:42.92,s0,,0000,0000,0000,,Um, about 8ft.
+Dialogue: 0,0:22:42.92,0:22:44.00,s1,,0000,0000,0000,,8ft?!
+Dialogue: 0,0:22:44.00,0:22:45.04,s0,,0000,0000,0000,,AUDIENCE LAUGHS
+Dialogue: 0,0:22:45.04,0:22:47.32,s0,,0000,0000,0000,,Not 8ft, not 8ft.
+Dialogue: 0,0:22:47.32,0:22:49.72,s0,,0000,0000,0000,,It was about a foot.
+Dialogue: 0,0:22:49.72,0:22:51.96,s1,,0000,0000,0000,,All right. We need an answer, so,
+Dialogue: 0,0:22:51.96,0:22:56.12,s1,,0000,0000,0000,,Lee's team, is Andy\nJo's fellow pants pincher,
+Dialogue: 0,0:22:56.12,0:23:01.32,s1,,0000,0000,0000,,Paul's psychic sidekick,\nor David's fountain friend?
+Dialogue: 0,0:23:01.32,0:23:03.32,s0,,0000,0000,0000,,{\1c&H00FF00&}- David's fountain friend.{\r}\N{\1c&HFFFF00&}- Do you think so?{\r}
+Dialogue: 0,0:23:03.32,0:23:04.52,s2,,0000,0000,0000,,Without a doubt.
+Dialogue: 0,0:23:04.52,0:23:06.76,s3,,0000,0000,0000,,Well, please tell me\nat least there's a doubt.
+Dialogue: 0,0:23:06.76,0:23:08.88,s0,,0000,0000,0000,,SHE LAUGHS
+Dialogue: 0,0:23:08.88,0:23:10.32,s2,,0000,0000,0000,,I've never felt more confident.
+Dialogue: 0,0:23:11.88,0:23:14.16,s3,,0000,0000,0000,,Wow. Ray, are you of sound mind?
+Dialogue: 0,0:23:14.16,0:23:16.20,s0,,0000,0000,0000,,{\1c&H00FF00&}- I agree. I agree, I think.{\r}\N{\1c&HFFFF00&}- You agree as well?{\r}
+Dialogue: 0,0:23:16.20,0:23:18.88,s2,,0000,0000,0000,,Absolutely, without\na shadow of a doubt, it was David.
+Dialogue: 0,0:23:18.88,0:23:20.44,s1,,0000,0000,0000,,Lee, you're not as sure.
+Dialogue: 0,0:23:20.44,0:23:22.52,s3,,0000,0000,0000,,I'm not... I'm not sure it's David.
+Dialogue: 0,0:23:22.52,0:23:24.96,s3,,0000,0000,0000,,Usually I would have dismissed\nsomeone pretending
+Dialogue: 0,0:23:24.96,0:23:27.00,s3,,0000,0000,0000,,that they've moved a vase half inch.
+Dialogue: 0,0:23:27.00,0:23:29.20,s3,,0000,0000,0000,,There's something about Paul\nthat makes me think,
+Dialogue: 0,0:23:29.20,0:23:31.84,s3,,0000,0000,0000,,yeah, he looks like the kind of man\nwho, in his own deluded mind,
+Dialogue: 0,0:23:31.84,0:23:34.56,s3,,0000,0000,0000,,thinks he has done it, and which,\nin itself, is a truth, isn't it?
+Dialogue: 0,0:23:34.56,0:23:36.48,s3,,0000,0000,0000,,- If you think it's true,\nthen it's true.\N{\1c&H00FF00&}- Yeah.{\r}
+Dialogue: 0,0:23:36.48,0:23:38.72,s3,,0000,0000,0000,,- But I think Jo's...\N{\1c&H00FFFF&}- Pants.{\r}\N- ..story is the most likely
+Dialogue: 0,0:23:38.72,0:23:40.48,s3,,0000,0000,0000,,because I've known Jo\nfor some years,
+Dialogue: 0,0:23:40.48,0:23:42.60,s3,,0000,0000,0000,,and I can confirm\nshe is bitter and twisted.
+Dialogue: 0,0:23:42.60,0:23:43.76,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:23:44.76,0:23:47.36,s1,,0000,0000,0000,,So your two team mates\nsay one thing, you say another,
+Dialogue: 0,0:23:47.36,0:23:51.56,s3,,0000,0000,0000,,{\1c&H00FFFF&}- what are you going to do?{\r}\N- We'll go\nwith David's...ludicrous story
+Dialogue: 0,0:23:51.56,0:23:52.96,s3,,0000,0000,0000,,and say that it was David.
+Dialogue: 0,0:23:52.96,0:23:54.84,s1,,0000,0000,0000,,You're saying it's David, OK.
+Dialogue: 0,0:23:54.84,0:23:58.44,s1,,0000,0000,0000,,Andy, would you please reveal\nyour true identity?
+Dialogue: 0,0:23:58.44,0:24:00.08,s0,,0000,0000,0000,,Hi, my name's Andy
+Dialogue: 0,0:24:00.08,0:24:02.36,s0,,0000,0000,0000,,and I helped Jo steal...
+Dialogue: 0,0:24:02.36,0:24:04.20,s0,,0000,0000,0000,,- ALL:\N{\1c&H00FF00&}- Oh!{\r}\N- ..her ex boyfriend's pants.
+Dialogue: 0,0:24:04.20,0:24:06.32,s0,,0000,0000,0000,,APPLAUSE
+Dialogue: 0,0:24:06.32,0:24:07.36,s2,,0000,0000,0000,,Whoopie.
+Dialogue: 0,0:24:09.44,0:24:12.04,s1,,0000,0000,0000,,Ladies and gentlemen, Andy.\nThank you very much.
+Dialogue: 0,0:24:15.12,0:24:18.76,s1,,0000,0000,0000,,Which brings us to our final round,\nQuick-fire Lies,
+Dialogue: 0,0:24:18.76,0:24:21.60,s1,,0000,0000,0000,,and we start with...
+Dialogue: 0,0:24:21.60,0:24:23.00,s0,,0000,0000,0000,,- BEEP\N{\1c&H00FFFF&}- It's Lee.{\r}
+Dialogue: 0,0:24:25.16,0:24:29.04,s3,,0000,0000,0000,,"A man from Brazil once taught me\na very simple noise you can make
+Dialogue: 0,0:24:29.04,0:24:32.92,s3,,0000,0000,0000,,"that will always stop a fox\nin its tracks."
+Dialogue: 0,0:24:32.92,0:24:34.00,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:24:35.92,0:24:38.04,s0,,0000,0000,0000,,{\1c&H00FFFF&}- David's team.{\r}\N- Can we hear the noise?
+Dialogue: 0,0:24:38.04,0:24:40.64,s3,,0000,0000,0000,,I'll be honest with you,\nit's a very instinctive thing,
+Dialogue: 0,0:24:40.64,0:24:43.12,s3,,0000,0000,0000,,and without a fox, I, er...
+Dialogue: 0,0:24:43.12,0:24:45.68,s0,,0000,0000,0000,,{\1c&H00FFFF&}- I'll be a fox. Ready?{\r}\N- Yeah.
+Dialogue: 0,0:24:45.68,0:24:47.04,s0,,0000,0000,0000,,{\1c&H00FFFF&}- Ready?{\r}\N- Yeah.
+Dialogue: 0,0:24:47.04,0:24:48.48,s0,,0000,0000,0000,,ALL LAUGH
+Dialogue: 0,0:24:48.48,0:24:50.52,s3,,0000,0000,0000,,Can you do fox not reading a book?
+Dialogue: 0,0:24:52.24,0:24:54.60,s1,,0000,0000,0000,,No, no, no, no. They know.
+Dialogue: 0,0:24:54.60,0:24:55.92,s3,,0000,0000,0000,,{\1c&H00FFFF&}- They know.{\r}\N- What's that?
+Dialogue: 0,0:24:55.92,0:24:56.96,s1,,0000,0000,0000,,They know.
+Dialogue: 0,0:24:56.96,0:24:58.76,s1,,0000,0000,0000,,You, you dumb...don't know.
+Dialogue: 0,0:24:59.80,0:25:01.20,s1,,0000,0000,0000,,{\1c&HFFFF00&}- What's that?{\r}\N- Ready?
+Dialogue: 0,0:25:01.20,0:25:02.64,s1,,0000,0000,0000,,Ready? OK.
+Dialogue: 0,0:25:02.64,0:25:04.88,s1,,0000,0000,0000,,"Come on, Mr Lee, come on."
+Dialogue: 0,0:25:04.88,0:25:06.12,s0,,0000,0000,0000,,- Oh.\N{\1c&H00FF00&}- Oh.{\r}
+Dialogue: 0,0:25:06.12,0:25:08.20,s1,,0000,0000,0000,,"Stop me. Stop me, Mr Lee. Stop me."
+Dialogue: 0,0:25:09.32,0:25:13.92,s0,,0000,0000,0000,,I didn't think this would give Rob\nan impression opportunity.
+Dialogue: 0,0:25:13.92,0:25:16.44,s3,,0000,0000,0000,,{\1c&H00FFFF&}- "Come on, Mr Lee."{\r}\N- You can see\nhim in the producers' room.
+Dialogue: 0,0:25:16.44,0:25:18.68,s3,,0000,0000,0000,,"Could we change, um, bear to fox?
+Dialogue: 0,0:25:18.68,0:25:22.04,s3,,0000,0000,0000,,"I can... I can do Basil Brush,\nI can't do a bear."
+Dialogue: 0,0:25:22.04,0:25:23.56,s0,,0000,0000,0000,,They can't...
+Dialogue: 0,0:25:23.56,0:25:26.80,s0,,0000,0000,0000,,Lee, they can't change\nwhat a Brazilian man once told you.
+Dialogue: 0,0:25:26.80,0:25:29.32,s0,,0000,0000,0000,,ROB LAUGHS
+Dialogue: 0,0:25:29.32,0:25:31.68,s3,,0000,0000,0000,,That's true.
+Dialogue: 0,0:25:31.68,0:25:32.92,s3,,0000,0000,0000,,That is very true.
+Dialogue: 0,0:25:32.92,0:25:36.40,s1,,0000,0000,0000,,Oh, that was like something\nout of Poirot, wasn't it?
+Dialogue: 0,0:25:36.40,0:25:38.16,s0,,0000,0000,0000,,LAUGHTER
+Dialogue: 0,0:25:38.16,0:25:39.72,s0,,0000,0000,0000,,Did this happen in Brazil?
+Dialogue: 0,0:25:39.72,0:25:41.20,s3,,0000,0000,0000,,It was in... It was in Brazil, yes.
+Dialogue: 0,0:25:41.20,0:25:43.00,s0,,0000,0000,0000,,And what was... What was the noise?
+Dialogue: 0,0:25:43.00,0:25:44.04,s3,,0000,0000,0000,,The noise was...
+Dialogue: 0,0:25:44.04,0:25:46.24,s3,,0000,0000,0000,,I might have to take a little drink\nto do it properly.
+Dialogue: 0,0:25:46.24,0:25:48.40,s3,,0000,0000,0000,,I can only stop a fox\nif I've got water.
+Dialogue: 0,0:25:50.40,0:25:51.88,s3,,0000,0000,0000,,Not many people know this but...
+Dialogue: 0,0:25:53.48,0:25:56.52,s3,,0000,0000,0000,,..the fox fears very few things.
+Dialogue: 0,0:25:56.52,0:25:57.76,s1,,0000,0000,0000,,It's true, you know.
+Dialogue: 0,0:25:59.52,0:26:01.08,s3,,0000,0000,0000,,But there is one animal...
+Dialogue: 0,0:26:02.96,0:26:04.68,s1,,0000,0000,0000,,That's my bushy tail.
+Dialogue: 0,0:26:05.76,0:26:07.20,s3,,0000,0000,0000,,There is one animal...
+Dialogue: 0,0:26:07.20,0:26:09.60,s1,,0000,0000,0000,,- Come on.\N{\1c&HFFFF00&}- ..that, if a fox hears...{\r}\N- Yes!
+Dialogue: 0,0:26:09.60,0:26:13.40,s3,,0000,0000,0000,,..the tone is so weird to the fox\nit will scare the fox.
+Dialogue: 0,0:26:13.40,0:26:16.96,s3,,0000,0000,0000,,And that beast,\nif I may call it a beast,
+Dialogue: 0,0:26:16.96,0:26:18.16,s3,,0000,0000,0000,,is the dolphin.
+Dialogue: 0,0:26:18.16,0:26:19.84,s0,,0000,0000,0000,,AUDIENCE LAUGHS
+Dialogue: 0,0:26:21.20,0:26:25.04,s3,,0000,0000,0000,,And the noise that you make\nis simply the noise of the dolphin,
+Dialogue: 0,0:26:25.04,0:26:26.80,s3,,0000,0000,0000,,which I will now demonstrate.
+Dialogue: 0,0:26:26.80,0:26:29.00,s3,,0000,0000,0000,,The fox comes towards you...\nand a simple...
+Dialogue: 0,0:26:29.00,0:26:30.12,s0,,0000,0000,0000,,IMITATES DOLPHIN SQUEAK
+Dialogue: 0,0:26:30.12,0:26:32.44,s3,,0000,0000,0000,,..will stop the fox in its tracks.
+Dialogue: 0,0:26:33.88,0:26:37.00,s0,,0000,0000,0000,,LAUGHTER AND APPLAUSE
+Dialogue: 0,0:26:39.56,0:26:40.60,s2,,0000,0000,0000,,Can I just ask you
+Dialogue: 0,0:26:40.60,0:26:44.24,s2,,0000,0000,0000,,why would you want to stop a fox\nin its tracks anyway?
+Dialogue: 0,0:26:44.24,0:26:46.68,s2,,0000,0000,0000,,Foxes aren't aggressive.\nThey don't run towards you...
+Dialogue: 0,0:26:46.68,0:26:48.68,s0,,0000,0000,0000,,{\1c&H00FFFF&}- Foxes are aggressive.{\r}\N{\1c&HFFFF00&}- Foxes are aggressive.{\r}
+Dialogue: 0,0:26:48.68,0:26:51.28,s0,,0000,0000,0000,,{\1c&H00FFFF&}- They gnaw at our recycling box.{\r}\N{\1c&HFFFF00&}- Well, can I just say?{\r}
+Dialogue: 0,0:26:51.28,0:26:53.12,s3,,0000,0000,0000,,They don't gnaw at my recycling
+Dialogue: 0,0:26:53.12,0:26:55.76,s3,,0000,0000,0000,,because I have a letter box\nand this.
+Dialogue: 0,0:26:55.76,0:26:57.96,s0,,0000,0000,0000,,IMITATES DOLPHIN SQUEAK
+Dialogue: 0,0:26:57.96,0:26:59.32,s3,,0000,0000,0000,,They're off.
+Dialogue: 0,0:26:59.32,0:27:02.12,s0,,0000,0000,0000,,Was it a recycling gnawing scenario
+Dialogue: 0,0:27:02.12,0:27:04.52,s0,,0000,0000,0000,,that the Brazilian man\nwas giving you this technique...
+Dialogue: 0,0:27:04.52,0:27:06.08,s0,,0000,0000,0000,,{\1c&HFFFF00&}- No, no.{\r}\N- ..in order to avert?
+Dialogue: 0,0:27:06.08,0:27:08.40,s3,,0000,0000,0000,,This was just one of those crazy,\ndrunken nights in Rio
+Dialogue: 0,0:27:08.40,0:27:10.32,s3,,0000,0000,0000,,that, er, I... I'll never forget.
+Dialogue: 0,0:27:10.32,0:27:11.88,s3,,0000,0000,0000,,I'll never forget sitting there...
+Dialogue: 0,0:27:11.88,0:27:14.24,s3,,0000,0000,0000,,I wasn't even talking really\nto this gentleman, and...
+Dialogue: 0,0:27:14.24,0:27:15.76,s3,,0000,0000,0000,,PFF, he was smoking a big fat cigar,
+Dialogue: 0,0:27:15.76,0:27:17.32,s3,,0000,0000,0000,,and he turned round to me\nand goes...
+Dialogue: 0,0:27:17.32,0:27:20.12,s0,,0000,0000,0000,,- IMITATES ACCENT:\N{\1c&HFFFF00&}- "If there's one\nthing that life has taught me...{\r}
+Dialogue: 0,0:27:22.80,0:27:24.44,s0,,0000,0000,0000,,{\1c&HFFFF00&}- "..this...{\r}\N- IMITATES DOLPHIN SQUEAK
+Dialogue: 0,0:27:24.44,0:27:26.56,s3,,0000,0000,0000,,"..will always stop a fox\nin its tracks."
+Dialogue: 0,0:27:26.56,0:27:27.64,s3,,0000,0000,0000,,And he did that.
+Dialogue: 0,0:27:27.64,0:27:30.20,s3,,0000,0000,0000,,He blew the smoke into my eyes\nand we slept together.
+Dialogue: 0,0:27:30.20,0:27:31.24,s0,,0000,0000,0000,,ALL LAUGH
+Dialogue: 0,0:27:33.20,0:27:34.76,s0,,0000,0000,0000,,{\1c&H00FFFF&}- Truth or lie?{\r}\N- Lie.
+Dialogue: 0,0:27:34.76,0:27:36.88,s1,,0000,0000,0000,,It's a lie. OK, Lee...
+Dialogue: 0,0:27:38.40,0:27:40.84,s1,,0000,0000,0000,,..the suspense is killing us.
+Dialogue: 0,0:27:41.88,0:27:43.60,s1,,0000,0000,0000,,Is it true?
+Dialogue: 0,0:27:43.60,0:27:45.60,s3,,0000,0000,0000,,It is, in fact,
+Dialogue: 0,0:27:45.60,0:27:47.28,s3,,0000,0000,0000,,a lie.
+Dialogue: 0,0:27:49.88,0:27:51.56,s1,,0000,0000,0000,,Yes, it's a lie.
+Dialogue: 0,0:27:51.56,0:27:53.32,s1,,0000,0000,0000,,Lee wasn't taught a noise
+Dialogue: 0,0:27:53.32,0:27:56.08,s1,,0000,0000,0000,,that can always make a fox\nstop in its tracks.
+Dialogue: 0,0:27:56.08,0:27:57.12,s0,,0000,0000,0000,,BUZZER
+Dialogue: 0,0:27:57.12,0:27:58.72,s1,,0000,0000,0000,,Ah, that noise signals time is up.
+Dialogue: 0,0:27:58.72,0:27:59.80,s1,,0000,0000,0000,,It's the end of the show.
+Dialogue: 0,0:27:59.80,0:28:04.00,s1,,0000,0000,0000,,And I can reveal that David's team\nhave won by 3 points to 2.
+Dialogue: 0,0:28:04.00,0:28:05.40,s0,,0000,0000,0000,,APPLAUSE
+Dialogue: 0,0:28:07.36,0:28:08.56,s0,,0000,0000,0000,,APPLAUSE DROWNS OUT SPEECH
+Dialogue: 0,0:28:08.56,0:28:10.96,s1,,0000,0000,0000,,But it's not just a team game,
+Dialogue: 0,0:28:10.96,0:28:15.12,s1,,0000,0000,0000,,and my individual liar of the week\nthis week is Jo Brand.
+Dialogue: 0,0:28:15.12,0:28:16.40,s0,,0000,0000,0000,,- APPLAUSE\N{\1c&H00FF00&}- Crikey.{\r}
+Dialogue: 0,0:28:17.80,0:28:19.76,s1,,0000,0000,0000,,Yes, Jo Brand,
+Dialogue: 0,0:28:19.76,0:28:23.28,s1,,0000,0000,0000,,devious, calculating\nand shamelessly misleading.
+Dialogue: 0,0:28:23.28,0:28:26.48,s1,,0000,0000,0000,,If she wasn't a comedian, she'd\nhave made a hell of an accountant.
+Dialogue: 0,0:28:26.48,0:28:27.80,s1,,0000,0000,0000,,Good night.
+Dialogue: 0,0:28:27.80,0:28:29.44,s0,,0000,0000,0000,,APPLAUSE

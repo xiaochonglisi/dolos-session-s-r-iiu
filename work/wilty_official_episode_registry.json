@@ -1,0 +1,2047 @@
+[
+  {
+    "episode_code": "01x01",
+    "series": 1,
+    "episode": "01",
+    "guests": [
+      "Duncan Bannatyne",
+      "Frankie Boyle",
+      "Natalie Cassidy",
+      "Dom Joly"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "david mitchell",
+      "dom joly",
+      "duncan bannatyne",
+      "frankie boyle",
+      "lee mack",
+      "natalie cassidy"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-1/episode-01.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_1%2C_Episode_1_Transcript"
+  },
+  {
+    "episode_code": "01x02",
+    "series": 1,
+    "episode": "02",
+    "guests": [
+      "Patrick McGuinness",
+      "Fay Ripley",
+      "John Barrowman",
+      "Dominic Wood"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "david mitchell",
+      "dominic wood",
+      "fay ripley",
+      "john barrowman",
+      "lee mack",
+      "patrick mcguinness"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-1/episode-02.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_1%2C_Episode_2_Transcript"
+  },
+  {
+    "episode_code": "01x03",
+    "series": 1,
+    "episode": "03",
+    "guests": [
+      "Eamonn Holmes",
+      "Dara O Briain",
+      "Jimmy Carr",
+      "Ulrika Jonsson"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "dara o briain",
+      "david mitchell",
+      "eamonn holmes",
+      "jimmy carr",
+      "lee mack",
+      "ulrika jonsson"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-1/episode-03.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_1%2C_Episode_3_Transcript"
+  },
+  {
+    "episode_code": "01x04",
+    "series": 1,
+    "episode": "04",
+    "guests": [
+      "Myleene Klass",
+      "Jason Manford",
+      "Leslie Ash",
+      "Neil Morrissey"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "david mitchell",
+      "jason manford",
+      "lee mack",
+      "leslie ash",
+      "myleene klass",
+      "neil morrissey"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-1/episode-04.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_1%2C_Episode_4_Transcript"
+  },
+  {
+    "episode_code": "01x05",
+    "series": 1,
+    "episode": "05",
+    "guests": [
+      "Russell Howard",
+      "Wendy Richard",
+      "Len Goodman",
+      "Vic Reeves"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "david mitchell",
+      "lee mack",
+      "len goodman",
+      "russell howard",
+      "vic reeves",
+      "wendy richard"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-1/episode-05.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_1%2C_Episode_5_Transcript"
+  },
+  {
+    "episode_code": "01x06",
+    "series": 1,
+    "episode": "06",
+    "guests": [
+      "Harry Enfield",
+      "Claudia Winkleman",
+      "Tara Palmer-Tomkinson",
+      "Dave Spikey"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "claudia winkleman",
+      "dave spikey",
+      "david mitchell",
+      "harry enfield",
+      "lee mack",
+      "tara palmer tomkinson"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-1/episode-06.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_1%2C_Episode_6_Transcript"
+  },
+  {
+    "episode_code": "02x01",
+    "series": 2,
+    "episode": "01",
+    "guests": [
+      "Rob Brydon",
+      "Krishnan Guru-Murthy",
+      "Gabby Logan",
+      "Robert Webb"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "david mitchell",
+      "gabby logan",
+      "krishnan guru murthy",
+      "lee mack",
+      "rob brydon",
+      "rrt webb"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-2/episode-01.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_2%2C_Episode_1_Transcript"
+  },
+  {
+    "episode_code": "02x02",
+    "series": 2,
+    "episode": "02",
+    "guests": [
+      "Trisha Goddard",
+      "Rich Hall",
+      "Frankie Boyle",
+      "Ben Shephard"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "ben shephard",
+      "david mitchell",
+      "frankie boyle",
+      "lee mack",
+      "rich hall",
+      "trisha goddard"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-2/episode-02.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_2%2C_Episode_2_Transcript"
+  },
+  {
+    "episode_code": "02x03",
+    "series": 2,
+    "episode": "03",
+    "guests": [
+      "David Baddiel",
+      "Maureen Lipman",
+      "Jimmy Carr",
+      "Richard Wilson"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "david baddiel",
+      "david mitchell",
+      "jimmy carr",
+      "lee mack",
+      "maureen lipman",
+      "richard wilson"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-2/episode-03.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_2%2C_Episode_3_Transcript"
+  },
+  {
+    "episode_code": "02x04",
+    "series": 2,
+    "episode": "04",
+    "guests": [
+      "Michael Aspel",
+      "Dara O Briain",
+      "Jason Manford",
+      "Davina McCall"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "dara o briain",
+      "david mitchell",
+      "davina mccall",
+      "jason manford",
+      "lee mack",
+      "michael aspel"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-2/episode-04.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_2%2C_Episode_4_Transcript"
+  },
+  {
+    "episode_code": "02x05",
+    "series": 2,
+    "episode": "05",
+    "guests": [
+      "Olivia Colman",
+      "Peter Serafinowicz",
+      "Hugh Dennis",
+      "Eamonn Holmes"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "david mitchell",
+      "eamonn holmes",
+      "hugh dennis",
+      "lee mack",
+      "olivia colman",
+      "peter serafinowicz"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-2/episode-05.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_2%2C_Episode_5_Transcript"
+  },
+  {
+    "episode_code": "02x06",
+    "series": 2,
+    "episode": "06",
+    "guests": [
+      "Danny Baker",
+      "Anton Du Beke",
+      "Michael Buerk",
+      "Russell Howard"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "anton du beke",
+      "danny baker",
+      "david mitchell",
+      "lee mack",
+      "michael buerk",
+      "russell howard"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-2/episode-06.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_2%2C_Episode_6_Transcript"
+  },
+  {
+    "episode_code": "02x07",
+    "series": 2,
+    "episode": "07",
+    "guests": [
+      "Vic Reeves",
+      "Shane Richie",
+      "Tara Palmer-Tomkinson",
+      "Rhys Thomas"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "david mitchell",
+      "lee mack",
+      "rhys thomas",
+      "shane richie",
+      "tara palmer tomkinson",
+      "vic reeves"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-2/episode-07.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_2%2C_Episode_7_Transcript"
+  },
+  {
+    "episode_code": "02x08",
+    "series": 2,
+    "episode": "08",
+    "guests": [
+      "Phil Daniels",
+      "Michael McIntyre",
+      "Graeme Garden",
+      "Lauren Laverne"
+    ],
+    "people_norm": [
+      "angus deayton",
+      "david mitchell",
+      "graeme garden",
+      "lauren laverne",
+      "lee mack",
+      "michael mcintyre",
+      "phil daniels"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-2/episode-08.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_2%2C_Episode_8_Transcript"
+  },
+  {
+    "episode_code": "03x01",
+    "series": 3,
+    "episode": "01",
+    "guests": [
+      "Jo Brand",
+      "Larry Lamb",
+      "Russell Howard",
+      "Carol Vorderman"
+    ],
+    "people_norm": [
+      "carol vorderman",
+      "david mitchell",
+      "jo brand",
+      "larry lamb",
+      "lee mack",
+      "rob brydon",
+      "russell howard"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-3/episode-01.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_3%2C_Episode_1_Transcript"
+  },
+  {
+    "episode_code": "03x02",
+    "series": 3,
+    "episode": "02",
+    "guests": [
+      "Fern Britton",
+      "Stephen Mangan",
+      "Reginald D Hunter",
+      "Ken Livingstone"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "fern britton",
+      "ken livingstone",
+      "lee mack",
+      "reginald d hunter",
+      "rob brydon",
+      "stephen mangan"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-3/episode-02.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_3%2C_Episode_2_Transcript"
+  },
+  {
+    "episode_code": "03x03",
+    "series": 3,
+    "episode": "03",
+    "guests": [
+      "Marcus Brigstocke",
+      "Jamelia",
+      "Jimmy Carr",
+      "Terry Christian"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "jamelia",
+      "jimmy carr",
+      "lee mack",
+      "marcus brigstocke",
+      "rob brydon",
+      "terry christian"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-3/episode-03.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_3%2C_Episode_3_Transcript"
+  },
+  {
+    "episode_code": "03x04",
+    "series": 3,
+    "episode": "04",
+    "guests": [
+      "Jason Manford",
+      "Claudia Winkleman",
+      "Clive Anderson",
+      "Miranda Hart"
+    ],
+    "people_norm": [
+      "claudia winkleman",
+      "clive anderson",
+      "david mitchell",
+      "jason manford",
+      "lee mack",
+      "miranda hart",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-3/episode-04.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_3%2C_Episode_4_Transcript"
+  },
+  {
+    "episode_code": "03x05",
+    "series": 3,
+    "episode": "05",
+    "guests": [
+      "Kelvin MacKenzie",
+      "Jack Whitehall",
+      "Christine Bleakley",
+      "Frankie Boyle"
+    ],
+    "people_norm": [
+      "christine bleakley",
+      "david mitchell",
+      "frankie boyle",
+      "jack whitehall",
+      "kelvin mackenzie",
+      "lee mack",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-3/episode-05.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_3%2C_Episode_5_Transcript"
+  },
+  {
+    "episode_code": "03x06",
+    "series": 3,
+    "episode": "06",
+    "guests": [
+      "Dave Gorman",
+      "Davina McCall",
+      "Omid Djalili",
+      "Janet Street-Porter"
+    ],
+    "people_norm": [
+      "dave gorman",
+      "david mitchell",
+      "davina mccall",
+      "janet street porter",
+      "lee mack",
+      "omid djalili",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-3/episode-06.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_3%2C_Episode_6_Transcript"
+  },
+  {
+    "episode_code": "03x07",
+    "series": 3,
+    "episode": "07",
+    "guests": [
+      "Ronni Ancona",
+      "Chris Hoy",
+      "Gabby Logan",
+      "Danny Wallace"
+    ],
+    "people_norm": [
+      "chris hoy",
+      "danny wallace",
+      "david mitchell",
+      "gabby logan",
+      "lee mack",
+      "rob brydon",
+      "ronni ancona"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-3/episode-07.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_3%2C_Episode_7_Transcript"
+  },
+  {
+    "episode_code": "03x08",
+    "series": 3,
+    "episode": "08",
+    "guests": [
+      "Reece Shearsmith",
+      "Trinny Woodall",
+      "Michael Ball",
+      "Charlie Brooker"
+    ],
+    "people_norm": [
+      "charlie brooker",
+      "david mitchell",
+      "lee mack",
+      "michael ball",
+      "reece shearsmith",
+      "rob brydon",
+      "trinny woodall"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-3/episode-08.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_3%2C_Episode_8_Transcript"
+  },
+  {
+    "episode_code": "04x01",
+    "series": 4,
+    "episode": "01",
+    "guests": [
+      "Fern Britton",
+      "Richard E Grant",
+      "Sanjeev Bhaskar",
+      "Martin Clunes"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "fern britton",
+      "lee mack",
+      "martin clunes",
+      "richard e grant",
+      "rob brydon",
+      "sanjeev bhaskar"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-4/episode-01.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_4%2C_Episode_1_Transcript"
+  },
+  {
+    "episode_code": "04x02",
+    "series": 4,
+    "episode": "02",
+    "guests": [
+      "Ruth Jones",
+      "Jason Manford",
+      "Jack Dee",
+      "Peter Serafinowicz"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "jack dee",
+      "jason manford",
+      "lee mack",
+      "peter serafinowicz",
+      "rob brydon",
+      "ruth jones"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-4/episode-02.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_4%2C_Episode_2_Transcript"
+  },
+  {
+    "episode_code": "04x03",
+    "series": 4,
+    "episode": "03",
+    "guests": [
+      "Keeley Hawes",
+      "Stephen Mangan",
+      "Kevin Bridges",
+      "Brian Cox"
+    ],
+    "people_norm": [
+      "brian cox",
+      "david mitchell",
+      "keeley hawes",
+      "kevin bridges",
+      "lee mack",
+      "rob brydon",
+      "stephen mangan"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-4/episode-03.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_4%2C_Episode_3_Transcript"
+  },
+  {
+    "episode_code": "04x04",
+    "series": 4,
+    "episode": "04",
+    "guests": [
+      "Ben Fogle",
+      "Craig Revel Horwood",
+      "Hugh Dennis",
+      "Kate Silverton"
+    ],
+    "people_norm": [
+      "ben fogle",
+      "craig revel horwood",
+      "david mitchell",
+      "hugh dennis",
+      "kate silverton",
+      "lee mack",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-4/episode-04.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_4%2C_Episode_4_Transcript"
+  },
+  {
+    "episode_code": "04x05",
+    "series": 4,
+    "episode": "05",
+    "guests": [
+      "Ronnie Corbett",
+      "Sarah Millican",
+      "Julian Clary",
+      "Holly Walsh"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "holly walsh",
+      "julian clary",
+      "lee mack",
+      "rob brydon",
+      "ronnie corbett",
+      "sarah millican"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-4/episode-05.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_4%2C_Episode_5_Transcript"
+  },
+  {
+    "episode_code": "04x06",
+    "series": 4,
+    "episode": "06",
+    "guests": [
+      "Rhod Gilbert",
+      "Miranda Hart",
+      "Hugh Fearnley-Whittingstall",
+      "Rufus Hound"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "hugh fearnley whittingstall",
+      "lee mack",
+      "miranda hart",
+      "rhod gilbert",
+      "rob brydon",
+      "rufus hound"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-4/episode-06.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_4%2C_Episode_6_Transcript"
+  },
+  {
+    "episode_code": "04x07",
+    "series": 4,
+    "episode": "07",
+    "guests": [
+      "Bernard Cribbins",
+      "Patrick Kielty",
+      "Deborah Meaden",
+      "Mark Watson"
+    ],
+    "people_norm": [
+      "bernard cribbins",
+      "david mitchell",
+      "deborah meaden",
+      "lee mack",
+      "mark watson",
+      "patrick kielty",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-4/episode-07.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_4%2C_Episode_7_Transcript"
+  },
+  {
+    "episode_code": "04x08",
+    "series": 4,
+    "episode": "08",
+    "guests": [
+      "John Bishop",
+      "Joanna Page",
+      "Chris Addison",
+      "Patsy Palmer"
+    ],
+    "people_norm": [
+      "chris addison",
+      "david mitchell",
+      "joanna page",
+      "john bishop",
+      "lee mack",
+      "patsy palmer",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-4/episode-08.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_4%2C_Episode_8_Transcript"
+  },
+  {
+    "episode_code": "04x09",
+    "series": 4,
+    "episode": "09",
+    "guests": [
+      "Fern Britton",
+      "Richard E Grant",
+      "Sanjeev Bhaskar",
+      "Martin Clunes",
+      "Ruth Jones",
+      "Jason Manford",
+      "Jack Dee",
+      "Peter Serafinowicz",
+      "Keeley Hawes",
+      "Stephen Mangan",
+      "Kevin Bridges",
+      "Brian Cox",
+      "Ben Fogle",
+      "Craig Revel Horwood",
+      "Hugh Dennis",
+      "Kate Silverton",
+      "Ronnie Corbett",
+      "Sarah Millican",
+      "Julian Clary",
+      "Holly Walsh",
+      "Rhod Gilbert",
+      "Miranda Hart",
+      "Hugh Fearnley-Whittingstall",
+      "Rufus Hound",
+      "Bernard Cribbins",
+      "Patrick Kielty",
+      "Deborah Meaden",
+      "Mark Watson",
+      "John Bishop",
+      "Joanna Page",
+      "Chris Addison",
+      "Patsy Palmer"
+    ],
+    "people_norm": [
+      "ben fogle",
+      "bernard cribbins",
+      "brian cox",
+      "chris addison",
+      "craig revel horwood",
+      "david mitchell",
+      "deborah meaden",
+      "fern britton",
+      "holly walsh",
+      "hugh dennis",
+      "hugh fearnley whittingstall",
+      "jack dee",
+      "jason manford",
+      "joanna page",
+      "john bishop",
+      "julian clary",
+      "kate silverton",
+      "keeley hawes",
+      "kevin bridges",
+      "lee mack",
+      "mark watson",
+      "martin clunes",
+      "miranda hart",
+      "patrick kielty",
+      "patsy palmer",
+      "peter serafinowicz",
+      "rhod gilbert",
+      "richard e grant",
+      "rob brydon",
+      "ronnie corbett",
+      "rufus hound",
+      "ruth jones",
+      "sanjeev bhaskar",
+      "sarah millican",
+      "stephen mangan"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-4/episode-09.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_4%2C_Episode_9_Transcript"
+  },
+  {
+    "episode_code": "05x01",
+    "series": 5,
+    "episode": "01",
+    "guests": [
+      "Rebecca Front",
+      "Jack Whitehall",
+      "Miranda Hart",
+      "Nick Hewer"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "jack whitehall",
+      "lee mack",
+      "miranda hart",
+      "nick hewer",
+      "rebecca front",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-5/episode-01.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_5%2C_Episode_1_Transcript"
+  },
+  {
+    "episode_code": "05x02",
+    "series": 5,
+    "episode": "02",
+    "guests": [
+      "Robert Webb",
+      "Terry Wogan",
+      "Kevin Bridges",
+      "Katy Wix"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "katy wix",
+      "kevin bridges",
+      "lee mack",
+      "rob brydon",
+      "rrt webb",
+      "terry wogan"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-5/episode-02.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_5%2C_Episode_2_Transcript"
+  },
+  {
+    "episode_code": "05x03",
+    "series": 5,
+    "episode": "03",
+    "guests": [
+      "David O'Doherty",
+      "Katherine Parkinson",
+      "Louie Spence",
+      "Bill Turnbull"
+    ],
+    "people_norm": [
+      "bill turnbull",
+      "david mitchell",
+      "david o doherty",
+      "katherine parkinson",
+      "lee mack",
+      "louie spence",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-5/episode-03.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_5%2C_Episode_3_Transcript"
+  },
+  {
+    "episode_code": "05x04",
+    "series": 5,
+    "episode": "04",
+    "guests": [
+      "Nigel Havers",
+      "Gregg Wallace",
+      "Charlie Brooker",
+      "Nina Wadia"
+    ],
+    "people_norm": [
+      "charlie brooker",
+      "david mitchell",
+      "gregg wallace",
+      "lee mack",
+      "nigel havers",
+      "nina wadia",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-5/episode-04.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_5%2C_Episode_4_Transcript"
+  },
+  {
+    "episode_code": "05x05",
+    "series": 5,
+    "episode": "05",
+    "guests": [
+      "Greg Davies",
+      "Konnie Huq",
+      "Marcus Brigstocke",
+      "Phil Tufnell"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "greg davies",
+      "konnie huq",
+      "lee mack",
+      "marcus brigstocke",
+      "phil tufnell",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-5/episode-05.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_5%2C_Episode_5_Transcript"
+  },
+  {
+    "episode_code": "05x06",
+    "series": 5,
+    "episode": "06",
+    "guests": [
+      "Bill Oddie",
+      "Frank Skinner",
+      "Sarah Millican",
+      "Jon Richardson"
+    ],
+    "people_norm": [
+      "bill oddie",
+      "david mitchell",
+      "frank skinner",
+      "jon richardson",
+      "lee mack",
+      "rob brydon",
+      "sarah millican"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-5/episode-06.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_5%2C_Episode_6_Transcript"
+  },
+  {
+    "episode_code": "05x07",
+    "series": 5,
+    "episode": "07",
+    "guests": [
+      "Mackenzie Crook",
+      "Chris Packham",
+      "Victoria Coren",
+      "Rhod Gilbert"
+    ],
+    "people_norm": [
+      "chris packham",
+      "david mitchell",
+      "lee mack",
+      "mackenzie crook",
+      "rhod gilbert",
+      "rob brydon",
+      "victoria coren"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-5/episode-07.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_5%2C_Episode_7_Transcript"
+  },
+  {
+    "episode_code": "05x08",
+    "series": 5,
+    "episode": "08",
+    "guests": [
+      "Lorraine Kelly",
+      "Dara O Briain",
+      "Barry Cryer",
+      "Sue Perkins"
+    ],
+    "people_norm": [
+      "barry cryer",
+      "dara o briain",
+      "david mitchell",
+      "lee mack",
+      "lorraine kelly",
+      "rob brydon",
+      "sue perkins"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-5/episode-08.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_5%2C_Episode_8_Transcript"
+  },
+  {
+    "episode_code": "06x01",
+    "series": 6,
+    "episode": "01",
+    "guests": [
+      "Mel Giedroyc",
+      "Chris Tarrant",
+      "Alexander Armstrong",
+      "Alex Jones"
+    ],
+    "people_norm": [
+      "alex jones",
+      "alexander armstrong",
+      "chris tarrant",
+      "david mitchell",
+      "lee mack",
+      "mel giedroyc",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-6/episode-01.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_6%2C_Episode_1_Transcript"
+  },
+  {
+    "episode_code": "06x02",
+    "series": 6,
+    "episode": "02",
+    "guests": [
+      "Sanjeev Bhaskar",
+      "Richard Madeley",
+      "Kate Humble",
+      "Miles Jupp"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "kate humble",
+      "lee mack",
+      "miles jupp",
+      "richard madeley",
+      "rob brydon",
+      "sanjeev bhaskar"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-6/episode-02.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_6%2C_Episode_2_Transcript"
+  },
+  {
+    "episode_code": "06x03",
+    "series": 6,
+    "episode": "03",
+    "guests": [
+      "Richard Bacon",
+      "Dale Winton",
+      "Clare Balding",
+      "Miranda Hart"
+    ],
+    "people_norm": [
+      "clare balding",
+      "dale winton",
+      "david mitchell",
+      "lee mack",
+      "miranda hart",
+      "richard bacon",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-6/episode-03.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_6%2C_Episode_3_Transcript"
+  },
+  {
+    "episode_code": "06x04",
+    "series": 6,
+    "episode": "04",
+    "guests": [
+      "Rhod Gilbert",
+      "Sally Phillips",
+      "Tess Daly",
+      "Des O'Connor"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "des o connor",
+      "lee mack",
+      "rhod gilbert",
+      "rob brydon",
+      "sally phillips",
+      "tess daly"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-6/episode-04.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_6%2C_Episode_4_Transcript"
+  },
+  {
+    "episode_code": "06x05",
+    "series": 6,
+    "episode": "05",
+    "guests": [
+      "Andy Hamilton",
+      "Gabby Logan",
+      "Christian Jessen",
+      "Diane Parish"
+    ],
+    "people_norm": [
+      "andy hamilton",
+      "christian jessen",
+      "david mitchell",
+      "diane parish",
+      "gabby logan",
+      "lee mack",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-6/episode-05.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_6%2C_Episode_5_Transcript"
+  },
+  {
+    "episode_code": "06x06",
+    "series": 6,
+    "episode": "06",
+    "guests": [
+      "Greg Davies",
+      "Richard Osman",
+      "Patsy Kensit",
+      "Bob Mortimer"
+    ],
+    "people_norm": [
+      "bob mortimer",
+      "david mitchell",
+      "greg davies",
+      "lee mack",
+      "patsy kensit",
+      "richard osman",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-6/episode-06.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_6%2C_Episode_6_Transcript"
+  },
+  {
+    "episode_code": "06x07",
+    "series": 6,
+    "episode": "07",
+    "guests": [
+      "Huw Edwards",
+      "Sarah Millican",
+      "Josie Lawrence",
+      "Bradley Walsh"
+    ],
+    "people_norm": [
+      "bradley walsh",
+      "david mitchell",
+      "huw edwards",
+      "josie lawrence",
+      "lee mack",
+      "rob brydon",
+      "sarah millican"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-6/episode-07.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_6%2C_Episode_7_Transcript"
+  },
+  {
+    "episode_code": "06x08",
+    "series": 6,
+    "episode": "08",
+    "guests": [
+      "Emily Maitlis",
+      "Jack Whitehall",
+      "Jim Carter",
+      "Armando Iannucci"
+    ],
+    "people_norm": [
+      "armando iannucci",
+      "david mitchell",
+      "emily maitlis",
+      "jack whitehall",
+      "jim carter",
+      "lee mack",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-6/episode-08.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_6%2C_Episode_8_Transcript"
+  },
+  {
+    "episode_code": "07x01",
+    "series": 7,
+    "episode": "01",
+    "guests": [
+      "Vernon Kay",
+      "Dara O Briain",
+      "Rhod Gilbert",
+      "Denise van Outen"
+    ],
+    "people_norm": [
+      "dara o briain",
+      "david mitchell",
+      "denise van outen",
+      "lee mack",
+      "rhod gilbert",
+      "rob brydon",
+      "vernon kay"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-7/episode-01.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_7%2C_Episode_1_Transcript"
+  },
+  {
+    "episode_code": "07x02",
+    "series": 7,
+    "episode": "02",
+    "guests": [
+      "Stephen Mangan",
+      "Isy Suttie",
+      "Charles Dance",
+      "Gok Wan"
+    ],
+    "people_norm": [
+      "charles dance",
+      "david mitchell",
+      "gok wan",
+      "isy suttie",
+      "lee mack",
+      "rob brydon",
+      "stephen mangan"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-7/episode-02.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_7%2C_Episode_2_Transcript"
+  },
+  {
+    "episode_code": "07x03",
+    "series": 7,
+    "episode": "03",
+    "guests": [
+      "Joan Bakewell",
+      "Jason Manford",
+      "Warwick Davis",
+      "Paul Hollywood"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "jason manford",
+      "joan bakewell",
+      "lee mack",
+      "paul hollywood",
+      "rob brydon",
+      "warwick davis"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-7/episode-03.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_7%2C_Episode_3_Transcript"
+  },
+  {
+    "episode_code": "07x04",
+    "series": 7,
+    "episode": "04",
+    "guests": [
+      "Mel Giedroyc",
+      "Dermot O'Leary",
+      "Matt Dawson",
+      "Josh Widdicombe"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "dermot o leary",
+      "josh widdicombe",
+      "lee mack",
+      "matt dawson",
+      "mel giedroyc",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-7/episode-04.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_7%2C_Episode_4_Transcript"
+  },
+  {
+    "episode_code": "07x05",
+    "series": 7,
+    "episode": "05",
+    "guests": [
+      "Susan Calman",
+      "Richard Osman",
+      "Carol Kirkwood",
+      "David O'Doherty"
+    ],
+    "people_norm": [
+      "carol kirkwood",
+      "david mitchell",
+      "david o doherty",
+      "lee mack",
+      "richard osman",
+      "rob brydon",
+      "susan calman"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-7/episode-05.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_7%2C_Episode_5_Transcript"
+  },
+  {
+    "episode_code": "07x06",
+    "series": 7,
+    "episode": "06",
+    "guests": [
+      "Sarah Millican",
+      "Jon Richardson",
+      "David Harewood",
+      "Bob Mortimer"
+    ],
+    "people_norm": [
+      "bob mortimer",
+      "david harewood",
+      "david mitchell",
+      "jon richardson",
+      "lee mack",
+      "rob brydon",
+      "sarah millican"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-7/episode-06.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_7%2C_Episode_6_Transcript"
+  },
+  {
+    "episode_code": "07x07",
+    "series": 7,
+    "episode": "07",
+    "guests": [
+      "Greg Rutherford",
+      "Kirsty Young",
+      "Joanna Scanlan",
+      "Henning Wehn"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "greg rutherford",
+      "henning wehn",
+      "joanna scanlan",
+      "kirsty young",
+      "lee mack",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-7/episode-07.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_7%2C_Episode_7_Transcript"
+  },
+  {
+    "episode_code": "07x08",
+    "series": 7,
+    "episode": "08",
+    "guests": [
+      "Jimmy Carr",
+      "Griff Rhys Jones",
+      "Dave Myers",
+      "Susanna Reid"
+    ],
+    "people_norm": [
+      "dave myers",
+      "david mitchell",
+      "griff rhys jones",
+      "jimmy carr",
+      "lee mack",
+      "rob brydon",
+      "susanna reid"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-7/episode-08.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_7%2C_Episode_8_Transcript"
+  },
+  {
+    "episode_code": "07xSP",
+    "series": 7,
+    "episode": "SP",
+    "guests": [
+      "Miranda Hart",
+      "Stephen Mangan",
+      "Barry Cryer",
+      "Miles Jupp"
+    ],
+    "people_norm": [
+      "barry cryer",
+      "david mitchell",
+      "lee mack",
+      "miles jupp",
+      "miranda hart",
+      "rob brydon",
+      "stephen mangan"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "",
+    "wiki_transcript_url": ""
+  },
+  {
+    "episode_code": "08x01",
+    "series": 8,
+    "episode": "01",
+    "guests": [
+      "Fiona Bruce",
+      "Micky Flanagan",
+      "Steve Jones",
+      "Claudia Winkleman"
+    ],
+    "people_norm": [
+      "claudia winkleman",
+      "david mitchell",
+      "fiona bruce",
+      "lee mack",
+      "micky flanagan",
+      "rob brydon",
+      "steve jones"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-8/episode-01.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_8%2C_Episode_1_Transcript"
+  },
+  {
+    "episode_code": "08x02",
+    "series": 8,
+    "episode": "02",
+    "guests": [
+      "Rob Beckett",
+      "Kirsty Wark",
+      "Adam Buxton",
+      "Bruno Tonioli"
+    ],
+    "people_norm": [
+      "adam buxton",
+      "bruno tonioli",
+      "david mitchell",
+      "kirsty wark",
+      "lee mack",
+      "rob beckett",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-8/episode-02.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_8%2C_Episode_2_Transcript"
+  },
+  {
+    "episode_code": "08x03",
+    "series": 8,
+    "episode": "03",
+    "guests": [
+      "Kian Egan",
+      "Adil Ray",
+      "Mel Giedroyc",
+      "Bob Mortimer"
+    ],
+    "people_norm": [
+      "adil ray",
+      "bob mortimer",
+      "david mitchell",
+      "kian egan",
+      "lee mack",
+      "mel giedroyc",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-8/episode-03.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_8%2C_Episode_3_Transcript"
+  },
+  {
+    "episode_code": "08x04",
+    "series": 8,
+    "episode": "04",
+    "guests": [
+      "Heston Blumenthal",
+      "Miles Jupp",
+      "Ed Byrne",
+      "Emilia Fox"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "ed byrne",
+      "emilia fox",
+      "heston blumenthal",
+      "lee mack",
+      "miles jupp",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-8/episode-04.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_8%2C_Episode_4_Transcript"
+  },
+  {
+    "episode_code": "08x05",
+    "series": 8,
+    "episode": "05",
+    "guests": [
+      "Rhod Gilbert",
+      "Carol Vorderman",
+      "Hal Cruttenden",
+      "Kelly Hoppen"
+    ],
+    "people_norm": [
+      "carol vorderman",
+      "david mitchell",
+      "hal cruttenden",
+      "kelly hoppen",
+      "lee mack",
+      "rhod gilbert",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-8/episode-05.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_8%2C_Episode_5_Transcript"
+  },
+  {
+    "episode_code": "08x06",
+    "series": 8,
+    "episode": "06",
+    "guests": [
+      "Amanda Abbington",
+      "Phill Jupitus",
+      "Greg Davies",
+      "Gareth Malone",
+      "Richard Osman"
+    ],
+    "people_norm": [
+      "amanda abbington",
+      "david mitchell",
+      "gareth malone",
+      "greg davies",
+      "phill jupitus",
+      "richard osman",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-8/episode-06.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_8%2C_Episode_6_Transcript"
+  },
+  {
+    "episode_code": "08x07",
+    "series": 8,
+    "episode": "07",
+    "guests": [
+      "Jo Brand",
+      "Paul Foot",
+      "Roisin Conaty",
+      "Ray Mears"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "jo brand",
+      "lee mack",
+      "paul foot",
+      "ray mears",
+      "rob brydon",
+      "roisin conaty"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-8/episode-07.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_8%2C_Episode_7_Transcript"
+  },
+  {
+    "episode_code": "08xSP",
+    "series": 8,
+    "episode": "SP",
+    "guests": [
+      "Josh Widdicombe",
+      "Ray Winstone",
+      "Rachel Riley",
+      "Ricky Tomlinson"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "josh widdicombe",
+      "lee mack",
+      "rachel riley",
+      "ray winstone",
+      "ricky tomlinson",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "",
+    "wiki_transcript_url": ""
+  },
+  {
+    "episode_code": "08x08",
+    "series": 8,
+    "episode": "08",
+    "guests": [
+      "Adrian Chiles",
+      "Seann Walsh",
+      "Aisling Bea",
+      "June Brown"
+    ],
+    "people_norm": [
+      "adrian chiles",
+      "aisling bea",
+      "david mitchell",
+      "june brown",
+      "lee mack",
+      "rob brydon",
+      "seann walsh"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-8/episode-08.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_8%2C_Episode_8_Transcript"
+  },
+  {
+    "episode_code": "09x01",
+    "series": 9,
+    "episode": "01",
+    "guests": [
+      "Danny Dyer",
+      "Jon Richardson",
+      "Joe Lycett",
+      "Moira Stuart"
+    ],
+    "people_norm": [
+      "danny dyer",
+      "david mitchell",
+      "joe lycett",
+      "jon richardson",
+      "lee mack",
+      "moira stuart",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-9/episode-01.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_9%2C_Episode_1_Transcript"
+  },
+  {
+    "episode_code": "09x02",
+    "series": 9,
+    "episode": "02",
+    "guests": [
+      "Steve Backshall",
+      "Gabby Logan",
+      "Bob Mortimer",
+      "Katherine Parkinson"
+    ],
+    "people_norm": [
+      "bob mortimer",
+      "david mitchell",
+      "gabby logan",
+      "katherine parkinson",
+      "lee mack",
+      "rob brydon",
+      "steve backshall"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-9/episode-02.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_9%2C_Episode_2_Transcript"
+  },
+  {
+    "episode_code": "09x03",
+    "series": 9,
+    "episode": "03",
+    "guests": [
+      "Greg Davies",
+      "Rick Edwards",
+      "John Cooper Clarke",
+      "Alex Jones"
+    ],
+    "people_norm": [
+      "alex jones",
+      "david mitchell",
+      "greg davies",
+      "john cooper clarke",
+      "lee mack",
+      "rick edwards",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-9/episode-03.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_9%2C_Episode_3_Transcript"
+  },
+  {
+    "episode_code": "09x04",
+    "series": 9,
+    "episode": "04",
+    "guests": [
+      "Alan Davies",
+      "Germaine Greer",
+      "Jermaine Jenas",
+      "Richard Osman"
+    ],
+    "people_norm": [
+      "alan davies",
+      "david mitchell",
+      "germaine greer",
+      "jermaine jenas",
+      "lee mack",
+      "richard osman",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-9/episode-04.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_9%2C_Episode_4_Transcript"
+  },
+  {
+    "episode_code": "09x05",
+    "series": 9,
+    "episode": "05",
+    "guests": [
+      "Rhod Gilbert",
+      "Nick Grimshaw",
+      "Clare Balding",
+      "Rob Delaney"
+    ],
+    "people_norm": [
+      "clare balding",
+      "david mitchell",
+      "lee mack",
+      "nick grimshaw",
+      "rhod gilbert",
+      "rob brydon",
+      "rob delaney"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-9/episode-05.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_9%2C_Episode_5_Transcript"
+  },
+  {
+    "episode_code": "09x06",
+    "series": 9,
+    "episode": "06",
+    "guests": [
+      "Richard Hammond",
+      "Sean Lock",
+      "Judy Murray",
+      "Trevor Noah"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "judy murray",
+      "lee mack",
+      "richard hammond",
+      "rob brydon",
+      "sean lock",
+      "trevor noah"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-9/episode-06.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_9%2C_Episode_6_Transcript"
+  },
+  {
+    "episode_code": "09x07",
+    "series": 9,
+    "episode": "07",
+    "guests": [
+      "Jack Dee",
+      "Tinchy Stryder",
+      "Romesh Ranganathan",
+      "Gaby Roslin"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "gaby roslin",
+      "jack dee",
+      "lee mack",
+      "rob brydon",
+      "romesh ranganathan",
+      "tinchy stryder"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-9/episode-07.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_9%2C_Episode_7_Transcript"
+  },
+  {
+    "episode_code": "09xSP",
+    "series": 9,
+    "episode": "SP",
+    "guests": [
+      "Bill Bailey",
+      "Ruth Jones",
+      "Jo Brand",
+      "Kelly Holmes"
+    ],
+    "people_norm": [
+      "bill bailey",
+      "david mitchell",
+      "jo brand",
+      "kelly holmes",
+      "lee mack",
+      "rob brydon",
+      "ruth jones"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "",
+    "wiki_transcript_url": ""
+  },
+  {
+    "episode_code": "09x08",
+    "series": 9,
+    "episode": "08",
+    "guests": [
+      "Alex Brooker",
+      "Doon Mackichan",
+      "Ben Miller",
+      "Henning Wehn"
+    ],
+    "people_norm": [
+      "alex brooker",
+      "ben miller",
+      "david mitchell",
+      "doon mackichan",
+      "henning wehn",
+      "lee mack",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-9/episode-08.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_9%2C_Episode_8_Transcript"
+  },
+  {
+    "episode_code": "10x01",
+    "series": 10,
+    "episode": "01",
+    "guests": [
+      "David Haye",
+      "Romesh Ranganathan",
+      "Mel Giedroyc",
+      "Martin Kemp"
+    ],
+    "people_norm": [
+      "david haye",
+      "david mitchell",
+      "lee mack",
+      "martin kemp",
+      "mel giedroyc",
+      "rob brydon",
+      "romesh ranganathan"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-10/episode-01.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_10%2C_Episode_1_Transcript"
+  },
+  {
+    "episode_code": "10x02",
+    "series": 10,
+    "episode": "02",
+    "guests": [
+      "Nadiya Hussain",
+      "Michael Smiley",
+      "Diane Morgan",
+      "Bob Mortimer"
+    ],
+    "people_norm": [
+      "bob mortimer",
+      "david mitchell",
+      "diane morgan",
+      "lee mack",
+      "michael smiley",
+      "nadiya hussain",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-10/episode-02.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_10%2C_Episode_2_Transcript"
+  },
+  {
+    "episode_code": "10x03",
+    "series": 10,
+    "episode": "03",
+    "guests": [
+      "Jason Manford",
+      "Nick Robinson",
+      "Sara Cox",
+      "Harry Shearer"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "harry shearer",
+      "jason manford",
+      "lee mack",
+      "nick robinson",
+      "rob brydon",
+      "sara cox"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-10/episode-03.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_10%2C_Episode_3_Transcript"
+  },
+  {
+    "episode_code": "10x04",
+    "series": 10,
+    "episode": "04",
+    "guests": [
+      "Katherine Ryan",
+      "John Simpson",
+      "Warwick Davis",
+      "Hugh Dennis"
+    ],
+    "people_norm": [
+      "david mitchell",
+      "hugh dennis",
+      "john simpson",
+      "katherine ryan",
+      "lee mack",
+      "rob brydon",
+      "warwick davis"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-10/episode-04.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_10%2C_Episode_4_Transcript"
+  },
+  {
+    "episode_code": "10x05",
+    "series": 10,
+    "episode": "05",
+    "guests": [
+      "Josh Widdicombe",
+      "Kate Williams",
+      "Kevin Bishop",
+      "Brian Blessed"
+    ],
+    "people_norm": [
+      "brian blessed",
+      "david mitchell",
+      "josh widdicombe",
+      "kate williams",
+      "kevin bishop",
+      "lee mack",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-10/episode-05.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_10%2C_Episode_5_Transcript"
+  },
+  {
+    "episode_code": "10x06",
+    "series": 10,
+    "episode": "06",
+    "guests": [
+      "Rhod Gilbert",
+      "Claudia Winkleman",
+      "Jamie Laing",
+      "Tracy-Ann Oberman"
+    ],
+    "people_norm": [
+      "claudia winkleman",
+      "david mitchell",
+      "jamie laing",
+      "lee mack",
+      "rhod gilbert",
+      "rob brydon",
+      "tracy ann rman"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-10/episode-06.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_10%2C_Episode_6_Transcript"
+  },
+  {
+    "episode_code": "10x07",
+    "series": 10,
+    "episode": "07",
+    "guests": [
+      "Tom Davis",
+      "Shaun Ryder",
+      "Clara Amfo",
+      "Henning Wehn"
+    ],
+    "people_norm": [
+      "clara amfo",
+      "david mitchell",
+      "henning wehn",
+      "lee mack",
+      "rob brydon",
+      "shaun ryder",
+      "tom davis"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-10/episode-07.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_10%2C_Episode_7_Transcript"
+  },
+  {
+    "episode_code": "10x08",
+    "series": 10,
+    "episode": "08",
+    "guests": [
+      "Jason Watkins",
+      "Adam Woodyatt",
+      "Maggie Aderin-Pocock",
+      "Phil Wang"
+    ],
+    "people_norm": [
+      "adam woodyatt",
+      "david mitchell",
+      "jason watkins",
+      "lee mack",
+      "maggie aderin pocock",
+      "phil wang",
+      "rob brydon"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-10/episode-08.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_10%2C_Episode_8_Transcript"
+  },
+  {
+    "episode_code": "10x09",
+    "series": 10,
+    "episode": "09",
+    "guests": [
+      "David Haye",
+      "Romesh Ranganathan",
+      "Mel Giedroyc",
+      "Martin Kemp",
+      "Nadiya Hussain",
+      "Michael Smiley",
+      "Diane Morgan",
+      "Bob Mortimer",
+      "Jason Manford",
+      "Nick Robinson",
+      "Sara Cox",
+      "Harry Shearer",
+      "Katherine Ryan",
+      "John Simpson",
+      "Warwick Davis",
+      "Hugh Dennis",
+      "Josh Widdicombe",
+      "Kate Williams",
+      "Kevin Bishop",
+      "Brian Blessed",
+      "Rhod Gilbert",
+      "Claudia Winkleman",
+      "Jamie Laing",
+      "Tracy-Ann Oberman",
+      "Tom Davis",
+      "Shaun Ryder",
+      "Clara Amfo",
+      "Henning Wehn",
+      "Jason Watkins",
+      "Adam Woodyatt",
+      "Maggie Aderin-Pocock",
+      "Phil Wang"
+    ],
+    "people_norm": [
+      "adam woodyatt",
+      "bob mortimer",
+      "brian blessed",
+      "clara amfo",
+      "claudia winkleman",
+      "david haye",
+      "david mitchell",
+      "diane morgan",
+      "harry shearer",
+      "henning wehn",
+      "hugh dennis",
+      "jamie laing",
+      "jason manford",
+      "jason watkins",
+      "john simpson",
+      "josh widdicombe",
+      "kate williams",
+      "katherine ryan",
+      "kevin bishop",
+      "lee mack",
+      "maggie aderin pocock",
+      "martin kemp",
+      "mel giedroyc",
+      "michael smiley",
+      "nadiya hussain",
+      "nick robinson",
+      "phil wang",
+      "rhod gilbert",
+      "rob brydon",
+      "romesh ranganathan",
+      "sara cox",
+      "shaun ryder",
+      "tom davis",
+      "tracy ann rman",
+      "warwick davis"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "https://subsaga.com/bbc/comedy/would-i-lie-to-you/series-10/episode-09.html",
+    "wiki_transcript_url": "https://wilty.fandom.com/wiki/Series_10%2C_Episode_9_Transcript"
+  },
+  {
+    "episode_code": "10xSP",
+    "series": 10,
+    "episode": "SP",
+    "guests": [
+      "Tom Courtenay",
+      "Richard Osman",
+      "Chris Kamara",
+      "Sara Pascoe"
+    ],
+    "people_norm": [
+      "chris kamara",
+      "david mitchell",
+      "lee mack",
+      "richard osman",
+      "rob brydon",
+      "sara pascoe",
+      "tom courtenay"
+    ],
+    "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Would_I_Lie_to_You%3F_episodes",
+    "subsaga_url": "",
+    "wiki_transcript_url": ""
+  }
+]

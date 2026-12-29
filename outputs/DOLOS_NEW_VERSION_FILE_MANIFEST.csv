@@ -1,0 +1,19 @@
+comparison_track,version_role,file_or_directory,record_count,primary_key,description,assistant_use
+Session,new,C:\Users\HRH\Documents\Codex\2026-12-17\dolos-session-session-s-r-iiu\outputs\DOLOS_claim_sessions_v10_team_qa_enriched.csv,379,claim_session_id,v10 claim-centered Session summary,New Session definition and boundaries
+Session,new,C:\Users\HRH\Documents\Codex\2026-12-17\dolos-session-session-s-r-iiu\outputs\DOLOS_claim_session_turns_v10_team_qa_enriched.csv,"31,622",claim_session_id+turn_index,Full timed turns with speaker and team evidence,Boundary text speaker question and answer review
+Session,new,C:\Users\HRH\Documents\Codex\2026-12-17\dolos-session-session-s-r-iiu\outputs\DOLOS_clip_to_claim_session_v10_team_qa_enriched.csv,"1,678",anchor_id,DOLOS anchor to v10 Session mapping,Main clip-level bridge
+Session,new,C:\Users\HRH\Documents\Codex\2026-12-17\dolos-session-session-s-r-iiu\outputs\DOLOS_claim_session_v10_speaker_conflicts.csv,0,,Explicit v10 speaker conflicts,Conflict reference only
+Session,old,C:\Users\HRH\Desktop\实验\数据\按话题拆开的session.csv,459,,Historical topic Session index,Old boundary comparison
+Session,old,C:\Users\HRH\Desktop\实验\数据\按话题拆开的session文本.csv,"12,749",,Historical topic Session turns,Old text and speaker comparison
+Session,old,C:\Users\HRH\Desktop\实验\研究项目\clip_context_and_session_qa,613,SESS_id,Historical private Session recovery project,Old private Session comparison
+Annotation,new,C:\Users\HRH\Documents\Codex\2026-12-17\dolos-session-session-s-r-iiu\outputs\DOLOS_ISO_clip_annotations_v1.csv,"1,678",anchor_id,New clip-level ISO annotation summary,Clip-level comparison entry
+Annotation,new,C:\Users\HRH\Documents\Codex\2026-12-17\dolos-session-session-s-r-iiu\outputs\DOLOS_ISO_functional_segments_v1.csv,"4,750",unit_id,New stimulus and response functional segments,Compare with old IIU segmentation and text
+Annotation,new,C:\Users\HRH\Documents\Codex\2026-12-17\dolos-session-session-s-r-iiu\outputs\DOLOS_ISO_dialogue_acts_v1.csv,"4,968",dialogue_act_id,New dimension function and qualifier annotations,Compare compatible label semantics
+Annotation,new,C:\Users\HRH\Documents\Codex\2026-12-17\dolos-session-session-s-r-iiu\outputs\DOLOS_ISO_dependence_links_v1.csv,"2,896",link_id,New functional and feedback dependence links,Compare old question and S-R relations
+Annotation,new,C:\Users\HRH\Documents\Codex\2026-12-17\dolos-session-session-s-r-iiu\outputs\DOLOS_ISO_review_queue_v1.csv,808,anchor_id,Medium and low confidence automatic annotations,Stratified manual review
+Annotation,new,C:\Users\HRH\Documents\Codex\2026-12-17\dolos-session-session-s-r-iiu\outputs\DOLOS_ISO24617_clip_annotations_v1.xlsx,,anchor_id,Human-readable workbook,Filtering and manual inspection
+Annotation,old,C:\Users\HRH\Desktop\实验\研究项目\IIU\dolos_iiu_release_v1\iiu_units.jsonl,"2,271",unit_id,Historical IIU annotations,Old unit and label comparison
+Annotation,old,C:\Users\HRH\Desktop\实验\研究项目\IIU\dolos_iiu_release_v1\questions.jsonl,518,question_id,Historical question relations,Compare stimulus and dependence
+Annotation,old,C:\Users\HRH\Desktop\实验\研究项目\IIU\dolos_iiu_release_v1\clips.jsonl,"1,479",clip_id,Historical formal clip registry,Old-to-new clip bridge
+Annotation,old,C:\Users\HRH\Desktop\实验\研究项目\dolos_win\cdom_iiu_pavf_v1\external_text_knowledge_transfer_v1\v5\results\event_teacher_sidecar_v1\clip_event_sidecar.jsonl,"1,479",hashed_clip_id,Historical S-R event sidecar,Compare stimulus response and Session grouping
+Annotation,old,C:\Users\HRH\Desktop\实验\研究项目\dolos_win\cdom_iiu_pavf_v1\external_text_knowledge_transfer_v1\v5\results\event_teacher_sidecar_v1\teacher_visible_only.jsonl,"1,479",hashed_clip_id,Historical teacher-visible S-R data,Historical S-R reference

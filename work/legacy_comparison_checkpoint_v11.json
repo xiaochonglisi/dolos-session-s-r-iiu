@@ -1,0 +1,78 @@
+{
+  "stage": "compare_v10_with_legacy_assets_v11",
+  "created_at": "2026-12-22T18:28:39+08:00",
+  "mode": "difference_audit_only_no_corrections",
+  "shared_formal_clips": 1479,
+  "legacy_private_sessions": 613,
+  "legacy_topic_sessions": 459,
+  "v10_sessions_represented_by_formal_clips": 357,
+  "legacy_session_change_types": {
+    "one_v10_claim_session": 607,
+    "legacy_session_split_across_v10_claim_sessions": 5,
+    "all_clips_unmapped_in_v10": 1
+  },
+  "v10_merge_types": {
+    "one_legacy_session": 272,
+    "v10_merges_multiple_legacy_sessions": 85
+  },
+  "clip_difference_rows": 670,
+  "clip_difference_types": {
+    "v10_merges_legacy_sessions": 647,
+    "legacy_split_and_v10_merge": 3,
+    "legacy_session_split": 17,
+    "clip_unmapped_in_v10": 3
+  },
+  "topic_difference_rows": 459,
+  "topic_structure_changes": {
+    "legacy_topic_maps_one_v10_session": 432,
+    "legacy_topic_split_across_v10_sessions": 26,
+    "legacy_topic_unmapped_in_v10": 1
+  },
+  "topic_boundary_changes": {
+    "new_ends_later": 249,
+    "new_starts_earlier+new_ends_later": 170,
+    "boundary_not_comparable": 27,
+    "new_starts_later+new_ends_later": 11,
+    "new_starts_earlier": 2
+  },
+  "topic_text_changes": {
+    "v10_adds_substantial_context": 387,
+    "text_substantially_overlaps": 11,
+    "not_compared": 27,
+    "partial_legacy_text_coverage": 25,
+    "legacy_text_missing": 1,
+    "substantial_legacy_text_not_found_in_v10": 8
+  },
+  "speaker_difference_rows": 3547,
+  "speaker_difference_types": {
+    "legacy_protagonist_v10_not_individually_confirmed": 2241,
+    "legacy_other_v10_assigns_protagonist": 1159,
+    "legacy_protagonist_v10_assigns_different_speaker": 147
+  },
+  "iiu_session_change_types": {
+    "stable_one_to_one": 260,
+    "v10_merges_multiple_iiu_sessions": 172,
+    "iiu_session_split_across_v10_sessions": 26,
+    "iiu_session_unmapped": 1
+  },
+  "iiu_units_requiring_session_relation_review": 1063,
+  "iiu_question_comparison": {
+    "strong_text_agreement": 202,
+    "question_text_or_relation_differs": 237,
+    "partial_text_agreement_review": 70,
+    "no_v10_nearest_question": 8,
+    "clip_unmapped_in_v10": 1
+  },
+  "iiu_question_difference_rows": 316,
+  "sr_difference_rows": 1194,
+  "sr_difference_reasons": {
+    "v10_question_available_but_sr_stimulus_missing": 1087,
+    "v10_merges_legacy_sr_sessions": 638,
+    "legacy_sr_session_split": 18,
+    "hash_not_bridged_to_original_clip": 10,
+    "clip_unmapped_in_v10": 3
+  },
+  "pecl_rows_with_changed_legacy_iiu_session_grouping": 640,
+  "truth_lie_labels_used_for_matching": false,
+  "legacy_files_modified": false
+}

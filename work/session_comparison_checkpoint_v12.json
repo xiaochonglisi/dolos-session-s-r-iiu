@@ -1,0 +1,106 @@
+{
+  "task": "A_session_comparison_v12",
+  "created_at": "2026-12-23T12:14:54+08:00",
+  "truth_lie_used_for_matching_or_judgment": false,
+  "source_files_modified": false,
+  "v10_anchor_rows": 1678,
+  "v10_unique_clip_ids": 1677,
+  "legacy_formal_clips": 1479,
+  "legacy_private_sessions": 613,
+  "legacy_topic_sessions": 459,
+  "v10_sessions": 379,
+  "v10_mapped_anchors": 1579,
+  "v10_unmapped_anchors": 99,
+  "formal_clips_mapped": 1477,
+  "formal_clips_unmapped": 3,
+  "extra_v10_anchors_outside_formal_1479": 198,
+  "private_structure": {
+    "maps_to_one_v10_session": 265,
+    "old_merged_in_v10": 342,
+    "partial_canonical_coexistence": 2,
+    "old_split_and_v10_merge": 3,
+    "unmapped": 1
+  },
+  "private_classification": {
+    "organization_difference_only": 606,
+    "organization_difference_partial_canonical": 2,
+    "confirmed_v10_boundary_error": 2,
+    "unresolved": 1,
+    "unresolved_split": 2
+  },
+  "v10_structure_vs_private": {
+    "one_legacy_session": 272,
+    "v10_merges_multiple_legacy_sessions": 85,
+    "no_legacy_formal_clip": 22
+  },
+  "topic_structure": {
+    "maps_to_one_v10_session": 432,
+    "old_split_in_v10": 24,
+    "partial_canonical_coexistence": 2,
+    "unmapped": 1
+  },
+  "topic_boundary": {
+    "new_ends_later": 208,
+    "new_starts_earlier+new_ends_earlier": 18,
+    "new_starts_earlier+new_ends_later": 182,
+    "new_ends_earlier": 34,
+    "new_starts_later+new_ends_later": 13,
+    "new_starts_later+new_ends_earlier": 1,
+    "new_starts_earlier": 2,
+    "boundary_not_comparable": 1
+  },
+  "topic_text": {
+    "v10_adds_substantial_context": 400,
+    "text_substantially_overlaps": 22,
+    "partial_legacy_text_coverage": 27,
+    "legacy_text_missing": 1,
+    "not_compared": 1,
+    "substantial_legacy_text_not_found_in_v10": 8
+  },
+  "topic_classification": {
+    "organization_difference_boundary_expansion": 346,
+    "organization_difference_only": 55,
+    "unresolved_split": 22,
+    "unresolved": 26,
+    "confirmed_v10_boundary_error": 2,
+    "organization_difference_partial_canonical": 2,
+    "confirmed_alignment_or_timeline_mismatch": 6
+  },
+  "clip_judgment": {
+    "stable_or_merge_organization": 1321,
+    "speaker_or_round_scope_difference": 66,
+    "unresolved": 253,
+    "confirmed_v10_boundary_error": 2,
+    "legacy_session_split_needs_review": 14,
+    "partial_canonical_coexistence": 22
+  },
+  "clip_judgment_formal": {
+    "stable_or_merge_organization": 1321,
+    "speaker_or_round_scope_difference": 66,
+    "unresolved": 55,
+    "confirmed_v10_boundary_error": 2,
+    "legacy_session_split_needs_review": 14,
+    "partial_canonical_coexistence": 22
+  },
+  "topic_enrichment": {
+    "topics_with_v10_questions": 457,
+    "topics_with_v10_claim_owner_answers": 457,
+    "topics_with_v10_other_speakers": 458,
+    "topics_v10_starts_earlier": 202
+  },
+  "speaker_difference_types_from_v11": {
+    "legacy_protagonist_v10_not_individually_confirmed": 2241,
+    "legacy_other_v10_assigns_protagonist": 1159,
+    "legacy_protagonist_v10_assigns_different_speaker": 147
+  },
+  "review_list_counts": {
+    "confirmed": 12,
+    "organization": 2420,
+    "unresolved": 318
+  },
+  "notes": [
+    "Session merge or longer v10 boundaries are not counted as errors by themselves.",
+    "nearest_prior_question is not used as session gold.",
+    "Confirmed labels require clip text, time, or turn evidence."
+  ]
+}

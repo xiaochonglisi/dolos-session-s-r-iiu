@@ -1,0 +1,26 @@
+{
+  "stage": "independent_semantic_sessions_v4_semantic_boundaries",
+  "created_at": "2026-12-21T19:35:27+08:00",
+  "generation_used_old_session_annotations": false,
+  "sessions": 610,
+  "turns": 40628,
+  "clips": 1678,
+  "final_session_confidence": {
+    "high": 106,
+    "low": 296,
+    "medium": 179,
+    "unresolved": 29
+  },
+  "semantic_confidence": {
+    "high": 233,
+    "low_temporal_only": 258,
+    "medium": 52,
+    "unresolved_no_clip_text": 67
+  },
+  "issues": {
+    "semantic_assignment_not_confirmed": 325,
+    "heuristic_boundary": 240,
+    "no_timed_transcript": 29
+  },
+  "warning": "High/medium rows are suitable for focused audit; low/unresolved rows remain candidates and are not final truth."
+}

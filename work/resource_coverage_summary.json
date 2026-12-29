@@ -1,0 +1,16 @@
+{
+  "mapped_videos": 75,
+  "mapped_samples": 1678,
+  "unique_episode_codes": 65,
+  "subsaga_episode_pages": 47,
+  "ass_downloaded": 47,
+  "srt_downloaded": 47,
+  "wilty_wiki_available": 0,
+  "samples_with_subsaga_ass": 1231,
+  "videos_with_subsaga_ass": 52,
+  "samples_with_wilty_wiki": 0,
+  "videos_with_wilty_wiki": 0,
+  "subsaga_ass_sample_coverage": 0.733611442193087,
+  "subsaga_ass_video_coverage": 0.6933333333333334,
+  "wilty_wiki_sample_coverage": 0.0
+}

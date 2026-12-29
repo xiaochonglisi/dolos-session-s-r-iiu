@@ -1,0 +1,7 @@
+source,resource_type,episodes_covered,episodes_total,dolos_samples_covered,dolos_samples_total,sample_coverage_percent,timestamps,speaker_information,main_contents,main_limitation
+DOLOS base mapping,dataset map,65,65,1678,1678,100.00,no,guest combinations only,"YouTube IDs; episode codes; guest combinations; sample counts",does not contain programme transcripts
+Subsaga,timed subtitles,47,65,1231,1678,73.36,yes,no explicit actor,"24549 subtitle events; ASS styles; colors; 47 ASS and 47 SRT",18 episodes absent and colors do not prove speaker identity
+Forever Dreaming,full transcript text,63,65,1607,1678,95.77,no,partial explicit cues,"42700 rows; 115 speaker cues; 25 speaker-action cues; 997 stage directions",41563 rows unattributed and 04x01/04x02 absent
+WILTY Wiki overview,programme structure,65,65,1678,1678,100.00,no,named programme items,"630 round items; 597 named items; 279 guest/team rows; revision metadata",not a full dialogue transcript
+YouTube oEmbed audit,availability metadata,65,65,1678,1678,100.00,not applicable,not applicable,75 of 75 video IDs returned metadata,playback and regional restrictions not verified
+DecepBench,method reference,0,65,0,1678,0.00,no public data,no public data,"paper reports Whisper transcription and validation",no public transcript corpus found

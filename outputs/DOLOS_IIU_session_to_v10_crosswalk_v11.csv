@@ -1,0 +1,460 @@
+﻿legacy_iiu_session_id,clip_count,v10_claim_session_ids,v10_session_count,unmapped_clip_count,change_type,assistant_action
+D001_David_Mitchell_truth_T1,2,CLAIM_SESS_0259,1,0,stable_one_to_one,none
+D001_Dom_Joly_lie_T1,2,CLAIM_SESS_0257,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D001_Dom_Joly_lie_T2,1,CLAIM_SESS_0260,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D001_Dom_Joly_truth_T1,2,CLAIM_SESS_0253,1,0,stable_one_to_one,none
+D001_Duncan_Bannatyne_truth_T1,3,CLAIM_SESS_0254,1,0,stable_one_to_one,none
+D001_Frankie_Boyle_lie_T1,1,CLAIM_SESS_0258,1,0,stable_one_to_one,none
+D001_Frankie_Boyle_truth_T1,1,CLAIM_SESS_0260,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D001_Lee_Mack_lie_T1,2,CLAIM_SESS_0256;CLAIM_SESS_0257,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D001_Natalie_Cassidy_lie_T1,3,CLAIM_SESS_0255,1,0,stable_one_to_one,none
+D002_Dominic_Wood_lie_T1,2,CLAIM_SESS_0323,1,0,stable_one_to_one,none
+D002_Dominic_Wood_lie_T2,2,CLAIM_SESS_0324,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D002_Fay_Ripley_truth_T1,4,CLAIM_SESS_0325,1,0,stable_one_to_one,none
+D002_John_Barrowman_truth_T1,1,CLAIM_SESS_0322,1,0,stable_one_to_one,none
+D002_John_Barrowman_truth_T2,3,CLAIM_SESS_0324,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D002_Lee_Mack_lie_T1,2,CLAIM_SESS_0324,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D002_Lee_Mack_lie_T2,2,CLAIM_SESS_0326,1,0,stable_one_to_one,none
+D002_Patrick_McGuinness_lie_T1,1,CLAIM_SESS_0324,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D002_Patrick_McGuinness_lie_T2,2,CLAIM_SESS_0327,1,0,stable_one_to_one,none
+D003_Dara_Briain_lie_T1,3,CLAIM_SESS_0358,1,0,stable_one_to_one,none
+D003_David_Mitchell_lie_T1,2,CLAIM_SESS_0356,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D003_David_Mitchell_truth_T1,5,CLAIM_SESS_0353,1,0,stable_one_to_one,none
+D003_Eamonn_Holmes_lie_T1,3,CLAIM_SESS_0357,1,0,stable_one_to_one,none
+D003_Eamonn_Holmes_lie_T2,1,CLAIM_SESS_0359,1,0,stable_one_to_one,none
+D003_Eamonn_Holmes_truth_T1,1,CLAIM_SESS_0356,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D003_Jimmy_Carr_lie_T1,4,CLAIM_SESS_0354,1,0,stable_one_to_one,none
+D003_Jimmy_Carr_lie_T2,1,CLAIM_SESS_0355,1,0,stable_one_to_one,none
+D003_Ulrika_Jonsson_truth_T1,1,CLAIM_SESS_0352,1,0,stable_one_to_one,none
+D004_David_Mitchell_lie_T1,2,CLAIM_SESS_0331,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D004_David_Mitchell_lie_T2,6,CLAIM_SESS_0334,1,0,stable_one_to_one,none
+D004_Jason_Manford_lie_T1,1,CLAIM_SESS_0329,1,0,stable_one_to_one,none
+D004_Jason_Manford_lie_T2,4,CLAIM_SESS_0331,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D004_Lee_Mack_truth_T1,2,CLAIM_SESS_0330,1,0,stable_one_to_one,none
+D004_Lee_Mack_truth_T2,1,CLAIM_SESS_0332,1,0,stable_one_to_one,none
+D004_Leslie_Ash_lie_T1,1,CLAIM_SESS_0335,1,0,stable_one_to_one,none
+D004_Leslie_Ash_truth_T1,5,CLAIM_SESS_0333,1,0,stable_one_to_one,none
+D004_Myleene_Klass_truth_T1,3,CLAIM_SESS_0331,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D004_Neil_Morrissey_lie_T1,2,CLAIM_SESS_0328,1,0,stable_one_to_one,none
+D005_David_Mitchell_lie_T1,1,CLAIM_SESS_0311,1,0,stable_one_to_one,none
+D005_David_Mitchell_truth_T1,4,CLAIM_SESS_0303,1,0,stable_one_to_one,none
+D005_Lee_Mack_lie_T1,1,CLAIM_SESS_0307,1,0,stable_one_to_one,none
+D005_Lee_Mack_truth_T1,2,CLAIM_SESS_0310,1,0,stable_one_to_one,none
+D005_Len_Goodman_truth_T1,4,CLAIM_SESS_0302,1,0,stable_one_to_one,none
+D005_Len_Goodman_truth_T2,2,CLAIM_SESS_0308;CLAIM_SESS_0312,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D005_Russell_Howard_lie_T1,4,CLAIM_SESS_0304;CLAIM_SESS_0306,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D005_Vic_Reeves_lie_T1,1,CLAIM_SESS_0305,1,0,stable_one_to_one,none
+D005_Vic_Reeves_lie_T2,1,CLAIM_SESS_0313,1,0,stable_one_to_one,none
+D005_Wendy_Richard_truth_T1,1,CLAIM_SESS_0306,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D005_Wendy_Richard_truth_T2,1,CLAIM_SESS_0309,1,0,stable_one_to_one,none
+D006_Claudia_Winkleman_truth_T1,3,CLAIM_SESS_0162,1,0,stable_one_to_one,none
+D006_Dave_Spikey_lie_T1,1,CLAIM_SESS_0158,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D006_Dave_Spikey_lie_T2,1,CLAIM_SESS_0161,1,0,stable_one_to_one,none
+D006_Harry_Enfield_lie_T1,1,CLAIM_SESS_0157,1,0,stable_one_to_one,none
+D006_Harry_Enfield_lie_T2,1,CLAIM_SESS_0160,1,0,stable_one_to_one,none
+D006_Harry_Enfield_truth_T1,2,CLAIM_SESS_0159,1,0,stable_one_to_one,none
+D006_Lee_Mack_truth_T1,1,CLAIM_SESS_0158,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D006_Tara_Palmer_Tomkinson_lie_T1,3,CLAIM_SESS_0158,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D006_Tara_Palmer_Tomkinson_truth_T1,5,CLAIM_SESS_0156,1,0,stable_one_to_one,none
+D007_David_Mitchell_truth_T1,3,CLAIM_SESS_0077,1,0,stable_one_to_one,none
+D007_Gabby_Logan_truth_T1,2,CLAIM_SESS_0072,1,0,stable_one_to_one,none
+D007_Gabby_Logan_truth_T2,3,CLAIM_SESS_0076,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D007_Krishnan_Guru_Murthy_truth_T1,1,CLAIM_SESS_0078,1,0,stable_one_to_one,none
+D007_Lee_Mack_lie_T1,3,CLAIM_SESS_0076,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D007_Rob_Brydon_lie_T1,3,CLAIM_SESS_0073,1,0,stable_one_to_one,none
+D007_Rob_Brydon_truth_T1,1,CLAIM_SESS_0079,1,0,stable_one_to_one,none
+D007_Robert_Webb_lie_T1,3,CLAIM_SESS_0074,1,0,stable_one_to_one,none
+D007_Robert_Webb_lie_T2,5,CLAIM_SESS_0076;CLAIM_SESS_0075,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D007_Robert_Webb_truth_T1,2,CLAIM_SESS_0080,1,0,stable_one_to_one,none
+D009_David_Baddiel_lie_T1,2,CLAIM_SESS_0180,1,0,stable_one_to_one,none
+D009_David_Baddiel_truth_T1,5,CLAIM_SESS_0175,1,0,stable_one_to_one,none
+D009_David_Mitchell_lie_T1,2,CLAIM_SESS_0178,1,0,stable_one_to_one,none
+D009_Jimmy_Carr_lie_T1,3,CLAIM_SESS_0174,1,0,stable_one_to_one,none
+D009_Jimmy_Carr_lie_T2,4,CLAIM_SESS_0177,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D009_Lee_Mack_lie_T1,6,CLAIM_SESS_0177,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D009_Lee_Mack_truth_T1,2,CLAIM_SESS_0179,1,0,stable_one_to_one,none
+D009_Maureen_Lipman_lie_T1,4,CLAIM_SESS_0173,1,0,stable_one_to_one,none
+D009_Richard_Wilson_truth_T1,3,CLAIM_SESS_0176;CLAIM_SESS_0177,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D010_Dara_Briain_lie_T1,1,CLAIM_SESS_0270,1,0,stable_one_to_one,none
+D010_Dara_Briain_lie_T2,4,CLAIM_SESS_0271,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D010_David_Mitchell_lie_T1,2,CLAIM_SESS_0271,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D010_David_Mitchell_truth_T1,3,CLAIM_SESS_0272,1,0,stable_one_to_one,none
+D010_Davina_McCall_lie_T1,4,CLAIM_SESS_0269,1,0,stable_one_to_one,none
+D010_Davina_McCall_lie_T2,2,CLAIM_SESS_0273,1,0,stable_one_to_one,none
+D010_Jason_Manford_lie_T1,2,CLAIM_SESS_0274,1,0,stable_one_to_one,none
+D010_Michael_Aspel_truth_T1,4,CLAIM_SESS_0268,1,0,stable_one_to_one,none
+D010_Michael_Aspel_truth_T2,2,CLAIM_SESS_0271,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D011_David_Mitchell_lie_T1,3,CLAIM_SESS_0020,1,0,stable_one_to_one,none
+D011_Eamonn_Holmes_lie_T1,1,CLAIM_SESS_0016,1,0,stable_one_to_one,none
+D011_Eamonn_Holmes_truth_T1,2,CLAIM_SESS_0019,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D011_Hugh_Dennis_lie_T1,4,CLAIM_SESS_0018,1,0,stable_one_to_one,none
+D011_Hugh_Dennis_lie_T2,2,CLAIM_SESS_0019,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D011_Hugh_Dennis_lie_T3,3,CLAIM_SESS_0022,1,0,stable_one_to_one,none
+D011_Lee_Mack_lie_T1,3,CLAIM_SESS_0019,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D011_Olivia_Colman_truth_T1,2,CLAIM_SESS_0021,1,0,stable_one_to_one,none
+D011_Peter_Serafinowicz_truth_T1,5,CLAIM_SESS_0017,1,0,stable_one_to_one,none
+D012_Anton_Du_Beke_lie_T1,2,CLAIM_SESS_0186,1,0,stable_one_to_one,none
+D012_Anton_Du_Beke_truth_T1,1,CLAIM_SESS_0192,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D012_Danny_Baker_lie_T1,3,CLAIM_SESS_0192,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D012_Lee_Mack_lie_T1,6,CLAIM_SESS_0189;CLAIM_SESS_0190,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D012_Michael_Buerk_lie_T1,1,CLAIM_SESS_0191,1,0,stable_one_to_one,none
+D012_Michael_Buerk_truth_T1,3,CLAIM_SESS_0188,1,0,stable_one_to_one,none
+D012_Michael_Buerk_truth_T2,2,CLAIM_SESS_0189,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D012_Russell_Howard_lie_T1,3,CLAIM_SESS_0187,1,0,stable_one_to_one,none
+D012_Russell_Howard_lie_T2,2,CLAIM_SESS_0189,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D013_David_Mitchell_lie_T1,2,CLAIM_SESS_0243,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D013_David_Mitchell_truth_T1,1,CLAIM_SESS_0244,1,0,stable_one_to_one,none
+D013_Lee_Mack_lie_T1,3,CLAIM_SESS_0246,1,0,stable_one_to_one,none
+D013_Rhys_Thomas_lie_T1,2,CLAIM_SESS_0241,1,0,stable_one_to_one,none
+D013_Shane_Richie_lie_T1,2,CLAIM_SESS_0243,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D013_Shane_Richie_truth_T1,3,CLAIM_SESS_0240,1,0,stable_one_to_one,none
+D013_Shane_Richie_truth_T2,4,CLAIM_SESS_0247,1,0,stable_one_to_one,none
+D013_Tara_Palmer_Tomkinson_truth_T1,1,CLAIM_SESS_0245,1,0,stable_one_to_one,none
+D013_Vic_Reeves_lie_T1,4,CLAIM_SESS_0242,1,0,stable_one_to_one,none
+D013_Vic_Reeves_truth_T1,2,CLAIM_SESS_0243,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D014_David_Mitchell_truth_T1,3,CLAIM_SESS_0218,1,0,stable_one_to_one,none
+D014_Graeme_Garden_lie_T1,2,CLAIM_SESS_0214,1,0,stable_one_to_one,none
+D014_Graeme_Garden_truth_T1,3,CLAIM_SESS_0216,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D014_Lauren_Laverne_lie_T1,3,CLAIM_SESS_0216,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D014_Lauren_Laverne_truth_T1,1,CLAIM_SESS_0219,1,0,stable_one_to_one,none
+D014_Lee_Mack_lie_T1,4,CLAIM_SESS_0217,1,0,stable_one_to_one,none
+D014_Phil_Daniels_lie_T1,1,CLAIM_SESS_0213,1,0,stable_one_to_one,none
+D014_Phil_Daniels_lie_T2,1,CLAIM_SESS_0220,1,0,stable_one_to_one,none
+D014_Phil_Daniels_truth_T1,3,CLAIM_SESS_0215,1,0,stable_one_to_one,none
+D015_Carol_Voderman_truth_T1,2,CLAIM_SESS_0163,1,0,stable_one_to_one,none
+D015_David_Mitchell_lie_T1,7,CLAIM_SESS_0166;CLAIM_SESS_0167,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D015_Jo_Brand_truth_T1,2,CLAIM_SESS_0166,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D015_Larry_Lamb_lie_T1,2,CLAIM_SESS_0164,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D015_Larry_Lamb_lie_T2,3,CLAIM_SESS_0166,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D015_Larry_Lamb_truth_T1,1,CLAIM_SESS_0164,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D015_Lee_Mack_truth_T1,5,CLAIM_SESS_0168,1,0,stable_one_to_one,none
+D015_Russel_Howard_truth_T1,2,CLAIM_SESS_0165,1,0,stable_one_to_one,none
+D016_David_Mitchell_lie_T1,2,CLAIM_SESS_0282,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D016_David_Mitchell_truth_T1,4,CLAIM_SESS_0284,1,0,stable_one_to_one,none
+D016_Fern_Britton_truth_T1,1,CLAIM_SESS_0285,1,0,stable_one_to_one,none
+D016_Ken_Livingstone_truth_T1,4,CLAIM_SESS_0281,1,0,stable_one_to_one,none
+D016_Lee_Mack_lie_T1,3,CLAIM_SESS_0283,1,0,stable_one_to_one,none
+D016_Reginald_D_Hunter_lie_T1,7,CLAIM_SESS_0279,1,0,stable_one_to_one,none
+D016_Stephen_Mangan_truth_T1,4,CLAIM_SESS_0280,1,0,stable_one_to_one,none
+D016_Stephen_Mangan_truth_T2,1,CLAIM_SESS_0282,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D017_David_Mitchell_lie_T1,3,CLAIM_SESS_0149,1,0,stable_one_to_one,none
+D017_Jimmy_Carr_lie_T1,1,CLAIM_SESS_0146,1,0,stable_one_to_one,none
+D017_Jimmy_Carr_lie_T2,1,CLAIM_SESS_0148,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D017_Lee_Mack_lie_T1,1,CLAIM_SESS_0148,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D017_Marcus_Brigstocke_truth_T1,5,CLAIM_SESS_0147,1,0,stable_one_to_one,none
+D017_Terry_Christian_lie_T1,4,CLAIM_SESS_0150,1,0,stable_one_to_one,none
+D017_Terry_Christian_truth_T1,4,CLAIM_SESS_0148,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D018_Claudia_Winkleman_truth_T1,5,CLAIM_SESS_0059,1,0,stable_one_to_one,none
+D018_Clive_Anderson_lie_T1,3,CLAIM_SESS_0060,1,0,stable_one_to_one,none
+D018_Clive_Anderson_lie_T2,2,CLAIM_SESS_0062,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D018_David_Mitchell_lie_T1,3,CLAIM_SESS_0063,1,0,stable_one_to_one,none
+D018_Jason_Manford_truth_T1,1,CLAIM_SESS_0064,1,0,stable_one_to_one,none
+D018_Lee_Mack_truth_T1,2,CLAIM_SESS_0062,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D018_Miranda_Hart_lie_T1,2,CLAIM_SESS_0061,1,0,stable_one_to_one,none
+D018_Miranda_Hart_lie_T2,5,CLAIM_SESS_0062,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D019_Christine_Bleakley_lie_T1,2,CLAIM_SESS_0230,1,0,stable_one_to_one,none
+D019_Christine_Bleakley_truth_T1,2,CLAIM_SESS_0235,1,0,stable_one_to_one,none
+D019_David_Mitchell_lie_T1,3,CLAIM_SESS_0233,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D019_Frankie_Boyle_lie_T1,4,CLAIM_SESS_0232,1,0,stable_one_to_one,none
+D019_Jack_Whitehall_truth_T1,4,CLAIM_SESS_0231,1,0,stable_one_to_one,none
+D019_Kelvin_MacKenzie_lie_T1,1,CLAIM_SESS_0233,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D019_Lee_Mack_lie_T1,5,CLAIM_SESS_0234,1,0,stable_one_to_one,none
+D020_Davina_McCall_truth_T1,3,CLAIM_SESS_0182,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D020_Janet_Street_Porter_truth_T1,1,CLAIM_SESS_0181,1,0,stable_one_to_one,none
+D020_Janet_Street_Porter_truth_T2,1,CLAIM_SESS_0184,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D020_Lee_Mack_lie_T1,1,CLAIM_SESS_0184,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D020_Lee_Mack_lie_T2,3,CLAIM_SESS_0185,1,0,stable_one_to_one,none
+D020_Omid_Djalili_lie_T1,5,CLAIM_SESS_0182;CLAIM_SESS_0183,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D020_Omid_Djalili_lie_T2,2,CLAIM_SESS_0184,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D021_Danny_Wallace_lie_T1,4,CLAIM_SESS_0108,1,0,stable_one_to_one,none
+D021_David_Mitchell_lie_T1,3,CLAIM_SESS_0109;CLAIM_SESS_0111,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D021_David_Mitchell_truth_T1,3,CLAIM_SESS_0111,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D021_Gabby_Logan_lie_T1,3,CLAIM_SESS_0112,1,0,stable_one_to_one,none
+D021_Gabby_Logan_truth_T1,3,CLAIM_SESS_0107,1,0,stable_one_to_one,none
+D021_Lee_Mack_lie_T1,5,CLAIM_SESS_0110,1,0,stable_one_to_one,none
+D021_Ronni_Ancona_lie_T1,2,CLAIM_SESS_0109,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D021_Sir_Chris_Hoy_lie_T1,1,CLAIM_SESS_0106,1,0,stable_one_to_one,none
+D022_Charlie_Brooker_lie_T1,5,CLAIM_SESS_0009,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D022_Charlie_Brooker_truth_T1,3,CLAIM_SESS_0008,1,0,stable_one_to_one,none
+D022_David_Mitchell_lie_T1,3,CLAIM_SESS_0010,1,0,stable_one_to_one,none
+D022_Lee_Mack_lie_T1,3,CLAIM_SESS_0009,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D022_Lee_Mack_truth_T1,1,CLAIM_SESS_0011,1,0,stable_one_to_one,none
+D022_Michael_Ball_truth_T1,4,PARTIAL_CLAIM_SESS_0001;CLAIM_SESS_0005,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D022_Michael_Ball_truth_T2,3,CLAIM_SESS_0009,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D022_Reece_Shearsmith_lie_T1,5,CLAIM_SESS_0007,1,0,stable_one_to_one,none
+D022_Trinny_Woodall_lie_T1,3,CLAIM_SESS_0006,1,0,stable_one_to_one,none
+D023_Fern_Britton_truth_T1,4,CLAIM_SESS_0024,1,0,stable_one_to_one,none
+D023_Sanjeev_Bhaskar_OBE_truth_T1,5,CLAIM_SESS_0023,1,0,stable_one_to_one,none
+D024_David_Mitchell_lie_T1,4,CLAIM_SESS_0143,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D024_Fern_Britton_lie_T1,3,CLAIM_SESS_0143,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D024_Martin_Clunes_lie_T1,7,CLAIM_SESS_0142,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D024_Richard_E_Grant_truth_T1,3,CLAIM_SESS_0143;CLAIM_SESS_0142,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D025_David_Mitchell_lie_T1,3,,0,3,iiu_session_unmapped,review IIU session_id and within-session relations
+D025_David_Mitchell_lie_T2,5,CLAIM_SESS_0049,1,0,stable_one_to_one,none
+D025_Lee_Mack_truth_T1,3,CLAIM_SESS_0048,1,0,stable_one_to_one,none
+D026_David_Mitchell_lie_T1,1,CLAIM_SESS_0239,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D026_Jack_Dee_truth_T1,8,CLAIM_SESS_0237,1,0,stable_one_to_one,none
+D026_Jason_Manford_lie_T1,4,CLAIM_SESS_0239,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D026_Jason_Manford_truth_T1,3,CLAIM_SESS_0238,1,0,stable_one_to_one,none
+D026_Ruth_Jones_lie_T1,1,CLAIM_SESS_0236,1,0,stable_one_to_one,none
+D026_Ruth_Jones_truth_T1,1,CLAIM_SESS_0239,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D027_David_Mitchell_lie_T1,4,PARTIAL_CLAIM_SESS_0002,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D027_Lee_Mack_lie_T1,1,CLAIM_SESS_0035,1,0,stable_one_to_one,none
+D027_Peter_Serafinowicz_lie_T1,1,CLAIM_SESS_0036,1,0,stable_one_to_one,none
+D027_Rob_Brydon_truth_T1,4,CLAIM_SESS_0037,1,0,stable_one_to_one,none
+D027_Ruth_Jones_truth_T1,6,PARTIAL_CLAIM_SESS_0002,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D028_Keeley_Hawes_truth_T1,4,CLAIM_SESS_0315,1,0,stable_one_to_one,none
+D028_Kevin_Bridges_truth_T1,7,CLAIM_SESS_0316,1,0,stable_one_to_one,none
+D028_Stephen_Mangan_lie_T1,6,CLAIM_SESS_0314,1,0,stable_one_to_one,none
+D029_Brian_Cox_lie_T1,1,CLAIM_SESS_0299,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D029_Brian_Cox_truth_T1,3,CLAIM_SESS_0299,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D029_David_truth_T1,4,CLAIM_SESS_0300,1,0,stable_one_to_one,none
+D029_Kevin_Bridges_lie_T1,3,CLAIM_SESS_0299,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D029_Lee_lie_T1,5,CLAIM_SESS_0299,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D029_Lee_lie_T2,1,CLAIM_SESS_0301,1,0,stable_one_to_one,none
+D031_David_truth_T1,1,CLAIM_SESS_0041,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D031_Julian_Clary_lie_T1,4,CLAIM_SESS_0038,1,0,stable_one_to_one,none
+D031_Ronnie_Corbert_lie_T1,2,CLAIM_SESS_0041,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D031_Ronnie_Corbert_truth_T1,5,CLAIM_SESS_0039,1,0,stable_one_to_one,none
+D031_Sarah_Millican_lie_T1,1,CLAIM_SESS_0041,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D031_Sarah_Millican_truth_T1,2,CLAIM_SESS_0040,1,0,stable_one_to_one,none
+D032_David_lie_T1,7,CLAIM_SESS_0096,1,0,stable_one_to_one,none
+D032_David_truth_T1,3,PARTIAL_CLAIM_SESS_0003,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D032_Ronnie_Corbert_lie_T1,5,PARTIAL_CLAIM_SESS_0003,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D032_Ronnie_Corbert_lie_T2,3,CLAIM_SESS_0097,1,0,stable_one_to_one,none
+D032_Sarah_Millican_lie_T1,2,PARTIAL_CLAIM_SESS_0003,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D033_Hugh_Fearnley_Whittingstall_lie_T1,3,CLAIM_SESS_0261,1,0,stable_one_to_one,none
+D033_Miranda_Hart_lie_T1,2,CLAIM_SESS_0262,1,0,stable_one_to_one,none
+D033_Rhod_Gilbert_truth_T1,6,CLAIM_SESS_0263,1,0,stable_one_to_one,none
+D034_David_lie_T1,2,CLAIM_SESS_0228,1,0,stable_one_to_one,none
+D034_Hugh_Fearnley_Whittingstall_lie_T1,4,CLAIM_SESS_0227,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D034_Lee_lie_T1,5,CLAIM_SESS_0227,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D034_Lee_truth_T1,3,CLAIM_SESS_0229,1,0,stable_one_to_one,none
+D034_Rufus_Hound_lie_T1,1,CLAIM_SESS_0227,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D034_Rufus_Hound_truth_T1,2,CLAIM_SESS_0227,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D035_Bernard_Cribbins_lie_T1,4,CLAIM_SESS_0278,1,0,stable_one_to_one,none
+D035_Deborah_Meaden_lie_T1,4,CLAIM_SESS_0276,1,0,stable_one_to_one,none
+D035_Mark_Watson_truth_T1,7,CLAIM_SESS_0277,1,0,stable_one_to_one,none
+D035_Patrick_Kielty_truth_T1,4,PARTIAL_CLAIM_SESS_0005;CLAIM_SESS_0275,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D036_David_truth_T1,4,CLAIM_SESS_0145,1,0,stable_one_to_one,none
+D036_Deborah_Meaden_lie_T1,4,CLAIM_SESS_0144,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D036_Lee_lie_T1,5,CLAIM_SESS_0144,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D036_Mark_Watson_truth_T1,2,CLAIM_SESS_0144,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D037_Chris_Addison_lie_T1,1,CLAIM_SESS_0294,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D037_Joanna_Page_truth_T1,7,CLAIM_SESS_0292,1,0,stable_one_to_one,none
+D037_John_Bishop_truth_T1,6,CLAIM_SESS_0293,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D037_Lee_lie_T1,1,CLAIM_SESS_0294,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D037_Patsy_Palmer_lie_T1,6,CLAIM_SESS_0291,1,0,stable_one_to_one,none
+D037_Patsy_Palmer_truth_T1,1,CLAIM_SESS_0293,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D038_Chris_Addison_lie_T1,1,CLAIM_SESS_0139,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D038_David_truth_T1,1,CLAIM_SESS_0140,1,0,stable_one_to_one,none
+D038_Lee_lie_T1,1,PARTIAL_CLAIM_SESS_0004,1,0,stable_one_to_one,none
+D038_Lee_lie_T2,4,CLAIM_SESS_0141,1,0,stable_one_to_one,none
+D038_Patsy_Palmer_truth_T1,2,CLAIM_SESS_0139,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D041_David_lie_T1,2,CLAIM_SESS_0320,1,0,stable_one_to_one,none
+D041_Jack_Whitehall_truth_T1,2,CLAIM_SESS_0318,1,0,stable_one_to_one,none
+D041_Lee_lie_T1,4,CLAIM_SESS_0319,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D041_Miranda_Hart_truth_T1,3,CLAIM_SESS_0319,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D041_Nick_Hewer_lie_T1,4,CLAIM_SESS_0317,1,0,stable_one_to_one,none
+D041_Nick_Hewer_lie_T2,4,CLAIM_SESS_0319,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D041_Rob_Brydon_lie_T1,1,CLAIM_SESS_0321,1,0,stable_one_to_one,none
+D042_David_truth_T1,4,CLAIM_SESS_0197,1,0,stable_one_to_one,none
+D042_Katy_Wix_lie_T1,3,CLAIM_SESS_0196,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D042_Kevin_Bridges_lie_T1,3,CLAIM_SESS_0194,1,0,stable_one_to_one,none
+D042_Kevin_Bridges_truth_T1,3,CLAIM_SESS_0196,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D042_Lee_lie_T1,4,CLAIM_SESS_0196,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D042_Lee_lie_T2,4,CLAIM_SESS_0198,1,0,stable_one_to_one,none
+D042_Robert_Webb_truth_T1,8,CLAIM_SESS_0195,1,0,stable_one_to_one,none
+D042_Sir_Terry_Wogan_lie_T1,5,CLAIM_SESS_0199,1,0,stable_one_to_one,none
+D042_Sir_Terry_Wogan_truth_T1,3,CLAIM_SESS_0193,1,0,stable_one_to_one,none
+D043_David_Mitchell_lie_T1,3,CLAIM_SESS_0362,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D043_David_O_Doherty_lie_T1,6,CLAIM_SESS_0361,1,0,stable_one_to_one,none
+D043_David_O_Doherty_truth_T1,5,CLAIM_SESS_0362,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D043_Katherine_lie_T1,3,CLAIM_SESS_0362,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D043_Katherine_truth_T1,3,CLAIM_SESS_0360,1,0,stable_one_to_one,none
+D043_Lee_lie_T1,1,CLAIM_SESS_0364,1,0,stable_one_to_one,none
+D043_Louis_lie_T1,2,CLAIM_SESS_0363,1,0,stable_one_to_one,none
+D044_Charlie_truth_T1,3,CLAIM_SESS_0066,1,0,stable_one_to_one,none
+D044_Charlie_truth_T2,7,CLAIM_SESS_0068,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D044_David_truth_T1,3,CLAIM_SESS_0070,1,0,stable_one_to_one,none
+D044_Greg_lie_T1,4,CLAIM_SESS_0065,1,0,stable_one_to_one,none
+D044_Greg_truth_T1,2,CLAIM_SESS_0071,1,0,stable_one_to_one,none
+D044_Lee_lie_T1,6,CLAIM_SESS_0069;CLAIM_SESS_0068,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D044_Nigel_truth_T1,1,CLAIM_SESS_0067,1,0,stable_one_to_one,none
+D044_Nina_lie_T1,4,CLAIM_SESS_0068,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D045_Bill_truth_T1,5,CLAIM_SESS_0120,1,0,stable_one_to_one,none
+D045_Frank_lie_T1,8,CLAIM_SESS_0119,1,0,stable_one_to_one,none
+D045_John_lie_T1,4,CLAIM_SESS_0121,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D045_Lee_lie_T1,7,CLAIM_SESS_0121,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D045_Sarah_truth_T1,1,CLAIM_SESS_0118,1,0,stable_one_to_one,none
+D045_Sarah_truth_T2,1,CLAIM_SESS_0121,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D046_Chris_lie_T1,2,CLAIM_SESS_0124,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D046_David_lie_T1,2,CLAIM_SESS_0124,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D046_Lee_truth_T1,6,CLAIM_SESS_0125,1,0,stable_one_to_one,none
+D046_McKinsey_lie_T1,1,CLAIM_SESS_0124,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D046_McKinsey_truth_T1,1,CLAIM_SESS_0123,1,0,stable_one_to_one,none
+D046_McKinsey_truth_T2,2,CLAIM_SESS_0124,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D046_Rod_lie_T1,2,CLAIM_SESS_0122,1,0,stable_one_to_one,none
+D046_Rod_truth_T1,2,CLAIM_SESS_0127,1,0,stable_one_to_one,none
+D046_Victoria_lie_T1,1,CLAIM_SESS_0126,1,0,stable_one_to_one,none
+D047_Barry_lie_T1,8,CLAIM_SESS_0135,1,0,stable_one_to_one,none
+D047_Barry_truth_T1,3,CLAIM_SESS_0136,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D047_Dara_lie_T1,3,CLAIM_SESS_0133,1,0,stable_one_to_one,none
+D047_David_lie_T1,1,CLAIM_SESS_0137,1,0,stable_one_to_one,none
+D047_Lee_lie_T1,5,CLAIM_SESS_0136,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D047_Lee_truth_T1,2,CLAIM_SESS_0138,1,0,stable_one_to_one,none
+D047_Lorraine_truth_T1,2,CLAIM_SESS_0134,1,0,stable_one_to_one,none
+D047_Sue_lie_T1,3,CLAIM_SESS_0136,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D048_Alex_truth_T1,7,CLAIM_SESS_0264,1,0,stable_one_to_one,none
+D048_Chris_lie_T1,1,CLAIM_SESS_0266,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D048_David_lie_T1,5,CLAIM_SESS_0266,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D048_Lee_lie_T1,1,CLAIM_SESS_0267,1,0,stable_one_to_one,none
+D048_Mel_lie_T1,2,CLAIM_SESS_0266,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D048_Mel_truth_T1,2,CLAIM_SESS_0266,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D048_Xander_lie_T1,2,CLAIM_SESS_0265,1,0,stable_one_to_one,none
+D049_David_truth_T1,5,CLAIM_SESS_0340,1,0,stable_one_to_one,none
+D049_Kate_lie_T1,1,CLAIM_SESS_0338,1,0,stable_one_to_one,none
+D049_Kate_lie_T2,3,CLAIM_SESS_0339,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D049_Lee_lie_T1,4,CLAIM_SESS_0339,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D049_Miles_truth_T1,1,CLAIM_SESS_0337,1,0,stable_one_to_one,none
+D049_Miles_truth_T2,4,CLAIM_SESS_0339,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D049_Richard_truth_T1,4,CLAIM_SESS_0336,1,0,stable_one_to_one,none
+D050_Claire_lie_T1,3,CLAIM_SESS_0088,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D050_Dale_lie_T1,6,CLAIM_SESS_0086,1,0,stable_one_to_one,none
+D050_Lee_truth_T1,6,CLAIM_SESS_0088;CLAIM_SESS_0089,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D050_Miranda_lie_T1,6,CLAIM_SESS_0088,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D050_Miranda_truth_T1,4,CLAIM_SESS_0090,1,0,stable_one_to_one,none
+D050_Richard_truth_T1,5,CLAIM_SESS_0087,1,0,stable_one_to_one,none
+D051_David_lie_T1,4,CLAIM_SESS_0210,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D051_David_truth_T1,2,CLAIM_SESS_0212,1,0,stable_one_to_one,none
+D051_Des_truth_T1,3,CLAIM_SESS_0207,1,0,stable_one_to_one,none
+D051_Rod_lie_T1,1,CLAIM_SESS_0208,1,0,stable_one_to_one,none
+D051_Rod_truth_T1,1,CLAIM_SESS_0210,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D051_Sally_lie_T1,3,CLAIM_SESS_0209;CLAIM_SESS_0210,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D051_Sally_lie_T2,1,CLAIM_SESS_0211,1,0,stable_one_to_one,none
+D052_Andy_truth_T1,4,CLAIM_SESS_0043,1,0,stable_one_to_one,none
+D052_Christian_lie_T1,5,CLAIM_SESS_0045,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D052_Christian_truth_T1,1,CLAIM_SESS_0047,1,0,stable_one_to_one,none
+D052_Diane_lie_T1,3,CLAIM_SESS_0044;CLAIM_SESS_0045,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D052_Gabby_truth_T1,2,CLAIM_SESS_0042,1,0,stable_one_to_one,none
+D052_Lee_truth_T1,5,CLAIM_SESS_0046;CLAIM_SESS_0045,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D053_Bob_truth_T1,1,CLAIM_SESS_0252,1,0,stable_one_to_one,none
+D053_David_lie_T1,7,CLAIM_SESS_0251,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D053_Greg_truth_T1,4,CLAIM_SESS_0248,1,0,stable_one_to_one,none
+D053_Greg_truth_T2,5,CLAIM_SESS_0251,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D053_Patsy_lie_T1,2,CLAIM_SESS_0250,1,0,stable_one_to_one,none
+D053_Richard_lie_T1,4,CLAIM_SESS_0251,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D053_Richard_truth_T1,4,CLAIM_SESS_0249,1,0,stable_one_to_one,none
+D054_Bradley_lie_T1,1,CLAIM_SESS_0032,1,0,stable_one_to_one,none
+D054_Bradley_truth_T1,6,CLAIM_SESS_0033,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D054_Josie_lie_T1,2,CLAIM_SESS_0033,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D054_Lee_lie_T1,5,CLAIM_SESS_0033;CLAIM_SESS_0034,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D054_Sarah_truth_T1,2,CLAIM_SESS_0031,1,0,stable_one_to_one,none
+D055_David_lie_T1,9,CLAIM_SESS_0298;CLAIM_SESS_0297,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D055_Emily_truth_T1,5,CLAIM_SESS_0297,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D055_Jack_lie_T1,4,CLAIM_SESS_0297,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D055_Jack_truth_T1,3,CLAIM_SESS_0296,1,0,stable_one_to_one,none
+D055_Jim_lie_T1,3,CLAIM_SESS_0295,1,0,stable_one_to_one,none
+D056_Bob_lie_T1,3,CLAIM_SESS_0348,1,0,stable_one_to_one,none
+D056_Claire_lie_T1,4,CLAIM_SESS_0351,1,0,stable_one_to_one,none
+D056_David_lie_T1,2,CLAIM_SESS_0350,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D056_Jim_lie_T1,2,CLAIM_SESS_0350,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D056_Lee_truth_T1,6,CLAIM_SESS_0350,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D056_Richard_lie_T1,2,CLAIM_SESS_0347,1,0,stable_one_to_one,none
+D056_Xander_lie_T1,6,CLAIM_SESS_0349,1,0,stable_one_to_one,none
+D057_Dara_Briain_lie_T1,4,CLAIM_SESS_0153,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D057_Dara_Briain_truth_T1,3,CLAIM_SESS_0151,1,0,stable_one_to_one,none
+D057_David_Mitchell_lie_T1,6,CLAIM_SESS_0153,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D057_David_Mitchell_truth_T1,7,CLAIM_SESS_0154,1,0,stable_one_to_one,none
+D057_Denise_van_Outen_truth_T1,5,CLAIM_SESS_0152,1,0,stable_one_to_one,none
+D057_Rhod_Gilbert_truth_T1,2,CLAIM_SESS_0155,1,0,stable_one_to_one,none
+D057_Vernon_Kay_truth_T1,5,CLAIM_SESS_0153,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D058_Charles_Dance_truth_T1,6,CLAIM_SESS_0026,1,0,stable_one_to_one,none
+D058_David_Mitchell_lie_T1,4,CLAIM_SESS_0029,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D058_Gok_Wan_truth_T1,4,CLAIM_SESS_0027,1,0,stable_one_to_one,none
+D058_Isy_Suttie_lie_T1,4,CLAIM_SESS_0028,1,0,stable_one_to_one,none
+D058_Isy_Suttie_truth_T1,2,CLAIM_SESS_0029,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D058_Lee_Mack_lie_T1,5,CLAIM_SESS_0029;CLAIM_SESS_0030,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D058_Stephen_Mangan_lie_T1,4,CLAIM_SESS_0025,1,0,stable_one_to_one,none
+D058_Stephen_Mangan_lie_T2,5,CLAIM_SESS_0029,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D059_Jason_Manford_truth_T1,2,CLAIM_SESS_0114,1,0,stable_one_to_one,none
+D059_Joan_Bakewell_lie_T1,5,CLAIM_SESS_0116,1,0,stable_one_to_one,none
+D059_Lee_Mack_lie_T1,2,CLAIM_SESS_0117,1,0,stable_one_to_one,none
+D059_Lee_Mack_truth_T1,4,CLAIM_SESS_0115,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D059_Paul_Hollywood_lie_T1,2,CLAIM_SESS_0115,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D059_Warwick_Davis_lie_T1,4,CLAIM_SESS_0115,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D059_Warwick_Davis_truth_T1,7,CLAIM_SESS_0113,1,0,stable_one_to_one,none
+D060_David_Mitchell_lie_T1,6,CLAIM_SESS_0003,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D060_Dermot_O_Leary_truth_T1,5,CLAIM_SESS_0003;CLAIM_SESS_0002,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D060_Josh_Widdicombe_truth_T1,2,CLAIM_SESS_0001,1,0,stable_one_to_one,none
+D060_Lee_Mack_lie_T1,3,CLAIM_SESS_0004,1,0,stable_one_to_one,none
+D060_Mel_Giedroyc_lie_T1,5,CLAIM_SESS_0003,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D060_Mel_Giedroyc_truth_T1,3,CLAIM_SESS_0002,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D061_Carol_Kirkwood_truth_T1,4,CLAIM_SESS_0342,1,0,stable_one_to_one,none
+D061_Carol_Kirkwood_truth_T2,4,CLAIM_SESS_0344,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D061_David_Mitchell_truth_T1,3,CLAIM_SESS_0345,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D061_David_O_Doherty_lie_T1,9,CLAIM_SESS_0344;CLAIM_SESS_0345;CLAIM_SESS_0346,3,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D061_Lee_Mack_lie_T1,5,CLAIM_SESS_0344,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D061_Richard_Osman_lie_T1,8,CLAIM_SESS_0341,1,0,stable_one_to_one,none
+D061_Susan_Calman_truth_T1,4,CLAIM_SESS_0343,1,0,stable_one_to_one,none
+D062_Bob_Mortimer_truth_T1,8,CLAIM_SESS_0286,1,0,stable_one_to_one,none
+D062_Bob_Mortimer_truth_T2,6,CLAIM_SESS_0288,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D062_David_Harewood_lie_T1,3,CLAIM_SESS_0288,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D062_David_Harewood_truth_T1,1,CLAIM_SESS_0290,1,0,stable_one_to_one,none
+D062_Jon_Richardson_truth_T1,4,CLAIM_SESS_0287,1,0,stable_one_to_one,none
+D062_Lee_Mack_lie_T1,7,CLAIM_SESS_0288,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D062_Sarah_Millican_lie_T1,2,CLAIM_SESS_0289,1,0,stable_one_to_one,none
+D063_David_Mitchell_lie_T1,2,CLAIM_SESS_0014,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D063_Greg_Rutherford_truth_T1,1,CLAIM_SESS_0014,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D063_Henning_Wehn_truth_T1,18,CLAIM_SESS_0013,1,0,stable_one_to_one,none
+D063_Kirsty_Young_lie_T1,3,CLAIM_SESS_0014,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D063_Kirsty_Young_truth_T1,6,CLAIM_SESS_0012,1,0,stable_one_to_one,none
+D063_Lee_Mack_truth_T1,1,CLAIM_SESS_0015,1,0,stable_one_to_one,none
+D064_David_Mitchell_truth_T1,6,CLAIM_SESS_0130,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D064_Fiona_Bruce_lie_T1,3,CLAIM_SESS_0130;CLAIM_SESS_0131,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D064_Lee_Mack_lie_T1,3,CLAIM_SESS_0132,1,0,stable_one_to_one,none
+D064_Micky_Flanagan_lie_T1,3,CLAIM_SESS_0130,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D064_Micky_Flanagan_truth_T1,5,CLAIM_SESS_0128,1,0,stable_one_to_one,none
+D064_Steve_Jones_truth_T1,4,CLAIM_SESS_0129,1,0,stable_one_to_one,none
+D065_Adam_Buxton_lie_T1,5,CLAIM_SESS_0051;CLAIM_SESS_0052,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D065_Bruno_Tonioli_truth_T1,7,CLAIM_SESS_0050,1,0,stable_one_to_one,none
+D065_Bruno_Tonioli_truth_T2,2,CLAIM_SESS_0052,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D065_David_Mitchell_truth_T1,1,CLAIM_SESS_0053,1,0,stable_one_to_one,none
+D065_Kirsty_Wark_lie_T1,2,CLAIM_SESS_0054,1,0,stable_one_to_one,none
+D065_Lee_Mack_lie_T1,1,CLAIM_SESS_0052,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D066_Bob_Mortimer_truth_T1,2,CLAIM_SESS_0103,1,0,stable_one_to_one,none
+D066_Kian_Egan_lie_T1,3,CLAIM_SESS_0104,1,0,stable_one_to_one,none
+D066_Lee_Mack_truth_T1,7,CLAIM_SESS_0105,1,0,stable_one_to_one,none
+D066_Mel_Giedroyc_truth_T1,7,CLAIM_SESS_0102,1,0,stable_one_to_one,none
+D070_David_Mitchell_lie_T1,3,CLAIM_SESS_0172,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D070_Jo_Brand_truth_T1,9,CLAIM_SESS_0169,1,0,stable_one_to_one,none
+D070_Jo_Brand_truth_T2,2,CLAIM_SESS_0172,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D070_Paul_Foot_lie_T1,2,CLAIM_SESS_0172,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D070_Paul_Foot_truth_T1,2,CLAIM_SESS_0170,1,0,stable_one_to_one,none
+D070_Ray_Mears_truth_T1,3,CLAIM_SESS_0171,1,0,stable_one_to_one,none
+D072_Bob_truth_T1,6,CLAIM_SESS_0082,1,0,stable_one_to_one,none
+D072_Catherine_lie_T1,4,CLAIM_SESS_0085,1,0,stable_one_to_one,none
+D072_David_lie_T1,5,CLAIM_SESS_0083,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D072_Gabbie_lie_T1,3,CLAIM_SESS_0081,1,0,stable_one_to_one,none
+D072_Gabbie_lie_T2,3,CLAIM_SESS_0083,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D072_Lee_lie_T1,2,CLAIM_SESS_0084,1,0,stable_one_to_one,none
+D072_Steve_truth_T1,3,CLAIM_SESS_0083,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D073_Alex_truth_T1,5,CLAIM_SESS_0055,1,0,stable_one_to_one,none
+D073_Alex_truth_T2,4,CLAIM_SESS_0057,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D073_Grey_truth_T1,8,CLAIM_SESS_0056,1,0,stable_one_to_one,none
+D073_Jon_lie_T1,5,CLAIM_SESS_0057,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D073_Lee_lie_T1,3,CLAIM_SESS_0057,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D073_Lee_lie_T2,1,CLAIM_SESS_0058,1,0,stable_one_to_one,none
+D075_Bob_lie_T1,2,CLAIM_SESS_0373,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D075_Danny_lie_T1,3,CLAIM_SESS_0370;CLAIM_SESS_0371,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D075_David_truth_T1,1,CLAIM_SESS_0372,1,0,stable_one_to_one,none
+D075_Grey_lie_T1,4,CLAIM_SESS_0373;CLAIM_SESS_0374,2,0,iiu_session_split_across_v10_sessions,review IIU session_id and within-session relations
+D075_Lee_lie_T1,1,CLAIM_SESS_0368,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D075_Square_truth_T1,3,CLAIM_SESS_0371,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D076_Clara_lie_T1,1,CLAIM_SESS_0368,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D076_Clara_truth_T1,1,CLAIM_SESS_0367,1,0,stable_one_to_one,none
+D076_David_lie_T1,2,CLAIM_SESS_0369,1,0,stable_one_to_one,none
+D076_Henning_truth_T1,5,CLAIM_SESS_0365,1,0,stable_one_to_one,none
+D076_Henning_truth_T2,7,CLAIM_SESS_0368,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D076_Lee_lie_T1,3,CLAIM_SESS_0368,1,0,v10_merges_multiple_iiu_sessions,review IIU session_id and within-session relations
+D076_Shawn_truth_T1,2,CLAIM_SESS_0366,1,0,stable_one_to_one,none

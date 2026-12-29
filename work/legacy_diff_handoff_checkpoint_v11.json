@@ -1,0 +1,26 @@
+{
+  "action_rows": 5390,
+  "raw_action_rows": 5414,
+  "duplicate_rows_removed": 24,
+  "priority_counts": {
+    "A": 493,
+    "B": 2660,
+    "C": 2237
+  },
+  "priority_asset_counts": {
+    "A:iiu_question": 246,
+    "A:iiu_session": 27,
+    "A:legacy_session": 6,
+    "A:legacy_topic_session": 36,
+    "A:speaker_turn": 147,
+    "A:sr_event": 31,
+    "B:iiu_question": 70,
+    "B:iiu_session": 172,
+    "B:legacy_topic_session": 31,
+    "B:speaker_turn": 1139,
+    "B:sr_event": 1163,
+    "B:v10_session": 85,
+    "C:speaker_turn": 2237
+  },
+  "no_automatic_corrections": true
+}

@@ -1,0 +1,62 @@
+{
+  "release": "DOLOS_formal_release_v12",
+  "created_at": "2026-12-23T12:17:55+08:00",
+  "source_files_modified": false,
+  "truth_lie_used": false,
+  "iso_treated_as_gold": false,
+  "legacy_treated_as_gold": false,
+  "session_change_counted_as_dialogue_act_error": false,
+  "audit_decisions": 483,
+  "session_rows": 1678,
+  "session_usability": {
+    "usable": 1320,
+    "usable_with_caveat": 217,
+    "blocked": 137,
+    "usable_after_formal_reassignment": 3,
+    "blocked_for_single_session_annotation": 1
+  },
+  "session_reassigned_in_formal_layer": 26,
+  "annotation_rows": 1678,
+  "annotation_usability": {
+    "usable_as_automatic_baseline": 701,
+    "usable_with_caveat": 837,
+    "blocked": 140
+  },
+  "annotation_by_iso_confidence": {
+    "high": {
+      "usable_as_automatic_baseline": 701,
+      "usable_with_caveat": 152,
+      "blocked": 17
+    },
+    "medium": {
+      "usable_with_caveat": 630,
+      "blocked": 20
+    },
+    "low": {
+      "usable_with_caveat": 55,
+      "blocked": 103
+    }
+  },
+  "audit_classification": {
+    "organization_difference_partial_canonical": 23,
+    "unresolved_inverted_clip_time": 7,
+    "unresolved_unmapped": 99,
+    "confirmed_v10_boundary_error": 7,
+    "organization_difference_clip_span": 1,
+    "confirmed_alignment_or_timeline_mismatch": 42,
+    "unresolved": 27,
+    "unresolved_split": 24,
+    "unresolved_stimulus_disagreement": 99,
+    "confirmed_new_segmentation_error": 7,
+    "confirmed_new_annotation_gap": 2,
+    "confirmed_new_stimulus_error": 3,
+    "blocked_by_session_or_timeline": 137,
+    "unresolved_label_conflict": 2,
+    "unresolved_dependence_conflict": 2,
+    "blocked_clip_span": 1
+  },
+  "formal_usable_session_rows": 1540,
+  "formal_blocked_session_rows": 138,
+  "formal_usable_annotation_rows": 1538,
+  "formal_blocked_annotation_rows": 140
+}

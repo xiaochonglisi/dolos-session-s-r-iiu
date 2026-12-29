@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOLOS · WILTY Wiki获取导航</title>
+<style>
+body{font-family:Segoe UI,Microsoft YaHei,sans-serif;margin:0;background:#f4f6f8;color:#17202a}header{position:sticky;top:0;background:#4b2674;color:#fff;padding:15px 22px;z-index:2;box-shadow:0 2px 8px #0003}h1{font-size:21px;margin:0 0 7px}.note{font-size:14px;line-height:1.55}.toolbar{margin-top:9px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}main{padding:18px 22px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:10px}.card{background:#fff;border:1px solid #d8dce3;border-radius:8px;padding:12px}.card.saved{background:#e8f5e9;border-color:#75ad78}.card.missing{background:#fff3e0;border-color:#e3a14b}.code{font-weight:700;font-size:17px}.meta{font-size:12px;color:#5f6b7a;margin:3px 0 8px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:9px}a,button{border:0;border-radius:6px;padding:7px 10px;text-decoration:none;cursor:pointer;font-size:13px}.primary{background:#6f42a1;color:white}.secondary{background:#e6ddf0;color:#4b2674}.reset{background:#fff;color:#8b1a1a}select{width:100%;padding:7px;border:1px solid #b8c2cc;border-radius:5px}.confirmed{display:inline-block;background:#d7f0ff;color:#075985;padding:2px 6px;border-radius:10px;font-size:11px;margin-left:6px}
+</style>
+</head>
+<body><header><h1>DOLOS · WILTY Wiki获取导航</h1><div class="note"><a style="color:#fff" target="_blank" href="https://wilty.fandom.com/wiki/Would_I_Lie_To_You%3F_Wiki">打开Wiki快捷合集</a>。每集有两种入口：节目条目页保存为 <b>03x01_overview.html</b>；Transcript若存在，保存为 <b>03x01_transcript.html</b>。</div><div class="toolbar"><button class="reset" onclick="resetState()">清除状态</button><span id="progress"></span></div></header><main><div id="grid" class="grid"></div></main>
+<script>
+const codes=['01x01','01x02','01x03','01x04','01x05','01x06','02x01','02x02','02x03','02x04','02x05','02x06','02x07','02x08','03x01','03x02','03x03','03x04','03x05','03x06','03x07','03x08','04x01','04x02','04x03','04x04','04x05','04x06','04x07','04x08','04x09','05x01','05x02','05x03','05x04','05x06','05x07','05x08','06x01','06x02','06x03','06x04','06x05','06x06','06x07','06x08','07x01','07x02','07x03','07x04','07x05','07x06','07x07','08x01','08x02','08x03','08x04','08x05','08x06','08x07','08x08','09x02','09x03','10x02','10x07'];
+const state=JSON.parse(localStorage.getItem('dolos_wilty_wiki_state')||'{}');
+function parts(code){return [Number(code.slice(0,2)),Number(code.slice(3,5))]}
+function urls(code){const [s,e]=parts(code),base=`https://wilty.fandom.com/wiki/Series_${s}%2C_Episode_${e}`;return {t:base+'_Transcript',o:base}}
+function update(){const vals=codes.map(c=>state[c]||'pending');const saved=vals.filter(x=>x==='saved').length,missing=vals.filter(x=>x==='missing').length;document.getElementById('progress').textContent=`已保存 ${saved} / 65；不存在或无字幕 ${missing}；待检查 ${65-saved-missing}`}
+function resetState(){if(confirm('确定清除全部状态吗？')){Object.keys(state).forEach(k=>delete state[k]);localStorage.setItem('dolos_wilty_wiki_state','{}');render()}}
+function render(){const g=document.getElementById('grid');g.innerHTML='';codes.forEach(code=>{const u=urls(code),st=state[code]||'pending',card=document.createElement('div');card.className='card '+(st==='saved'?'saved':st==='missing'?'missing':'');card.innerHTML=`<div class="code">${code}</div><div class="meta">条目页：<code>${code}_overview.html</code><br>逐轮稿：<code>${code}_transcript.html</code></div><div class="actions"><a class="primary" target="_blank" rel="noopener" href="${u.o}">打开节目条目页</a><a class="secondary" target="_blank" rel="noopener" href="${u.t}">打开Transcript页</a></div>`;const sel=document.createElement('select');sel.innerHTML='<option value="pending">待检查</option><option value="saved">已保存可用页面</option><option value="missing">页面不存在</option>';sel.value=st;sel.onchange=()=>{state[code]=sel.value;localStorage.setItem('dolos_wilty_wiki_state',JSON.stringify(state));render()};card.appendChild(sel);g.appendChild(card)});update()}
+render();
+</script></body></html>
+

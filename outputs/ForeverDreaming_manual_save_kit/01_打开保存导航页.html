@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOLOS Forever Dreaming 页面保存导航</title>
+<style>
+body{font-family:Segoe UI,Microsoft YaHei,sans-serif;margin:0;background:#f4f6f8;color:#17202a}
+header{position:sticky;top:0;background:#17365d;color:white;padding:16px 22px;z-index:2;box-shadow:0 2px 8px #0003}
+h1{font-size:21px;margin:0 0 8px}.note{font-size:14px;line-height:1.6}.toolbar{margin-top:10px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button,a.btn{border:0;border-radius:6px;padding:8px 11px;cursor:pointer;text-decoration:none;font-size:13px}.primary{background:#2f75b5;color:#fff}.copy{background:#e2eaf2;color:#17365d}.reset{background:#fff;color:#8b1a1a}
+main{padding:18px 22px}.summary{margin-bottom:12px;font-weight:600}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px}
+.card{background:white;border:1px solid #d9e2ec;border-radius:8px;padding:12px;display:grid;grid-template-columns:auto 1fr;gap:10px}.card.done{background:#e8f5e9;border-color:#79b77e}.code{font-weight:700;font-size:17px}.meta{font-size:12px;color:#52606d;margin:3px 0 9px}.actions{display:flex;gap:7px;flex-wrap:wrap}.missing{background:#fff4e5;border-color:#e8a23a}.missing .code{color:#934d00}
+input[type=checkbox]{width:20px;height:20px;margin-top:2px}.filename{font-family:Consolas,monospace}
+</style>
+</head>
+<body>
+<header>
+<h1>DOLOS · Forever Dreaming 页面保存导航</h1>
+<div class="note">打开打印版 → 等完整字幕出现 → Ctrl+S → 保存到 <b>saved_html</b> → 文件名用 <b>集数代码.html</b>。不要保存 Loading 页面。</div>
+<div class="toolbar"><button class="reset" onclick="resetChecks()">清除全部勾选</button><span id="progress"></span></div>
+</header>
+<main><div class="summary">共 65 个映射节目；63 个可保存，04x01 与 04x02 暂未找到。</div><div id="grid" class="grid"></div></main>
+<script>
+const topics={
+'01x01':250567,'01x02':250568,'01x03':250569,'01x04':250570,'01x05':250571,'01x06':250572,
+'02x01':250573,'02x02':250574,'02x03':250575,'02x04':250576,'02x05':250577,'02x06':250578,'02x07':250579,'02x08':250580,
+'03x01':246843,'03x02':246955,'03x03':246956,'03x04':246957,'03x05':246958,'03x06':246959,'03x07':246960,'03x08':246961,
+'04x01':null,'04x02':null,'04x03':251462,'04x04':251463,'04x05':251464,'04x06':251465,'04x07':246844,'04x08':251466,'04x09':251467,
+'05x01':251468,'05x02':251469,'05x03':251470,'05x04':251471,'05x06':251474,'05x07':251475,'05x08':251476,
+'06x01':246962,'06x02':246845,'06x03':246846,'06x04':246847,'06x05':246848,'06x06':246849,'06x07':246963,'06x08':246850,
+'07x01':246852,'07x02':246853,'07x03':246854,'07x04':246855,'07x05':246856,'07x06':246857,'07x07':246858,
+'08x01':246935,'08x02':246964,'08x03':246965,'08x04':246966,'08x05':246936,'08x06':246967,'08x07':246937,'08x08':246938,
+'09x02':246940,'09x03':246941,'10x02':246948,'10x07':246970};
+const state=JSON.parse(localStorage.getItem('dolos_fd_saved')||'{}');
+function saveState(){localStorage.setItem('dolos_fd_saved',JSON.stringify(state));updateProgress()}
+function updateProgress(){const n=Object.keys(topics).filter(k=>topics[k]&&state[k]).length;document.getElementById('progress').textContent=`已勾选 ${n} / 63`}
+function copyName(code){navigator.clipboard.writeText(code+'.html').then(()=>alert('已复制：'+code+'.html'))}
+function resetChecks(){if(confirm('确定清除本页全部保存进度勾选吗？')){Object.keys(state).forEach(k=>delete state[k]);saveState();render()}}
+function render(){const grid=document.getElementById('grid');grid.innerHTML='';Object.entries(topics).forEach(([code,id])=>{const card=document.createElement('div');card.className='card'+(state[code]?' done':'')+(!id?' missing':'');const box=document.createElement('input');box.type='checkbox';box.disabled=!id;box.checked=!!state[code];box.onchange=()=>{state[code]=box.checked;saveState();render()};const body=document.createElement('div');body.innerHTML=`<div class="code">${code}</div><div class="meta">保存文件名：<span class="filename">${code}.html</span>${id?' · Topic '+id:' · 当前未找到页面'}</div>`;const actions=document.createElement('div');actions.className='actions';if(id){const a=document.createElement('a');a.className='btn primary';a.target='_blank';a.rel='noopener';a.href=`https://transcripts.foreverdreaming.org/viewtopic.php?t=${id}&view=print`;a.textContent='打开打印版';actions.appendChild(a);const b=document.createElement('button');b.className='copy';b.textContent='复制文件名';b.onclick=()=>copyName(code);actions.appendChild(b)}body.appendChild(actions);card.append(box,body);grid.appendChild(card)});updateProgress()}
+render();
+</script>
+</body>
+</html>
+

@@ -1,0 +1,212 @@
+{
+  "task": "B_annotation_comparison_v12",
+  "created_at": "2026-12-23T12:15:45+08:00",
+  "truth_lie_used_for_matching_or_judgment": false,
+  "nearest_question_treated_as_gold": false,
+  "session_change_counted_as_dialogue_act_error": false,
+  "source_files_modified": false,
+  "formal_clips_compared": 1479,
+  "iso_anchors": 1678,
+  "extra_iso_anchors_without_legacy_iiu": 198,
+  "iiu_units": 2271,
+  "iiu_crosswalk_rows": 2271,
+  "legacy_questions": 518,
+  "sr_rows": 1479,
+  "sr_bridge_methods": {
+    "time_bridge": 1436,
+    "text_bridge_within_video": 33,
+    "unbridged": 10
+  },
+  "response_text_status": {
+    "consistent": 808,
+    "partially_consistent": 562,
+    "divergent": 107,
+    "iso_response_missing": 2
+  },
+  "segmentation_status": {
+    "different_granularity": 988,
+    "same_count_and_aligned": 451,
+    "unaligned": 40
+  },
+  "stimulus_comparison": {
+    "stimulus_text_divergent": 105,
+    "iso_adds_stimulus_legacy_has_none": 507,
+    "iso_ambiguous_legacy_has_none": 215,
+    "iso_ambiguous_legacy_has_question": 190,
+    "stimulus_text_consistent": 135,
+    "both_no_external_stimulus": 234,
+    "unresolved_stimulus_comparison": 47,
+    "legacy_has_question_iso_has_no_identified_stimulus": 12,
+    "stimulus_text_partial": 34
+  },
+  "dependence_comparison": {
+    "both_have_dependence_stimulus_differs_or_partial": 325,
+    "iso_dependence_legacy_none": 717,
+    "dependence_consistent": 133,
+    "both_no_question_dependence": 286,
+    "legacy_dependence_iso_none": 18
+  },
+  "clip_classification": {
+    "unresolved": 471,
+    "organization_or_coverage_difference": 507,
+    "unresolved_or_standard_difference": 239,
+    "consistent_or_standard_difference": 262
+  },
+  "target_person_match": {
+    "yes": 1479
+  },
+  "label_mapping_status": {
+    "compatible_but_different_granularity": 1372,
+    "unresolved": 379,
+    "not_comparable": 206,
+    "equivalent": 303,
+    "conflicting": 11
+  },
+  "question_comparison_status": {
+    "divergent_from_iso_stimulus": 114,
+    "iso_ambiguous": 210,
+    "consistent_with_iso_stimulus": 145,
+    "iso_stimulus_absent": 12,
+    "partial_with_iso_stimulus": 37
+  },
+  "sr_comparison_status": {
+    "both_lack_external_stimulus_or_opening": 212,
+    "legacy_sr_event_missing": 455,
+    "legacy_stimulus_missing_iso_identified": 402,
+    "unresolved": 217,
+    "stimulus_consistent": 121,
+    "legacy_has_stimulus_iso_absent": 5,
+    "stimulus_divergent": 57,
+    "unbridged_hash": 10
+  },
+  "by_iso_confidence": {
+    "high": {
+      "n": 837,
+      "response_text_status": {
+        "consistent": 490,
+        "partially_consistent": 306,
+        "divergent": 41
+      },
+      "segmentation_status": {
+        "different_granularity": 545,
+        "same_count_and_aligned": 276,
+        "unaligned": 16
+      },
+      "stimulus_comparison": {
+        "stimulus_text_divergent": 77,
+        "iso_adds_stimulus_legacy_has_none": 382,
+        "stimulus_text_consistent": 110,
+        "both_no_external_stimulus": 232,
+        "legacy_has_question_iso_has_no_identified_stimulus": 2,
+        "stimulus_text_partial": 27,
+        "unresolved_stimulus_comparison": 7
+      },
+      "dependence_comparison": {
+        "both_have_dependence_stimulus_differs_or_partial": 104,
+        "iso_dependence_legacy_none": 382,
+        "dependence_consistent": 110,
+        "both_no_question_dependence": 239,
+        "legacy_dependence_iso_none": 2
+      },
+      "clip_classification": {
+        "unresolved": 188,
+        "organization_or_coverage_difference": 382,
+        "consistent_or_standard_difference": 247,
+        "unresolved_or_standard_difference": 20
+      },
+      "target_person_match": {
+        "yes": 837
+      }
+    },
+    "medium": {
+      "n": 590,
+      "response_text_status": {
+        "partially_consistent": 240,
+        "consistent": 288,
+        "divergent": 62
+      },
+      "segmentation_status": {
+        "different_granularity": 411,
+        "same_count_and_aligned": 157,
+        "unaligned": 22
+      },
+      "stimulus_comparison": {
+        "iso_ambiguous_legacy_has_none": 214,
+        "iso_ambiguous_legacy_has_question": 190,
+        "iso_adds_stimulus_legacy_has_none": 124,
+        "stimulus_text_consistent": 25,
+        "stimulus_text_divergent": 28,
+        "stimulus_text_partial": 7,
+        "both_no_external_stimulus": 2
+      },
+      "dependence_comparison": {
+        "iso_dependence_legacy_none": 335,
+        "both_have_dependence_stimulus_differs_or_partial": 221,
+        "legacy_dependence_iso_none": 6,
+        "dependence_consistent": 23,
+        "both_no_question_dependence": 5
+      },
+      "clip_classification": {
+        "unresolved": 263,
+        "unresolved_or_standard_difference": 188,
+        "organization_or_coverage_difference": 124,
+        "consistent_or_standard_difference": 15
+      },
+      "target_person_match": {
+        "yes": 590
+      }
+    },
+    "low": {
+      "n": 52,
+      "response_text_status": {
+        "partially_consistent": 16,
+        "consistent": 30,
+        "divergent": 4,
+        "iso_response_missing": 2
+      },
+      "segmentation_status": {
+        "different_granularity": 32,
+        "same_count_and_aligned": 18,
+        "unaligned": 2
+      },
+      "stimulus_comparison": {
+        "unresolved_stimulus_comparison": 40,
+        "legacy_has_question_iso_has_no_identified_stimulus": 10,
+        "iso_adds_stimulus_legacy_has_none": 1,
+        "iso_ambiguous_legacy_has_none": 1
+      },
+      "dependence_comparison": {
+        "both_no_question_dependence": 42,
+        "legacy_dependence_iso_none": 10
+      },
+      "clip_classification": {
+        "unresolved": 20,
+        "unresolved_or_standard_difference": 31,
+        "organization_or_coverage_difference": 1
+      },
+      "target_person_match": {
+        "yes": 52
+      }
+    },
+    "missing": {
+      "n": 0,
+      "response_text_status": {},
+      "segmentation_status": {},
+      "stimulus_comparison": {},
+      "dependence_comparison": {},
+      "clip_classification": {},
+      "target_person_match": {}
+    }
+  },
+  "issue_list_counts": {
+    "confirmed_old": 0,
+    "confirmed_new": 0,
+    "standard_or_granularity": 1881,
+    "unresolved": 482
+  },
+  "notes": [
+    "ISO annotations are an automatic baseline, not gold.",
+    "IIU L1/L2/Operation/Task are not scored by string equality against ISO functions.",
+    "Session reassignment is recorded but not counted as a dialogue-act error."
+  ]
+}

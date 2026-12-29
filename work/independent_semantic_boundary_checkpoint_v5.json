@@ -1,0 +1,30 @@
+{
+  "stage": "independent_semantic_boundary_refinement_v5",
+  "created_at": "2026-12-21T19:42:52+08:00",
+  "generation_used_old_session_annotations": false,
+  "sessions": 610,
+  "refinement_status": {
+    "unchanged_from_v4": 560,
+    "refined_end_v5": 9,
+    "refined_start_v5": 41
+  },
+  "new_start_methods": {
+    "lexical_start_cue": 410,
+    "fixed_pre_context": 114,
+    "expanded_semantic_start_cue": 16,
+    "opening_claim_text_start": 25,
+    "semantic_start_cue_before_opening_claim": 9,
+    "fixed_pre_context_unaligned": 36
+  },
+  "new_end_methods": {
+    "lexical_end_cue": 302,
+    "semantic_decision_or_reveal_cue": 130,
+    "next_story_or_round_transition": 4,
+    "next_different_claim_start": 59,
+    "fixed_post_context": 74,
+    "expanded_decision_or_reveal_cue": 5,
+    "fixed_post_context_unaligned": 36
+  },
+  "remaining_fixed_start": 150,
+  "remaining_fixed_end": 110
+}
